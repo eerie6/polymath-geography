@@ -57,8 +57,8 @@ for region,(w,s,e,n) in regions.items():
       if largest.contains(box(candidate.x-width/scale/2,candidate.y-label_height/scale/2,candidate.x+width/scale/2,candidate.y+label_height/scale/2)):
        label={'x':round((candidate.x-w)*scale,3),'y':round((n-candidate.y)*scale,3),'inside':True,'width':width,'fontSize':size,'lines':lines};break
      if label:break
-  features.append(dict(label=label,iso=r['iso'],path=''.join(paths),x=round((pt.x-w)*scale,2),y=round((n-pt.y)*scale,2),tiny=g.area*scale*scale<100,target=region=='World' or r['continent']==region))
- expected={r['iso'] for r in rows if region=='World' or r['continent']==region}
+  features.append(dict(label=label,iso=r['iso'],path=''.join(paths),x=round((pt.x-w)*scale,2),y=round((n-pt.y)*scale,2),tiny=g.area*scale*scale<100,target=region=='World' or region in r.get('continents',[r['continent']])))
+ expected={r['iso'] for r in rows if region=='World' or region in r.get('continents',[r['continent']])}
  assert expected=={f['iso'] for f in features if f['target']},(region,expected-{f['iso'] for f in features})
  outside=[f for f in features if f['target'] and f['label'] is None]
  if region=='World':

@@ -389,6 +389,8 @@ def export_anki(rows):
     pack.write_to_file(str(OUT/'Polymath Geography.apkg'))
 
 def export_html(rows):
+    from continent_membership import annotate
+    rows=annotate(rows)
     template=(ROOT/'study-guide-template.html').read_text(encoding='utf-8')
     template=template.replace('/*CHALLENGE_DATA*/{}',(ROOT/'challenge-data.json').read_text(encoding='utf-8'))
     embedded=[]

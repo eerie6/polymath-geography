@@ -211,6 +211,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#AG"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -422,6 +425,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#AO"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -633,6 +639,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BN"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -827,6 +836,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BC"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -1057,6 +1069,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#UV"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -1267,6 +1282,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BY"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -1456,6 +1474,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CV"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -1652,6 +1673,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CM"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -1848,6 +1872,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CT"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -2076,6 +2103,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CD"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -2282,6 +2312,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CN"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -2477,6 +2510,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#IV"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -2727,6 +2763,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CG"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -2954,6 +2993,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#DJ"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -3131,6 +3173,10 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#EG"
       ]
+    ],
+    "continents": [
+      "Africa",
+      "Asia"
     ]
   },
   {
@@ -3336,6 +3382,9 @@
         "Connection: geographic background",
         "https://www.guineaecuatorialpress.com/index.php/noticias/el_presidente_de_la_republica_proclama_la_ciudad_de_la_paz_como_capital_de_la_republica_de_guinea_ecuatorial_con_la_firma_de_un_decreto_ley"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -3544,6 +3593,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#ER"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -3745,6 +3797,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#WZ"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -3941,6 +3996,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#ET"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -4132,6 +4190,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#GB"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -4355,6 +4416,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#GA"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -4548,6 +4612,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#GH"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -4778,6 +4845,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#GV"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -4970,6 +5040,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#PU"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -5165,6 +5238,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#KE"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -5357,6 +5433,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#LT"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -5557,6 +5636,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#LI"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -5736,6 +5818,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#LY"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -5925,6 +6010,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MA"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -6118,6 +6206,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MI"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -6315,6 +6406,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#ML"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -6543,6 +6637,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MR"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -6749,6 +6846,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MP"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -6959,6 +7059,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MO"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -7155,6 +7258,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MZ"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -7367,6 +7473,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#WA"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -7581,6 +7690,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#NG"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -7826,6 +7938,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#NI"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -8038,6 +8153,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CF"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -8266,6 +8384,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#RW"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -8461,6 +8582,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SG"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -8667,6 +8791,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SE"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -8893,6 +9020,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SL"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -9094,6 +9224,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SO"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -9324,6 +9457,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SF"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -9542,6 +9678,9 @@
         "Connection: geographic background",
         "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099013026015514714"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -9722,6 +9861,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SU"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -9911,6 +10053,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#TP"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -10109,6 +10254,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#TZ"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -10319,6 +10467,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#TO"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -10511,6 +10662,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#TS"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -10723,6 +10877,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#UG"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -10938,6 +11095,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#ZA"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -11156,6 +11316,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#ZI"
       ]
+    ],
+    "continents": [
+      "Africa"
     ]
   },
   {
@@ -11352,6 +11515,9 @@
         "Connection: geographic background",
         "https://documents1.worldbank.org/curated/en/302911468190767498/pdf/103421-SCD-P152891-SecM2016-0055-IDA-SecM2016-0041-IFC-SecM2016-0029-MIGA-SecM2016-0028-OUO-9.pdf"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -11529,6 +11695,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#AM"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -11707,6 +11876,10 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#AJ"
       ]
+    ],
+    "continents": [
+      "Europe",
+      "Asia"
     ]
   },
   {
@@ -11896,6 +12069,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BA"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -12071,6 +12247,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BG"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -12247,6 +12426,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BT"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -12447,6 +12629,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BX"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -12632,6 +12817,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CB"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -12821,6 +13009,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CH"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -13021,6 +13212,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CY"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -13198,6 +13392,10 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#GG"
       ]
+    ],
+    "continents": [
+      "Europe",
+      "Asia"
     ]
   },
   {
@@ -13394,6 +13592,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#IN"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -13408,7 +13609,7 @@
       "Papua New Guinea",
       "Timor-Leste"
     ],
-    "note": "Spans Asian and Oceanian geographic regions; filed under Asia.",
+    "note": "Spans Asian and Oceanian geographic regions; shown in both relevant continent tabs.",
     "sources": [
       [
         "Country overview / further reading",
@@ -13587,6 +13788,10 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#ID"
       ]
+    ],
+    "continents": [
+      "Asia",
+      "Oceania"
     ]
   },
   {
@@ -13801,6 +14006,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#IR"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -13997,6 +14205,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#IZ"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -14192,6 +14403,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#IS"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -14364,6 +14578,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#JA"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -14542,6 +14759,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#JO"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -14558,7 +14778,7 @@
       "Turkmenistan",
       "Uzbekistan"
     ],
-    "note": "Spans Asia and a small part of Europe; filed under Asia.",
+    "note": "Spans Asia and a small part of Europe; shown in both relevant continent tabs.",
     "sources": [
       [
         "Country overview / further reading",
@@ -14737,6 +14957,10 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#KZ"
       ]
+    ],
+    "continents": [
+      "Europe",
+      "Asia"
     ]
   },
   {
@@ -14912,6 +15136,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#KU"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -15106,6 +15333,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#KG"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -15284,6 +15514,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#LA"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -15502,6 +15735,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#LE"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -15729,6 +15965,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MY"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -15900,6 +16139,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MV"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -16075,6 +16317,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MG"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -16253,6 +16498,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BM"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -16428,6 +16676,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#NP"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -16604,6 +16855,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#KN"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -16780,6 +17034,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MU"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -16991,6 +17248,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#PK"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -17185,6 +17445,9 @@
         "Connection: geographic background",
         "https://www.un.org/unispal/document/palestines-status-at-the-un-explained-news-item/"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -17391,6 +17654,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#RP"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -17582,6 +17848,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#QA"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -17762,6 +18031,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SA"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -17994,6 +18266,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SN"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -18168,6 +18443,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#KS"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -18357,6 +18635,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CE"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -18556,6 +18837,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SY"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -18750,6 +19034,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#TI"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -18927,6 +19214,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#TH"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -19118,6 +19408,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#TT"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -19312,6 +19605,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#TX"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -19331,7 +19627,7 @@
       "Iraq",
       "Syria"
     ],
-    "note": "Spans Asia and Europe; filed under Asia.",
+    "note": "Spans Asia and Europe; shown in both relevant continent tabs.",
     "sources": [
       [
         "Country overview / further reading",
@@ -19510,6 +19806,10 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#TU"
       ]
+    ],
+    "continents": [
+      "Europe",
+      "Asia"
     ]
   },
   {
@@ -19702,6 +20002,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#AE"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -19897,6 +20200,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#UZ"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -20073,6 +20379,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#VM"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -20248,6 +20557,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#YM"
       ]
+    ],
+    "continents": [
+      "Asia"
     ]
   },
   {
@@ -20425,6 +20737,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#AL"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -20617,6 +20932,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#AN"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -20798,6 +21116,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#AU"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -20993,6 +21314,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BO"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -21204,6 +21528,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BE"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -21414,6 +21741,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BK"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -21600,6 +21930,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BU"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -21778,6 +22111,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#HR"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -21955,6 +22291,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#EZ"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -22164,6 +22503,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#DA"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -22339,6 +22681,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#EN"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -22532,6 +22877,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#FI"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -22725,6 +23073,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#FR"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -22907,6 +23258,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#GM"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -23084,6 +23438,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#GR"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -23264,6 +23621,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#HU"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -23436,6 +23796,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#IC"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -23627,6 +23990,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#EI"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -23806,6 +24172,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#IT"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -24000,6 +24369,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#LG"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -24190,6 +24562,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#LS"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -24367,6 +24742,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#LH"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -24577,6 +24955,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#LU"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -24766,6 +25147,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MT"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -24958,6 +25342,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MD"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -25132,6 +25519,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MN"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -25327,6 +25717,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MJ"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -25573,6 +25966,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#NL"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -25768,6 +26164,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MK"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -25961,6 +26360,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#NO"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -26141,6 +26543,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#PL"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -26315,6 +26720,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#PO"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -26493,6 +26901,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#RO"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -26518,7 +26929,7 @@
       "Poland",
       "Ukraine"
     ],
-    "note": "Spans Europe and Asia; filed under Europe for study. Includes borders through Kaliningrad. Map uses generalized geographic boundaries, not current front lines.",
+    "note": "Spans Europe and Asia; shown in both Europe and Asia. Includes borders through Kaliningrad. Map uses generalized geographic boundaries, not current front lines.",
     "sources": [
       [
         "Country overview / further reading",
@@ -26680,6 +27091,10 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#RS"
       ]
+    ],
+    "continents": [
+      "Europe",
+      "Asia"
     ]
   },
   {
@@ -26854,6 +27269,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SM"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -27035,6 +27453,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#RI"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -27213,6 +27634,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#LO"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -27390,6 +27814,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SI"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -27619,6 +28046,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SP"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -27794,6 +28224,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SW"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -28040,6 +28473,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SZ"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -28237,6 +28673,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#UP"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -28449,6 +28888,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#UK"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -28644,6 +29086,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#VT"
       ]
+    ],
+    "continents": [
+      "Europe"
     ]
   },
   {
@@ -28831,6 +29276,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#AC"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -29027,6 +29475,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BF"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -29214,6 +29665,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BB"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -29421,6 +29875,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BH"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -29613,6 +30070,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CA"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -29788,6 +30248,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CS"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -29960,6 +30423,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CU"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -30147,6 +30613,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#DO"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -30321,6 +30790,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#DR"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -30496,6 +30968,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#ES"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -30683,6 +31158,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#GJ"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -30860,6 +31338,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#GT"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -31051,6 +31532,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#HA"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -31227,6 +31711,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#HO"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -31416,6 +31903,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#JM"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -31592,6 +32082,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#MX"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -31767,6 +32260,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#NU"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -31943,6 +32439,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#PM"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -32147,6 +32646,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#SC"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -32336,6 +32838,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#ST"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -32523,6 +33028,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#VC"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -32710,6 +33218,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#TD"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -32902,6 +33413,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#US"
       ]
+    ],
+    "continents": [
+      "North America"
     ]
   },
   {
@@ -33074,6 +33588,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#AS"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -33320,6 +33837,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#FM"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -33524,6 +34044,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#FJ"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -33711,6 +34234,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#KR"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -33900,6 +34426,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#RM"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -34087,6 +34616,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#NR"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -34291,6 +34823,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#NZ"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -34480,6 +35015,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#PS"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -34686,6 +35224,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#PP"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -34875,6 +35416,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#WS"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -35064,6 +35608,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BP"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -35253,6 +35800,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#TN"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -35440,6 +35990,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#TV"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -35646,6 +36199,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#NH"
       ]
+    ],
+    "continents": [
+      "Oceania"
     ]
   },
   {
@@ -35824,6 +36380,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#AR"
       ]
+    ],
+    "continents": [
+      "South America"
     ]
   },
   {
@@ -36036,6 +36595,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BL"
       ]
+    ],
+    "continents": [
+      "South America"
     ]
   },
   {
@@ -36219,6 +36781,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#BR"
       ]
+    ],
+    "continents": [
+      "South America"
     ]
   },
   {
@@ -36395,6 +36960,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CI"
       ]
+    ],
+    "continents": [
+      "South America"
     ]
   },
   {
@@ -36573,6 +37141,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#CO"
       ]
+    ],
+    "continents": [
+      "South America"
     ]
   },
   {
@@ -36765,6 +37336,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#EC"
       ]
+    ],
+    "continents": [
+      "South America"
     ]
   },
   {
@@ -36956,6 +37530,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#GY"
       ]
+    ],
+    "continents": [
+      "South America"
     ]
   },
   {
@@ -37149,6 +37726,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#PA"
       ]
+    ],
+    "continents": [
+      "South America"
     ]
   },
   {
@@ -37361,6 +37941,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#PE"
       ]
+    ],
+    "continents": [
+      "South America"
     ]
   },
   {
@@ -37552,6 +38135,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#NS"
       ]
+    ],
+    "continents": [
+      "South America"
     ]
   },
   {
@@ -37727,6 +38313,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#UY"
       ]
+    ],
+    "continents": [
+      "South America"
     ]
   },
   {
@@ -37903,6 +38492,9 @@
         "Connection: geographic background",
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#VE"
       ]
+    ],
+    "continents": [
+      "South America"
     ]
   }
 ]

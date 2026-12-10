@@ -2,6 +2,7 @@
 The self-contained offline HTML remains a separate download.
 """
 from pathlib import Path
+from continent_membership import annotate
 import json
 import shutil
 
@@ -10,6 +11,7 @@ KIT = ROOT / 'Geography Study Kit'
 DEST = ROOT / 'docs'
 DEST.mkdir(exist_ok=True)
 rows = json.loads((KIT / 'countries.json').read_text(encoding='utf-8'))
+rows = annotate(rows)
 for row in rows:
     for field in ('flag', 'map', 'locator'):
         row[field] = 'media/' + Path(row[field]).name

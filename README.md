@@ -35,3 +35,9 @@ Country profiles link to their sources. See `Geography Study Kit/START HERE.txt`
 Natural Earth map data is public domain. Country metadata derives from mledoze/countries under ODbL-1.0; the included `ODbL-LICENSE.txt` applies to that source and relevant derived database rights. Flag assets, Unicode UDHR text samples, and other sources retain their respective attribution and terms. This repository does not claim a blanket license over third-party material.
 
 Dependency caches, temporary Anki-import files, and superseded exported decks are excluded; the current offline guide, current deck, editable sources, source snapshots, and generated website are included.
+
+## Overlapping continent views
+
+Russia, Türkiye, Kazakhstan, Georgia, and Azerbaijan appear in Europe and Asia; Egypt in Africa and Asia; Indonesia in Asia and Oceania. World retains 195 unique countries, and blank-map answers are shared by country ID. Georgia/Azerbaijan use the Greater Caucasus boundary convention; Indonesia includes western New Guinea in Oceania. Overseas dependencies alone do not add memberships. Counts: Africa 54, Asia 50, Europe 48, North America 23, South America 12, Oceania 15.
+
+Reference for Europe–Asia convention: https://thefactbook.org/fields/geographic-overview/2024 (archived CIA World Factbook).
