@@ -21,17 +21,18 @@ Why this place matters contains editorial learning connections grounded in those
 See Geography expansion sources.json for the per-country provenance.
 
 WHAT IS INCLUDED
-195 country profiles, with 4 focused recall cards each (780 cards total): map recognition,
+197 country profiles, with 4 focused recall cards each (788 cards total): map recognition,
 flag recognition, languages, and two known-for anchors. The main study guide also has a
 Country → neighbors quiz. In Anki, you can practice neighbor recall by covering the map key.
 The HTML study guide is a single offline file: open it in a browser. It includes continent
 filters, country selection, study mode and reveal-answer quizzes. No account or paid service
 is needed. Source links require internet; images and study interactions do not.
 
-CONTINENTS
+CONTINENTS (exclusive Anki subdeck assignments)
+Web study regions overlap: World 197, Asia 51, Europe 49; transcontinental progress is shared.
 Africa: 54 countries / 216 Anki cards
-Asia: 48 countries / 192 Anki cards
-Europe: 44 countries / 176 Anki cards
+Asia: 49 countries / 196 Anki cards
+Europe: 45 countries / 180 Anki cards
 North America: 23 countries / 92 Anki cards
 South America: 12 countries / 48 Anki cards
 Oceania: 14 countries / 56 Anki cards
@@ -48,7 +49,9 @@ Geographic coverage follows the source, not combined overseas realms. Vatican Ci
 uses its government figure of 0.44 km². Checked 9 December 2026.
 World Bank data: CC BY 4.0; source audit: Land area sources.json.
 
-Population: UN WPP 2024 medium projections for 1 July 2026, including the UN correction
+Taiwan uses end-August 2026 registered population; Kosovo uses the 2024 resident estimate.
+Their profile notes identify these different dates and bases.
+Population for the original 195 entries: UN WPP 2024 medium projections for 1 July 2026, including the UN correction
 file for Togo. These are rounded projections, not current census counts. Coverage follows
 UN country/area definitions, not combined overseas realms. Checked 9 December 2026.
 History: government/UN sources and a historical CIA World Factbook archive hosted by MIT.
@@ -62,10 +65,9 @@ Currency entries were checked 8 December 2026 against the SIX ISO 4217 register
 and selected significant parallel/regional uses, not every locally accepted payment method.
 Currency register: https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html
 
-The core list is the 193 UN members plus Palestine and Vatican City (Holy See). It is a
+The study list is 193 UN members plus Palestine, Vatican City (Holy See), Taiwan and Kosovo. It is a
 defined learning checklist, not a claim that statehood questions are universally settled.
-Kosovo and Western Sahara appear as separately labeled neighboring entities where relevant,
-but do not have core cards. Taiwan and other territories can be a later extension.
+Taiwan and Kosovo have full profiles and quizzes. Western Sahara remains map context only.
 
 "Main language(s)" is a learning summary of major everyday, shared and/or official languages.
 It is not a complete list or a population ranking. Multilingual countries are not reduced

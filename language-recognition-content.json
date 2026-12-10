@@ -7697,5 +7697,66 @@
       }
     ],
     "language_guide_html": "<div class=\"language-recognition\"><p class=\"language-intro\">Visual recognition · clues identify writing, not nationality. Samples below are formal document titles, not greetings.</p><div class=\"language-guide\"><h4>Spanish</h4><p class=\"native-name\" dir=\"auto\">español</p><p><b>LOOK FOR:</b> Look for ñ and inverted ¿ or ¡. These are useful hints, but ñ is shared with other languages and punctuation may be absent. Latin letters (a–z), sometimes with accents or extra letters. Compare the highlighted sample characters and whole words; plain Latin letters alone cannot identify a language.</p><p><b>Characters in this sample:</b> <bdi class=\"script-swatch\" dir=\"ltr\">ó</bdi></p><p class=\"language-example\" lang=\"es\" dir=\"ltr\"><mark>Declaración Universal de Derechos Humanos</mark></p><p class=\"language-meaning\">Document title: Universal Declaration of Human Rights (translation wording varies).</p><p><b>LOOKALIKE WARNING:</b> Many unrelated languages use Latin. A single accent or borrowed word is not proof.</p><p class=\"language-confidence\">Script clues narrow the possibilities; shared letters and short text do not prove a language or country.</p><p class=\"language-source\"><a href=\"https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_spa.xml\">Writing sample / reference</a></p></div><p class=\"language-source\">Script reference: <a href=\"https://www.unicode.org/versions/Unicode17.0.0/UnicodeStandard-17.0.pdf\">Unicode Standard</a>. Visual descriptions are editorial learning aids, not an automatic language classifier.</p></div>"
+  },
+  "KOS": {
+    "language_guides": [
+      {
+        "label": "Albanian",
+        "native_name": "shqip",
+        "script": "Latn",
+        "clue": "Ë/ë and ç, together with clusters such as shq, are useful hints. The letters themselves are not exclusive. Latin letters (a–z), sometimes with accents or extra letters. Compare the highlighted sample characters and whole words; plain Latin letters alone cannot identify a language.",
+        "confusion": "Many unrelated languages use Latin. A single accent or borrowed word is not proof.",
+        "example": "DEKLARATA E PERGJITHSHME MBI TE DREJTAT E NJERIUT",
+        "meaning": "Document title: Universal Declaration of Human Rights (translation wording varies).",
+        "sample_characters": "",
+        "direction": "ltr",
+        "lang": "als",
+        "source": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_als.xml",
+        "source_variety": "Albanian, Tosk",
+        "caveat": "",
+        "confidence": "Script clues narrow the possibilities; shared letters and short text do not prove a language or country.",
+        "corpus_key": "als"
+      },
+      {
+        "label": "Serbian",
+        "native_name": "српски / srpski",
+        "script": "Cyrl",
+        "clue": "Both Cyrillic and Latin are used. Cyrillic љ, њ, ђ, ћ, џ, ј help narrow the possibilities; several are shared with Macedonian. Cyrillic letters such as ж, д, я, ы or щ can stand out among letters that resemble Latin.",
+        "confusion": "Russian, Ukrainian, Bulgarian, Serbian and others share Cyrillic. Look for language-specific letters as additional evidence.",
+        "example": "ОПШТА ДЕКЛАРАЦИЈА О ПРАВИМА ЧОВЕКА",
+        "meaning": "Document title: Universal Declaration of Human Rights (translation wording varies).",
+        "sample_characters": "О П Ш Т А Д Е К Л Р Ц И",
+        "direction": "ltr",
+        "lang": "sr-Cyrl",
+        "source": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_srp_cyrl.xml",
+        "source_variety": "Serbian (Cyrillic)",
+        "caveat": "",
+        "confidence": "Script clues narrow the possibilities; shared letters and short text do not prove a language or country.",
+        "corpus_key": "srp_cyrl"
+      }
+    ],
+    "language_guide_html": "<div class=\"language-recognition\"><p class=\"language-intro\">Visual recognition · clues identify writing, not nationality. Samples below are formal document titles, not greetings.</p><div class=\"language-guide\"><h4>Albanian</h4><p class=\"native-name\" dir=\"auto\">shqip</p><p><b>LOOK FOR:</b> Ë/ë and ç, together with clusters such as shq, are useful hints. The letters themselves are not exclusive. Latin letters (a–z), sometimes with accents or extra letters. Compare the highlighted sample characters and whole words; plain Latin letters alone cannot identify a language.</p><p class=\"language-example\" lang=\"als\" dir=\"ltr\"><mark>DEKLARATA E PERGJITHSHME MBI TE DREJTAT E NJERIUT</mark></p><p class=\"language-meaning\">Document title: Universal Declaration of Human Rights (translation wording varies).</p><p><b>LOOKALIKE WARNING:</b> Many unrelated languages use Latin. A single accent or borrowed word is not proof.</p><p class=\"language-confidence\">Script clues narrow the possibilities; shared letters and short text do not prove a language or country.</p><p class=\"language-source\"><a href=\"https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_als.xml\">Writing sample / reference</a></p></div><div class=\"language-guide\"><h4>Serbian</h4><p class=\"native-name\" dir=\"auto\">српски / srpski</p><p><b>LOOK FOR:</b> Both Cyrillic and Latin are used. Cyrillic љ, њ, ђ, ћ, џ, ј help narrow the possibilities; several are shared with Macedonian. Cyrillic letters such as ж, д, я, ы or щ can stand out among letters that resemble Latin.</p><p><b>Characters in this sample:</b> <bdi class=\"script-swatch\" dir=\"ltr\">О П Ш Т А Д Е К Л Р Ц И</bdi></p><p class=\"language-example\" lang=\"sr-Cyrl\" dir=\"ltr\"><mark>ОПШТА ДЕКЛАРАЦИЈА О ПРАВИМА ЧОВЕКА</mark></p><p class=\"language-meaning\">Document title: Universal Declaration of Human Rights (translation wording varies).</p><p><b>LOOKALIKE WARNING:</b> Russian, Ukrainian, Bulgarian, Serbian and others share Cyrillic. Look for language-specific letters as additional evidence.</p><p class=\"language-confidence\">Script clues narrow the possibilities; shared letters and short text do not prove a language or country.</p><p class=\"language-source\"><a href=\"https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_srp_cyrl.xml\">Writing sample / reference</a></p></div><p class=\"language-source\">Script reference: <a href=\"https://www.unicode.org/versions/Unicode17.0.0/UnicodeStandard-17.0.pdf\">Unicode Standard</a>. Visual descriptions are editorial learning aids, not an automatic language classifier.</p></div>"
+  },
+  "TWN": {
+    "language_guides": [
+      {
+        "label": "Mandarin Chinese",
+        "native_name": "中文（繁體）",
+        "script": "Hant",
+        "clue": "Dense, separate Chinese characters, with many strokes arranged in roughly square spaces; ordinary prose generally has no spaces between words.",
+        "confusion": "Chinese characters alone do not identify Mandarin speech. Japanese also uses many of these characters.",
+        "example": "世界人權宣言",
+        "meaning": "Document title: Universal Declaration of Human Rights (translation wording varies).",
+        "sample_characters": "世 界 人 權 宣 言",
+        "direction": "ltr",
+        "lang": "zh-Hant",
+        "source": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_cmn_hant.xml",
+        "source_variety": "Chinese, Mandarin (Traditional)",
+        "caveat": "Traditional Chinese writing used in Taiwan; this sample does not represent Taiwanese Hokkien, Hakka or Indigenous languages.",
+        "confidence": "Script clues narrow the possibilities; shared letters and short text do not prove a language or country.",
+        "corpus_key": "cmn_hant"
+      }
+    ],
+    "language_guide_html": "<div class=\"language-recognition\"><p class=\"language-intro\">Visual recognition · clues identify writing, not nationality. Samples below are formal document titles, not greetings.</p><div class=\"language-guide\"><h4>Mandarin Chinese</h4><p class=\"native-name\" dir=\"auto\">中文（繁體）</p><p><b>LOOK FOR:</b> Dense, separate Chinese characters, with many strokes arranged in roughly square spaces; ordinary prose generally has no spaces between words.</p><p><b>Characters in this sample:</b> <bdi class=\"script-swatch\" dir=\"ltr\">世 界 人 權 宣 言</bdi></p><p class=\"language-example\" lang=\"zh-Hant\" dir=\"ltr\"><mark>世界人權宣言</mark></p><p class=\"language-meaning\">Document title: Universal Declaration of Human Rights (translation wording varies).</p><p><b>LOOKALIKE WARNING:</b> Chinese characters alone do not identify Mandarin speech. Japanese also uses many of these characters.</p><p class=\"language-caveat\">Traditional Chinese writing used in Taiwan; this sample does not represent Taiwanese Hokkien, Hakka or Indigenous languages.</p><p class=\"language-confidence\">Script clues narrow the possibilities; shared letters and short text do not prove a language or country.</p><p class=\"language-source\"><a href=\"https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_cmn_hant.xml\">Writing sample / reference</a></p></div><p class=\"language-source\">Script reference: <a href=\"https://www.unicode.org/versions/Unicode17.0.0/UnicodeStandard-17.0.pdf\">Unicode Standard</a>. Visual descriptions are editorial learning aids, not an automatic language classifier.</p></div>"
   }
 }

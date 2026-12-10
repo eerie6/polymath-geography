@@ -1,6 +1,6 @@
 # Polymath Geography
 
-An interactive geography study guide covering 195 countries: the 193 UN members, Palestine, and Vatican City. Includes regional and world maps, flags, capitals, language-writing recognition, country connections, physical geography, climate, currencies, population, history, and land area.
+An interactive geography study guide covering 197 countries: the 193 UN members, Palestine, Vatican City, Taiwan, and Kosovo. Includes regional and world maps, flags, capitals, language-writing recognition, country connections, physical geography, climate, currencies, population, history, and land area.
 
 ## Study tools
 

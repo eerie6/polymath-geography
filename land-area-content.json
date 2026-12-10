@@ -2728,5 +2728,33 @@
       ]
     ],
     "land_area_checked": "2026-12-09"
+  },
+  "TWN": {
+    "land_area": "32,260 km²",
+    "land_area_km2": 32260,
+    "land_area_year": 2024,
+    "land_area_note": "2024 CIA World Factbook edition: land component, excluding water; historical source coverage. Other publications may use different total-area figures.",
+    "land_area_source": "https://www.thefactbook.org/taiwan/2024",
+    "land_area_sources": [
+      [
+        "Land area: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/taiwan/2024"
+      ]
+    ],
+    "land_area_checked": "2026-12-10"
+  },
+  "KOS": {
+    "land_area": "10,887 km²",
+    "land_area_km2": 10887,
+    "land_area_year": 2024,
+    "land_area_note": "2024 CIA World Factbook edition: land component, excluding water; historical source coverage. Other publications may use different total-area figures.",
+    "land_area_source": "https://www.thefactbook.org/kosovo/2024",
+    "land_area_sources": [
+      [
+        "Land area: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/kosovo/2024"
+      ]
+    ],
+    "land_area_checked": "2026-12-10"
   }
 }

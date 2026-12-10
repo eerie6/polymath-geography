@@ -3757,5 +3757,34 @@
     ],
     "missing": [],
     "panels": 1
+  },
+  "TWN": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "KOS": {
+    "neighbors": [
+      "ALB",
+      "MNE",
+      "MKD",
+      "SRB"
+    ],
+    "visible": [
+      "ALB",
+      "MKD",
+      "MNE",
+      "SRB"
+    ],
+    "labeled": [
+      "ALB",
+      "MKD",
+      "MNE",
+      "SRB"
+    ],
+    "missing": [],
+    "panels": 1
   }
 }

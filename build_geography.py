@@ -19,8 +19,8 @@ MEDIA = OUT / 'media'
 MEDIA.mkdir(parents=True, exist_ok=True)
 DATE = '2026-12-08'
 ALL = json.loads((ROOT/'countries-source.json').read_text(encoding='utf-8'))
-COUNTRIES = {c['cca3']:c for c in ALL if c['unMember'] or c['cca3'] in ['VAT','PSE']}
-assert len(COUNTRIES)==195
+COUNTRIES = {('KOS' if c['cca3']=='UNK' else c['cca3']):c for c in ALL if c['unMember'] or c['cca3'] in ['VAT','PSE','TWN','UNK']}
+assert len(COUNTRIES)==197
 CONTENT = {}
 EXPANSION=json.loads((ROOT/'geography-expansion-content.json').read_text(encoding='utf-8')) if (ROOT/'geography-expansion-content.json').exists() else {}
 LANG_GUIDES=json.loads((ROOT/'language-recognition-content.json').read_text(encoding='utf-8')) if (ROOT/'language-recognition-content.json').exists() else {}
@@ -36,7 +36,7 @@ assert set(CONTENT)==set(COUNTRIES), (set(COUNTRIES)-set(CONTENT),set(CONTENT)-s
 NAME_OVERRIDES={'COD':'Democratic Republic of the Congo','COG':'Republic of the Congo','CIV':"Côte d’Ivoire",'CPV':'Cabo Verde','FSM':'Federated States of Micronesia','VAT':'Vatican City (Holy See)','PSE':'Palestine'}
 NAMES={c['cca3']:c['name']['common'] for c in ALL}
 NAMES.update(NAME_OVERRIDES)
-NAMES.update(KOS='Kosovo*',ESH='Western Sahara*')
+NAMES.update(KOS='Kosovo',ESH='Western Sahara*')
 
 # Context-specific names retain sovereign-country grouping while naming the border territory.
 BORDER_LABELS={
@@ -78,6 +78,8 @@ for a,ns in BORDERS.items():
 assert 'LKA' not in BORDERS['IND']
 
 NOTES={
+'TWN':'Taiwan is self-governed under the Republic of China government; the People’s Republic of China claims Taiwan. Its international status is disputed. Shown as a separate study entry.',
+'KOS':'Kosovo declared independence in 2008. It is recognized by many states; Serbia does not recognize its independence. Shown as a separate study entry.',
 'AFG':'Flag: white flag used by the de facto authorities. The former republic tricolor remains familiar and is still used by some communities and diplomatic representations.',
 'SYR':'Flag: green–white–black with three red stars, formally adopted in 2025.',
 'CAN':'Includes the land boundary with the Kingdom of Denmark on Hans Island/Tartupaluk, agreed in 2022. The tiny boundary is located by a marker, not resolved by this map dataset.',
@@ -102,7 +104,7 @@ NOTES={
 'EGY':'Mostly in Africa, with Sinai in Asia. Palestine is a neighbor at Gaza.',
 'IND':'Kashmir-related boundaries are disputed. Neighbor list uses actual adjacent administered territories; the claimed Afghanistan boundary is not counted.',
 'PAK':'Kashmir-related boundaries are disputed. Map lines are generalized and are not an endorsement of territorial claims.',
-'CHN':'Several boundaries are disputed. Hong Kong and Macao are not counted as foreign-country neighbors. Taiwan is shown separately for geographic context.',
+'CHN':'Several boundaries are disputed. Hong Kong and Macao are not counted as foreign-country neighbors. Taiwan is shown separately as a study entry.',
 'RUS':'Spans Europe and Asia; filed under Europe for study. Includes borders through Kaliningrad. Map uses generalized geographic boundaries, not current front lines.',
 'UKR':'Includes Crimea in the geographic country outline. This map is not a depiction of current military control.',
 'GEO':'Abkhazia and South Ossetia are included in Georgia’s outline; control and status are disputed.',
@@ -324,7 +326,7 @@ def build():
         if iso in EXPANSION:
             row.update(EXPANSION[iso]);row['sources']+=row['expansion_sources']
         rows.append(row)
-        if (i+1)%20==0:print(f'Prepared {i+1}/195 countries',flush=True)
+        if (i+1)%20==0:print(f'Prepared {i+1}/197 countries',flush=True)
     (OUT/'countries.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')
     if REPORT:(OUT/'map-validation.json').write_text(json.dumps(REPORT,indent=2),encoding='utf-8')
     export_anki(rows)
@@ -376,7 +378,7 @@ def export_anki(rows):
         if r.get('currency'):
             vals[7]+='<h2>9 · Currency used</h2><p class="currency">'+html.escape(r['currency'])+'</p>'
         if r.get('population'):
-            vals[7]+='<h2>10 · Estimated population</h2><p>'+html.escape(r['population'])+'</p><p class="note">1 July 2026 · UN medium projection (WPP 2024), not a census count. UN country/area coverage applies.</p>'
+            vals[7]+='<h2>10 · Estimated population</h2><p>'+html.escape(r['population'])+'</p><p class="note">'+html.escape(r.get('population_note', '1 July 2026 · UN medium projection (WPP 2024), not a census count. UN country/area coverage applies.'))+'</p>'
             vals[7]+='<h2>11 · Founding / independence</h2><p>'+html.escape(r['founding'])+'</p>'
         if r.get('land_area'):
             vals[7]+='<h2>12 · Total land area</h2><p>'+html.escape(r['land_area'])+'</p><p class="note">'+html.escape(r['land_area_note'])+'</p>'
@@ -418,7 +420,7 @@ START HERE
    7. estimated population; 8. founding / independence milestone(s); 9. total land area in km².
 
 WHAT IS INCLUDED
-195 country profiles, with 4 focused recall cards each (780 cards total): map recognition,
+197 country profiles, with 4 focused recall cards each (788 cards total): map recognition,
 flag recognition, languages, and two known-for anchors. The main study guide also has a
 Country → neighbors quiz. In Anki, you can practice neighbor recall by covering the map key.
 The HTML study guide is a single offline file: open it in a browser. It includes continent
@@ -439,7 +441,8 @@ Geographic coverage follows the source, not combined overseas realms. Vatican Ci
 uses its government figure of 0.44 km². Checked 9 December 2026.
 World Bank data: CC BY 4.0; source audit: Land area sources.json.
 
-Population: UN WPP 2024 medium projections for 1 July 2026, including the UN correction
+Taiwan uses end-August 2026 registered population; Kosovo uses the 2024 resident estimate.
+Population for the original 195 entries: UN WPP 2024 medium projections for 1 July 2026, including the UN correction
 file for Togo. These are rounded projections, not current census counts. Coverage follows
 UN country/area definitions, not combined overseas realms. Checked 9 December 2026.
 History: government/UN sources and a historical CIA World Factbook archive hosted by MIT.
@@ -453,10 +456,9 @@ Currency entries were checked 8 December 2026 against the SIX ISO 4217 register
 and selected significant parallel/regional uses, not every locally accepted payment method.
 Currency register: https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html
 
-The core list is the 193 UN members plus Palestine and Vatican City (Holy See). It is a
+The study list is 193 UN members plus Palestine, Vatican City (Holy See), Taiwan and Kosovo. It is a
 defined learning checklist, not a claim that statehood questions are universally settled.
-Kosovo and Western Sahara appear as separately labeled neighboring entities where relevant,
-but do not have core cards. Taiwan and other territories can be a later extension.
+Taiwan and Kosovo have full profiles and quizzes. Western Sahara remains map context only.
 
 "Main language(s)" is a learning summary of major everyday, shared and/or official languages.
 It is not a complete list or a population ranking. Multilingual countries are not reduced

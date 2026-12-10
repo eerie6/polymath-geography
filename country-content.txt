@@ -194,3 +194,5 @@ YEM|Arabic|Old Sana'a; Socotra's endemic wildlife; historic incense and coffee t
 ZAF|Zulu and Xhosa are major home languages; Afrikaans and English also widely used; many other official languages|Table Mountain; anti-apartheid history; diverse wildlife
 ZMB|Bemba, Nyanja and other local languages; English official|Victoria Falls shared with Zimbabwe; copper; Zambezi River
 ZWE|Shona and Ndebele widely spoken; English and other languages official|Great Zimbabwe ruins; Victoria Falls shared with Zambia; stone sculpture
+TWN|Mandarin Chinese; Taiwanese Hokkien, Hakka and Indigenous languages|semiconductor manufacturing; mountain landscapes; night markets and tea
+KOS|Albanian and Serbian (official)|Prizren’s historic architecture; medieval monasteries; Sharr Mountains

@@ -20,4 +20,4 @@ for iso in b.COUNTRIES:
  assert paths,iso
  out[iso]=''.join(paths)
 (b.ROOT/'quiz-shapes.json').write_text(json.dumps(out,separators=(',',':')),encoding='utf-8')
-print('Generated 195 isolated silhouettes; all rotations fit the canvas.')
+print('Generated 197 isolated silhouettes; all rotations fit the canvas.')

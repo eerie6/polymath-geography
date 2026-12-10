@@ -4288,5 +4288,51 @@
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2088.html#TV"
       ]
     ]
+  },
+  "TWN": {
+    "population": "23,224,721 people",
+    "population_people": 23224721,
+    "population_date": "2026-08-31",
+    "population_basis": "End-August 2026 household-registration population; not a census resident count or UN projection.",
+    "population_note": "End-August 2026 household-registration population; not a census resident count or UN projection.",
+    "population_source": "https://www.ris.gov.tw/info-liferay/app/channel/newsEnglishDetail/26247263?p=1",
+    "population_correction": null,
+    "founding": "1912 — Republic of China established; its government relocated to Taiwan in 1949. These are institutional milestones, not a universally agreed founding date for Taiwan.",
+    "founding_source": "https://www.thefactbook.org/taiwan/2024",
+    "history_source_label": "CIA World Factbook 2024 archive",
+    "population_history_checked": "2026-12-10",
+    "population_history_sources": [
+      [
+        "Population: national statistical authority",
+        "https://www.ris.gov.tw/info-liferay/app/channel/newsEnglishDetail/26247263?p=1"
+      ],
+      [
+        "History: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/taiwan/2024"
+      ]
+    ]
+  },
+  "KOS": {
+    "population": "1,585,590 people",
+    "population_people": 1585590,
+    "population_date": "2024-12-31",
+    "population_basis": "2024 resident population estimate, Kosovo Agency of Statistics; released 17 June 2025. Not a UN 2026 projection.",
+    "population_note": "2024 resident population estimate, Kosovo Agency of Statistics; released 17 June 2025. Not a UN 2026 projection.",
+    "population_source": "https://askapi.rks-gov.net/Custom/574ed023-5a72-415e-aec8-7671b56a8344.pdf",
+    "population_correction": null,
+    "founding": "17 February 2008 — Declaration of independence from Serbia; recognition remains disputed.",
+    "founding_source": "https://www.thefactbook.org/kosovo/2024",
+    "history_source_label": "CIA World Factbook 2024 archive",
+    "population_history_checked": "2026-12-10",
+    "population_history_sources": [
+      [
+        "Population: national statistical authority",
+        "https://askapi.rks-gov.net/Custom/574ed023-5a72-415e-aec8-7671b56a8344.pdf"
+      ],
+      [
+        "History: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/kosovo/2024"
+      ]
+    ]
   }
 }

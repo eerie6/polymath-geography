@@ -2815,5 +2815,31 @@
     ],
     "currency_checked": "2026-12-08",
     "currency_register_published": "2026-09-17"
+  },
+  "TWN": {
+    "currency": "New Taiwan dollar (TWD).",
+    "currency_codes": [
+      "TWD"
+    ],
+    "currency_sources": [
+      [
+        "Currency: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/taiwan/2024"
+      ]
+    ],
+    "currency_checked": "2026-12-10"
+  },
+  "KOS": {
+    "currency": "Euro (EUR), used unilaterally; Kosovo is outside the euro area.",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/kosovo/2024"
+      ]
+    ],
+    "currency_checked": "2026-12-10"
   }
 }

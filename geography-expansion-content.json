@@ -7014,5 +7014,45 @@
         "https://start.csail.mit.edu/mirror/cia.gov/library/publications/the-world-factbook/fields/2113.html#VE"
       ]
     ]
+  },
+  "TWN": {
+    "capital": "Taipei",
+    "physical_geography": "A rugged central and eastern mountain spine contrasts with broader western plains. Taiwan lies across the Taiwan Strait from mainland China.",
+    "climate_seasons": "Tropical in the south and subtropical in the north, with hot humid summers and milder winters. Monsoon rainfall, typhoons and elevation create strong local variation.",
+    "why_matters": "Taiwan’s position beside major East Asian sea routes and its semiconductor industry connect island geography with global supply chains.",
+    "expansion_sources": [
+      [
+        "Geography, climate and background: CIA World Factbook 2024",
+        "https://www.thefactbook.org/taiwan/2024"
+      ]
+    ],
+    "expansion_source_note": "Broad geographic descriptions, not weather forecasts. Why this place matters is an editorial learning connection.",
+    "expansion_checked": "2026-12-10",
+    "connection_sources": [
+      [
+        "Geographic background",
+        "https://www.thefactbook.org/taiwan/2024"
+      ]
+    ]
+  },
+  "KOS": {
+    "capital": "Pristina",
+    "physical_geography": "Landlocked Balkan territory with central basins surrounded by mountains, including the Sharr range in the south and the Accursed Mountains in the west.",
+    "climate_seasons": "Continental influences bring cold winters and warm summers; mountains are cooler and receive more snow. Mediterranean influences reach some western areas.",
+    "why_matters": "Kosovo’s mountain borders and interior basins help explain settlement and transport routes in the Balkans. Its landlocked position makes connections through neighboring countries important.",
+    "expansion_sources": [
+      [
+        "Geography, climate and background: CIA World Factbook 2024",
+        "https://www.thefactbook.org/kosovo/2024"
+      ]
+    ],
+    "expansion_source_note": "Broad geographic descriptions, not weather forecasts. Why this place matters is an editorial learning connection.",
+    "expansion_checked": "2026-12-10",
+    "connection_sources": [
+      [
+        "Geographic background",
+        "https://www.thefactbook.org/kosovo/2024"
+      ]
+    ]
   }
 }

@@ -12845,7 +12845,7 @@
       "Tajikistan",
       "Vietnam"
     ],
-    "note": "Several boundaries are disputed. Hong Kong and Macao are not counted as foreign-country neighbors. Taiwan is shown separately for geographic context.",
+    "note": "Several boundaries are disputed. Hong Kong and Macao are not counted as foreign-country neighbors. Taiwan is shown separately as a study entry.",
     "sources": [
       [
         "Country overview / further reading",
@@ -20571,7 +20571,7 @@
     "locator": "locator_alb.png",
     "neighbors": [
       "Greece",
-      "Kosovo*",
+      "Kosovo",
       "Montenegro",
       "North Macedonia"
     ],
@@ -25535,7 +25535,7 @@
       "Albania",
       "Bosnia and Herzegovina",
       "Croatia",
-      "Kosovo*",
+      "Kosovo",
       "Serbia"
     ],
     "note": "Kosovo is shown as a separate neighboring entity; its statehood is disputed.",
@@ -25982,7 +25982,7 @@
       "Albania",
       "Bulgaria",
       "Greece",
-      "Kosovo*",
+      "Kosovo",
       "Serbia"
     ],
     "note": "Kosovo is shown as a separate neighboring entity; its statehood is disputed.",
@@ -27286,7 +27286,7 @@
       "Bulgaria",
       "Croatia",
       "Hungary",
-      "Kosovo*",
+      "Kosovo",
       "Montenegro",
       "North Macedonia",
       "Romania"
@@ -38495,6 +38495,314 @@
     ],
     "continents": [
       "South America"
+    ]
+  },
+  {
+    "iso": "TWN",
+    "name": "Taiwan",
+    "continent": "Asia",
+    "flag": "flag_twn.svg",
+    "map": "geo_twn.png",
+    "locator": "locator_twn.png",
+    "neighbors": [],
+    "note": "Taiwan is self-governed under the Republic of China government; the People’s Republic of China claims Taiwan. Its international status is disputed. Shown as a separate study entry.",
+    "sources": [
+      [
+        "Country overview / further reading",
+        "https://en.wikipedia.org/wiki/Taiwan"
+      ],
+      [
+        "Country metadata",
+        "https://github.com/mledoze/countries"
+      ],
+      [
+        "Map data",
+        "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
+      ],
+      [
+        "Flag source",
+        "https://github.com/hampusborgos/country-flags/blob/main/svg/tw.svg"
+      ],
+      [
+        "Map boundary policy (generalized; disputed areas)",
+        "https://www.naturalearthdata.com/about/disputed-boundaries-policy/"
+      ],
+      [
+        "Currency: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/taiwan/2024"
+      ],
+      [
+        "Population: national statistical authority",
+        "https://www.ris.gov.tw/info-liferay/app/channel/newsEnglishDetail/26247263?p=1"
+      ],
+      [
+        "History: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/taiwan/2024"
+      ],
+      [
+        "Land area: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/taiwan/2024"
+      ],
+      [
+        "Geography, climate and background: CIA World Factbook 2024",
+        "https://www.thefactbook.org/taiwan/2024"
+      ]
+    ],
+    "language": "Mandarin Chinese; Taiwanese Hokkien, Hakka and Indigenous languages",
+    "anchors": [
+      "semiconductor manufacturing",
+      "mountain landscapes",
+      "night markets and tea"
+    ],
+    "currency": "New Taiwan dollar (TWD).",
+    "currency_codes": [
+      "TWD"
+    ],
+    "currency_sources": [
+      [
+        "Currency: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/taiwan/2024"
+      ]
+    ],
+    "currency_checked": "2026-12-10",
+    "population": "23,224,721 people",
+    "population_people": 23224721,
+    "population_date": "2026-08-31",
+    "population_basis": "End-August 2026 household-registration population; not a census resident count or UN projection.",
+    "population_note": "End-August 2026 household-registration population; not a census resident count or UN projection.",
+    "population_source": "https://www.ris.gov.tw/info-liferay/app/channel/newsEnglishDetail/26247263?p=1",
+    "population_correction": null,
+    "founding": "1912 — Republic of China established; its government relocated to Taiwan in 1949. These are institutional milestones, not a universally agreed founding date for Taiwan.",
+    "founding_source": "https://www.thefactbook.org/taiwan/2024",
+    "history_source_label": "CIA World Factbook 2024 archive",
+    "population_history_checked": "2026-12-10",
+    "population_history_sources": [
+      [
+        "Population: national statistical authority",
+        "https://www.ris.gov.tw/info-liferay/app/channel/newsEnglishDetail/26247263?p=1"
+      ],
+      [
+        "History: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/taiwan/2024"
+      ]
+    ],
+    "land_area": "32,260 km²",
+    "land_area_km2": 32260,
+    "land_area_year": 2024,
+    "land_area_note": "2024 CIA World Factbook edition: land component, excluding water; historical source coverage. Other publications may use different total-area figures.",
+    "land_area_source": "https://www.thefactbook.org/taiwan/2024",
+    "land_area_sources": [
+      [
+        "Land area: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/taiwan/2024"
+      ]
+    ],
+    "land_area_checked": "2026-12-10",
+    "language_guides": [
+      {
+        "label": "Mandarin Chinese",
+        "native_name": "中文（繁體）",
+        "script": "Hant",
+        "clue": "Dense, separate Chinese characters, with many strokes arranged in roughly square spaces; ordinary prose generally has no spaces between words.",
+        "confusion": "Chinese characters alone do not identify Mandarin speech. Japanese also uses many of these characters.",
+        "example": "世界人權宣言",
+        "meaning": "Document title: Universal Declaration of Human Rights (translation wording varies).",
+        "sample_characters": "世 界 人 權 宣 言",
+        "direction": "ltr",
+        "lang": "zh-Hant",
+        "source": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_cmn_hant.xml",
+        "source_variety": "Chinese, Mandarin (Traditional)",
+        "caveat": "Traditional Chinese writing used in Taiwan; this sample does not represent Taiwanese Hokkien, Hakka or Indigenous languages.",
+        "confidence": "Script clues narrow the possibilities; shared letters and short text do not prove a language or country.",
+        "corpus_key": "cmn_hant"
+      }
+    ],
+    "language_guide_html": "<div class=\"language-recognition\"><p class=\"language-intro\">Visual recognition · clues identify writing, not nationality. Samples below are formal document titles, not greetings.</p><div class=\"language-guide\"><h4>Mandarin Chinese</h4><p class=\"native-name\" dir=\"auto\">中文（繁體）</p><p><b>LOOK FOR:</b> Dense, separate Chinese characters, with many strokes arranged in roughly square spaces; ordinary prose generally has no spaces between words.</p><p><b>Characters in this sample:</b> <bdi class=\"script-swatch\" dir=\"ltr\">世 界 人 權 宣 言</bdi></p><p class=\"language-example\" lang=\"zh-Hant\" dir=\"ltr\"><mark>世界人權宣言</mark></p><p class=\"language-meaning\">Document title: Universal Declaration of Human Rights (translation wording varies).</p><p><b>LOOKALIKE WARNING:</b> Chinese characters alone do not identify Mandarin speech. Japanese also uses many of these characters.</p><p class=\"language-caveat\">Traditional Chinese writing used in Taiwan; this sample does not represent Taiwanese Hokkien, Hakka or Indigenous languages.</p><p class=\"language-confidence\">Script clues narrow the possibilities; shared letters and short text do not prove a language or country.</p><p class=\"language-source\"><a href=\"https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_cmn_hant.xml\">Writing sample / reference</a></p></div><p class=\"language-source\">Script reference: <a href=\"https://www.unicode.org/versions/Unicode17.0.0/UnicodeStandard-17.0.pdf\">Unicode Standard</a>. Visual descriptions are editorial learning aids, not an automatic language classifier.</p></div>",
+    "capital": "Taipei",
+    "physical_geography": "A rugged central and eastern mountain spine contrasts with broader western plains. Taiwan lies across the Taiwan Strait from mainland China.",
+    "climate_seasons": "Tropical in the south and subtropical in the north, with hot humid summers and milder winters. Monsoon rainfall, typhoons and elevation create strong local variation.",
+    "why_matters": "Taiwan’s position beside major East Asian sea routes and its semiconductor industry connect island geography with global supply chains.",
+    "expansion_sources": [
+      [
+        "Geography, climate and background: CIA World Factbook 2024",
+        "https://www.thefactbook.org/taiwan/2024"
+      ]
+    ],
+    "expansion_source_note": "Broad geographic descriptions, not weather forecasts. Why this place matters is an editorial learning connection.",
+    "expansion_checked": "2026-12-10",
+    "connection_sources": [
+      [
+        "Geographic background",
+        "https://www.thefactbook.org/taiwan/2024"
+      ]
+    ],
+    "continents": [
+      "Asia"
+    ]
+  },
+  {
+    "iso": "KOS",
+    "name": "Kosovo",
+    "continent": "Europe",
+    "flag": "flag_kos.svg",
+    "map": "geo_kos.png",
+    "locator": "locator_kos.png",
+    "neighbors": [
+      "Albania",
+      "Montenegro",
+      "North Macedonia",
+      "Serbia"
+    ],
+    "note": "Kosovo declared independence in 2008. It is recognized by many states; Serbia does not recognize its independence. Shown as a separate study entry.",
+    "sources": [
+      [
+        "Country overview / further reading",
+        "https://en.wikipedia.org/wiki/Kosovo"
+      ],
+      [
+        "Country metadata",
+        "https://github.com/mledoze/countries"
+      ],
+      [
+        "Map data",
+        "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/"
+      ],
+      [
+        "Flag source",
+        "https://github.com/hampusborgos/country-flags/blob/main/svg/xk.svg"
+      ],
+      [
+        "Map boundary policy (generalized; disputed areas)",
+        "https://www.naturalearthdata.com/about/disputed-boundaries-policy/"
+      ],
+      [
+        "Currency: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/kosovo/2024"
+      ],
+      [
+        "Population: national statistical authority",
+        "https://askapi.rks-gov.net/Custom/574ed023-5a72-415e-aec8-7671b56a8344.pdf"
+      ],
+      [
+        "History: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/kosovo/2024"
+      ],
+      [
+        "Land area: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/kosovo/2024"
+      ],
+      [
+        "Geography, climate and background: CIA World Factbook 2024",
+        "https://www.thefactbook.org/kosovo/2024"
+      ]
+    ],
+    "language": "Albanian and Serbian (official)",
+    "anchors": [
+      "Prizren’s historic architecture",
+      "medieval monasteries",
+      "Sharr Mountains"
+    ],
+    "currency": "Euro (EUR), used unilaterally; Kosovo is outside the euro area.",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/kosovo/2024"
+      ]
+    ],
+    "currency_checked": "2026-12-10",
+    "population": "1,585,590 people",
+    "population_people": 1585590,
+    "population_date": "2024-12-31",
+    "population_basis": "2024 resident population estimate, Kosovo Agency of Statistics; released 17 June 2025. Not a UN 2026 projection.",
+    "population_note": "2024 resident population estimate, Kosovo Agency of Statistics; released 17 June 2025. Not a UN 2026 projection.",
+    "population_source": "https://askapi.rks-gov.net/Custom/574ed023-5a72-415e-aec8-7671b56a8344.pdf",
+    "population_correction": null,
+    "founding": "17 February 2008 — Declaration of independence from Serbia; recognition remains disputed.",
+    "founding_source": "https://www.thefactbook.org/kosovo/2024",
+    "history_source_label": "CIA World Factbook 2024 archive",
+    "population_history_checked": "2026-12-10",
+    "population_history_sources": [
+      [
+        "Population: national statistical authority",
+        "https://askapi.rks-gov.net/Custom/574ed023-5a72-415e-aec8-7671b56a8344.pdf"
+      ],
+      [
+        "History: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/kosovo/2024"
+      ]
+    ],
+    "land_area": "10,887 km²",
+    "land_area_km2": 10887,
+    "land_area_year": 2024,
+    "land_area_note": "2024 CIA World Factbook edition: land component, excluding water; historical source coverage. Other publications may use different total-area figures.",
+    "land_area_source": "https://www.thefactbook.org/kosovo/2024",
+    "land_area_sources": [
+      [
+        "Land area: CIA World Factbook 2024 archive",
+        "https://www.thefactbook.org/kosovo/2024"
+      ]
+    ],
+    "land_area_checked": "2026-12-10",
+    "language_guides": [
+      {
+        "label": "Albanian",
+        "native_name": "shqip",
+        "script": "Latn",
+        "clue": "Ë/ë and ç, together with clusters such as shq, are useful hints. The letters themselves are not exclusive. Latin letters (a–z), sometimes with accents or extra letters. Compare the highlighted sample characters and whole words; plain Latin letters alone cannot identify a language.",
+        "confusion": "Many unrelated languages use Latin. A single accent or borrowed word is not proof.",
+        "example": "DEKLARATA E PERGJITHSHME MBI TE DREJTAT E NJERIUT",
+        "meaning": "Document title: Universal Declaration of Human Rights (translation wording varies).",
+        "sample_characters": "",
+        "direction": "ltr",
+        "lang": "als",
+        "source": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_als.xml",
+        "source_variety": "Albanian, Tosk",
+        "caveat": "",
+        "confidence": "Script clues narrow the possibilities; shared letters and short text do not prove a language or country.",
+        "corpus_key": "als"
+      },
+      {
+        "label": "Serbian",
+        "native_name": "српски / srpski",
+        "script": "Cyrl",
+        "clue": "Both Cyrillic and Latin are used. Cyrillic љ, њ, ђ, ћ, џ, ј help narrow the possibilities; several are shared with Macedonian. Cyrillic letters such as ж, д, я, ы or щ can stand out among letters that resemble Latin.",
+        "confusion": "Russian, Ukrainian, Bulgarian, Serbian and others share Cyrillic. Look for language-specific letters as additional evidence.",
+        "example": "ОПШТА ДЕКЛАРАЦИЈА О ПРАВИМА ЧОВЕКА",
+        "meaning": "Document title: Universal Declaration of Human Rights (translation wording varies).",
+        "sample_characters": "О П Ш Т А Д Е К Л Р Ц И",
+        "direction": "ltr",
+        "lang": "sr-Cyrl",
+        "source": "https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_srp_cyrl.xml",
+        "source_variety": "Serbian (Cyrillic)",
+        "caveat": "",
+        "confidence": "Script clues narrow the possibilities; shared letters and short text do not prove a language or country.",
+        "corpus_key": "srp_cyrl"
+      }
+    ],
+    "language_guide_html": "<div class=\"language-recognition\"><p class=\"language-intro\">Visual recognition · clues identify writing, not nationality. Samples below are formal document titles, not greetings.</p><div class=\"language-guide\"><h4>Albanian</h4><p class=\"native-name\" dir=\"auto\">shqip</p><p><b>LOOK FOR:</b> Ë/ë and ç, together with clusters such as shq, are useful hints. The letters themselves are not exclusive. Latin letters (a–z), sometimes with accents or extra letters. Compare the highlighted sample characters and whole words; plain Latin letters alone cannot identify a language.</p><p class=\"language-example\" lang=\"als\" dir=\"ltr\"><mark>DEKLARATA E PERGJITHSHME MBI TE DREJTAT E NJERIUT</mark></p><p class=\"language-meaning\">Document title: Universal Declaration of Human Rights (translation wording varies).</p><p><b>LOOKALIKE WARNING:</b> Many unrelated languages use Latin. A single accent or borrowed word is not proof.</p><p class=\"language-confidence\">Script clues narrow the possibilities; shared letters and short text do not prove a language or country.</p><p class=\"language-source\"><a href=\"https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_als.xml\">Writing sample / reference</a></p></div><div class=\"language-guide\"><h4>Serbian</h4><p class=\"native-name\" dir=\"auto\">српски / srpski</p><p><b>LOOK FOR:</b> Both Cyrillic and Latin are used. Cyrillic љ, њ, ђ, ћ, џ, ј help narrow the possibilities; several are shared with Macedonian. Cyrillic letters such as ж, д, я, ы or щ can stand out among letters that resemble Latin.</p><p><b>Characters in this sample:</b> <bdi class=\"script-swatch\" dir=\"ltr\">О П Ш Т А Д Е К Л Р Ц И</bdi></p><p class=\"language-example\" lang=\"sr-Cyrl\" dir=\"ltr\"><mark>ОПШТА ДЕКЛАРАЦИЈА О ПРАВИМА ЧОВЕКА</mark></p><p class=\"language-meaning\">Document title: Universal Declaration of Human Rights (translation wording varies).</p><p><b>LOOKALIKE WARNING:</b> Russian, Ukrainian, Bulgarian, Serbian and others share Cyrillic. Look for language-specific letters as additional evidence.</p><p class=\"language-confidence\">Script clues narrow the possibilities; shared letters and short text do not prove a language or country.</p><p class=\"language-source\"><a href=\"https://github.com/unicode-org/udhr/blob/main/data/udhr/udhr_srp_cyrl.xml\">Writing sample / reference</a></p></div><p class=\"language-source\">Script reference: <a href=\"https://www.unicode.org/versions/Unicode17.0.0/UnicodeStandard-17.0.pdf\">Unicode Standard</a>. Visual descriptions are editorial learning aids, not an automatic language classifier.</p></div>",
+    "capital": "Pristina",
+    "physical_geography": "Landlocked Balkan territory with central basins surrounded by mountains, including the Sharr range in the south and the Accursed Mountains in the west.",
+    "climate_seasons": "Continental influences bring cold winters and warm summers; mountains are cooler and receive more snow. Mediterranean influences reach some western areas.",
+    "why_matters": "Kosovo’s mountain borders and interior basins help explain settlement and transport routes in the Balkans. Its landlocked position makes connections through neighboring countries important.",
+    "expansion_sources": [
+      [
+        "Geography, climate and background: CIA World Factbook 2024",
+        "https://www.thefactbook.org/kosovo/2024"
+      ]
+    ],
+    "expansion_source_note": "Broad geographic descriptions, not weather forecasts. Why this place matters is an editorial learning connection.",
+    "expansion_checked": "2026-12-10",
+    "connection_sources": [
+      [
+        "Geographic background",
+        "https://www.thefactbook.org/kosovo/2024"
+      ]
+    ],
+    "continents": [
+      "Europe"
     ]
   }
 ]
