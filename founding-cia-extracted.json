@@ -1,0 +1,774 @@
+{
+  "AFG": {
+    "text": "19 August 1919 (from UK control over Afghan foreign affairs)",
+    "anchor": "AF"
+  },
+  "AGO": {
+    "text": "11 November 1975 (from Portugal)",
+    "anchor": "AO"
+  },
+  "ALB": {
+    "text": "28 November 1912 (from the Ottoman Empire)",
+    "anchor": "AL"
+  },
+  "AND": {
+    "text": "1278 (formed under the joint suzerainty of the French Count of Foix and the Spanish Bishop of Seu d'Urgel)",
+    "anchor": "AN"
+  },
+  "ARE": {
+    "text": "2 December 1971 (from the UK)",
+    "anchor": "AE"
+  },
+  "ARG": {
+    "text": "9 July 1816 (from Spain)",
+    "anchor": "AR"
+  },
+  "ARM": {
+    "text": "21 September 1991 (from the Soviet Union)",
+    "anchor": "AM"
+  },
+  "ATG": {
+    "text": "1 November 1981 (from the UK)",
+    "anchor": "AC"
+  },
+  "AUS": {
+    "text": "1 January 1901 (from the federation of UK colonies)",
+    "anchor": "AS"
+  },
+  "AUT": {
+    "text": "12 November 1918 (republic proclaimed); notable earlier dates: 976 (Margravate of Austria established); 17 September 1156 (Duchy of Austria founded); 11 August 1804 (Austrian Empire proclaimed)",
+    "anchor": "AU"
+  },
+  "AZE": {
+    "text": "30 August 1991 (declared from the Soviet Union); 18 October 1991 (adopted by the Supreme Council of Azerbaijan)",
+    "anchor": "AJ"
+  },
+  "BDI": {
+    "text": "1 July 1962 (from UN trusteeship under Belgian administration)",
+    "anchor": "BY"
+  },
+  "BEL": {
+    "text": "4 October 1830 (a provisional government declared independence from the Netherlands); 21 July 1831 (King LEOPOLD I ascended to the throne)",
+    "anchor": "BE"
+  },
+  "BEN": {
+    "text": "1 August 1960 (from France)",
+    "anchor": "BN"
+  },
+  "BFA": {
+    "text": "5 August 1960 (from France)",
+    "anchor": "UV"
+  },
+  "BGD": {
+    "text": "16 December 1971 (from West Pakistan); note - 26 March 1971 is the date of independence from West Pakistan, 16 December 1971 is known as Victory Day and commemorates the official creation of the state of Bangladesh",
+    "anchor": "BG"
+  },
+  "BGR": {
+    "text": "3 March 1878 (as an autonomous principality within the Ottoman Empire); 22 September 1908 (complete independence from the Ottoman Empire)",
+    "anchor": "BU"
+  },
+  "BHR": {
+    "text": "15 August 1971 (from the UK)",
+    "anchor": "BA"
+  },
+  "BHS": {
+    "text": "10 July 1973 (from the UK)",
+    "anchor": "BF"
+  },
+  "BIH": {
+    "text": "1 March 1992 (from Yugoslavia; referendum for independence completed on 1 March 1992; independence declared on 3 March 1992)",
+    "anchor": "BK"
+  },
+  "BLR": {
+    "text": "25 August 1991 (from the Soviet Union)",
+    "anchor": "BO"
+  },
+  "BLZ": {
+    "text": "21 September 1981 (from the UK)",
+    "anchor": "BH"
+  },
+  "BOL": {
+    "text": "6 August 1825 (from Spain)",
+    "anchor": "BL"
+  },
+  "BRA": {
+    "text": "7 September 1822 (from Portugal)",
+    "anchor": "BR"
+  },
+  "BRB": {
+    "text": "30 November 1966 (from the UK)",
+    "anchor": "BB"
+  },
+  "BRN": {
+    "text": "1 January 1984 (from the UK)",
+    "anchor": "BX"
+  },
+  "BTN": {
+    "text": "1907 (became a unified kingdom under its first hereditary king)",
+    "anchor": "BT"
+  },
+  "BWA": {
+    "text": "30 September 1966 (from the UK)",
+    "anchor": "BC"
+  },
+  "CAF": {
+    "text": "13 August 1960 (from France)",
+    "anchor": "CT"
+  },
+  "CAN": {
+    "text": "1 July 1867 (union of British North American colonies); 11 December 1931 (recognized by UK)",
+    "anchor": "CA"
+  },
+  "CHE": {
+    "text": "1 August 1291 (founding of the Swiss Confederation)",
+    "anchor": "SZ"
+  },
+  "CHL": {
+    "text": "18 September 1810 (from Spain)",
+    "anchor": "CI"
+  },
+  "CHN": {
+    "text": "1 October 1949 (People's Republic of China established); notable earlier dates: 221 BC (unification under the Qin Dynasty); 1 January 1912 (Qing Dynasty replaced by the Republic of China)",
+    "anchor": "CH"
+  },
+  "CIV": {
+    "text": "7 August 1960 (from France)",
+    "anchor": "IV"
+  },
+  "CMR": {
+    "text": "1 January 1960 (from French-administered UN trusteeship)",
+    "anchor": "CM"
+  },
+  "COD": {
+    "text": "30 June 1960 (from Belgium)",
+    "anchor": "CG"
+  },
+  "COG": {
+    "text": "15 August 1960 (from France)",
+    "anchor": "CF"
+  },
+  "COL": {
+    "text": "20 July 1810 (from Spain)",
+    "anchor": "CO"
+  },
+  "COM": {
+    "text": "6 July 1975 (from France)",
+    "anchor": "CN"
+  },
+  "CPV": {
+    "text": "5 July 1975 (from Portugal)",
+    "anchor": "CV"
+  },
+  "CRI": {
+    "text": "15 September 1821 (from Spain)",
+    "anchor": "CS"
+  },
+  "CUB": {
+    "text": "20 May 1902 (from Spain 10 December 1898; administered by the US from 1898 to 1902); not acknowledged by the Cuban Government as a day of independence",
+    "anchor": "CU"
+  },
+  "CYP": {
+    "text": "16 August 1960 (from the UK); note - Turkish Cypriots proclaimed self-rule on 13 February 1975 and independence in 1983, but these proclamations are only recognized by Turkey",
+    "anchor": "CY"
+  },
+  "CZE": {
+    "text": "1 January 1993 (Czechoslovakia split into the Czech Republic and Slovakia); note - although 1 January is the day the Czech Republic came into being, the Czechs generally consider 28 October 1918, the day the former Czechoslovakia declared its independence from the Austro-Hungarian Empire, as their independence day",
+    "anchor": "EZ"
+  },
+  "DEU": {
+    "text": "18 January 1871 (German Empire unification); divided into four zones of occupation (UK, US, USSR, and France) in 1945 following World War II; Federal Republic of Germany (FRG or West Germany) proclaimed 23 May 1949 and included the former UK, US, and French zones; German Democratic Republic (GDR or East Germany) proclaimed 7 October 1949 and included the former USSR zone; West Germany and East Germany unified 3 October 1990; all four powers formally relinquished rights 15 March 1991; notable earlier dates: 10 August 843 (Eastern Francia established from the division of the Carolingian Empire); 2 February 962 (crowning of OTTO I, recognized as the first Holy Roman Emperor)",
+    "anchor": "GM"
+  },
+  "DJI": {
+    "text": "27 June 1977 (from France)",
+    "anchor": "DJ"
+  },
+  "DMA": {
+    "text": "3 November 1978 (from the UK)",
+    "anchor": "DO"
+  },
+  "DNK": {
+    "text": "ca. 965 (unified and Christianized under HARALD I Gormson); 5 June 1849 (becomes a constitutional monarchy)",
+    "anchor": "DA"
+  },
+  "DOM": {
+    "text": "27 February 1844 (from Haiti)",
+    "anchor": "DR"
+  },
+  "DZA": {
+    "text": "5 July 1962 (from France)",
+    "anchor": "AG"
+  },
+  "ECU": {
+    "text": "24 May 1822 (from Spain)",
+    "anchor": "EC"
+  },
+  "EGY": {
+    "text": "28 February 1922 (from UK protectorate status; the revolution that began 23 July 1952 led to a republic being declared on 18 June 1953 and all British troops withdrawn 18 June 1956); note - it was in ca. 3200 B.C. that the Two Lands of Upper (southern) and Lower (northern) Egypt were first united politically",
+    "anchor": "EG"
+  },
+  "ERI": {
+    "text": "24 May 1993 (from Ethiopia)",
+    "anchor": "ER"
+  },
+  "ESP": {
+    "text": "1492; the Iberian peninsula was characterized by a variety of independent kingdoms prior to the Muslim occupation that began in the early 8th century A.D. and lasted nearly seven centuries; the small Christian redoubts of the north began the reconquest almost immediately, culminating in the seizure of Granada in 1492; this event completed the unification of several kingdoms and is traditionally considered the forging of present-day Spain",
+    "anchor": "SP"
+  },
+  "EST": {
+    "text": "20 August 1991 (from the Soviet Union)",
+    "anchor": "EN"
+  },
+  "ETH": {
+    "text": "oldest independent country in Africa and one of the oldest in the world - at least 2,000 years (may be traced to the Aksumite Kingdom, which coalesced in the first centuries B.C.)",
+    "anchor": "ET"
+  },
+  "FIN": {
+    "text": "6 December 1917 (from Russia)",
+    "anchor": "FI"
+  },
+  "FJI": {
+    "text": "10 October 1970 (from the UK)",
+    "anchor": "FJ"
+  },
+  "FRA": {
+    "text": "no official date of independence: 486 (Frankish tribes unified under Merovingian kingship); 10 August 843 (Western Francia established from the division of the Carolingian Empire); 14 July 1789 (French monarchy overthrown); 22 September 1792 (First French Republic founded); 4 October 1958 (Fifth French Republic established)",
+    "anchor": "FR"
+  },
+  "FSM": {
+    "text": "3 November 1986 (from the US-administered UN trusteeship)",
+    "anchor": "FM"
+  },
+  "GAB": {
+    "text": "17 August 1960 (from France)",
+    "anchor": "GB"
+  },
+  "GBR": {
+    "text": "12 April 1927 (Royal and Parliamentary Titles Act establishes current name of the United Kingdom of Great Britain and Northern Ireland); notable earlier dates: 927 (minor English kingdoms united); 3 March 1284 (enactment of the Statute of Rhuddlan uniting England and Wales); 1536 (Act of Union formally incorporates England and Wales); 1 May 1707 (Acts of Union formally unite England and Scotland as Great Britain); 1 January 1801 (Acts of Union formally unite Great Britain and Ireland as the United Kingdom of Great Britain and Ireland); 6 December 1921 (Anglo-Irish Treaty formalizes partition of Ireland; six counties remain part of the United Kingdom as Northern Ireland)",
+    "anchor": "UK"
+  },
+  "GEO": {
+    "text": "9 April 1991 (from the Soviet Union)",
+    "anchor": "GG"
+  },
+  "GHA": {
+    "text": "6 March 1957 (from the UK)",
+    "anchor": "GH"
+  },
+  "GIN": {
+    "text": "2 October 1958 (from France)",
+    "anchor": "GV"
+  },
+  "GMB": {
+    "text": "18 February 1965 (from the UK)",
+    "anchor": "GA"
+  },
+  "GNB": {
+    "text": "24 September 1973 (declared); 10 September 1974 (from Portugal)",
+    "anchor": "PU"
+  },
+  "GNQ": {
+    "text": "12 October 1968 (from Spain)",
+    "anchor": "EK"
+  },
+  "GRC": {
+    "text": "1829 (from the Ottoman Empire)",
+    "anchor": "GR"
+  },
+  "GRD": {
+    "text": "7 February 1974 (from the UK)",
+    "anchor": "GJ"
+  },
+  "GTM": {
+    "text": "15 September 1821 (from Spain)",
+    "anchor": "GT"
+  },
+  "GUY": {
+    "text": "26 May 1966 (from the UK)",
+    "anchor": "GY"
+  },
+  "HND": {
+    "text": "15 September 1821 (from Spain)",
+    "anchor": "HO"
+  },
+  "HRV": {
+    "text": "25 June 1991 (from Yugoslavia)",
+    "anchor": "HR"
+  },
+  "HTI": {
+    "text": "1 January 1804 (from France)",
+    "anchor": "HA"
+  },
+  "HUN": {
+    "text": "16 November 1918 (republic proclaimed); notable earlier dates: 25 December 1000 (crowning of King STEPHEN I, traditional founding date); 30 March 1867 (dual monarchy of Austria-Hungary created)",
+    "anchor": "HU"
+  },
+  "IDN": {
+    "text": "17 August 1945 (declared); 27 December 1949 (by the Netherlands); note - in August 2005 the Netherlands announced that it had recognized de facto Indonesian independence on 17 August 1945",
+    "anchor": "ID"
+  },
+  "IND": {
+    "text": "15 August 1947 (from the UK)",
+    "anchor": "IN"
+  },
+  "IRL": {
+    "text": "6 December 1921 (from the UK by treaty)",
+    "anchor": "EI"
+  },
+  "IRN": {
+    "text": "1 April 1979 (Islamic Republic of Iran proclaimed); notable earlier dates: ca. 625 B.C. (unification of Iran under the Medes); ca. A.D. 1501 (Iran reunified under the Safavids); 12 December 1925 (modern Iran established under the Pahlavis)",
+    "anchor": "IR"
+  },
+  "IRQ": {
+    "text": "3 October 1932 (from League of Nations mandate under British administration); note - on 28 June 2004 the Coalition Provisional Authority transferred sovereignty to the Iraqi-controlled Government",
+    "anchor": "IZ"
+  },
+  "ISL": {
+    "text": "1 December 1918 (became a sovereign state under the Danish Crown); 17 June 1944 (from Denmark)",
+    "anchor": "IC"
+  },
+  "ISR": {
+    "text": "14 May 1948 (from League of Nations mandate under British administration)",
+    "anchor": "IS"
+  },
+  "ITA": {
+    "text": "17 March 1861 (Kingdom of Italy proclaimed; Italy was not finally unified until 1870)",
+    "anchor": "IT"
+  },
+  "JAM": {
+    "text": "6 August 1962 (from the UK)",
+    "anchor": "JM"
+  },
+  "JOR": {
+    "text": "25 May 1946 (from League of Nations mandate under British administration)",
+    "anchor": "JO"
+  },
+  "JPN": {
+    "text": "3 May 1947 (current constitution adopted as amendment to Meiji Constitution); notable earlier dates: 660 B.C. (traditional date of the founding of the nation by Emperor JIMMU); 29 November 1890 (Meiji Constitution provides for constitutional monarchy)",
+    "anchor": "JA"
+  },
+  "KAZ": {
+    "text": "16 December 1991 (from the Soviet Union)",
+    "anchor": "KZ"
+  },
+  "KEN": {
+    "text": "12 December 1963 (from the UK)",
+    "anchor": "KE"
+  },
+  "KGZ": {
+    "text": "31 August 1991 (from the Soviet Union)",
+    "anchor": "KG"
+  },
+  "KHM": {
+    "text": "9 November 1953 (from France)",
+    "anchor": "CB"
+  },
+  "KIR": {
+    "text": "12 July 1979 (from the UK)",
+    "anchor": "KR"
+  },
+  "KNA": {
+    "text": "19 September 1983 (from the UK)",
+    "anchor": "SC"
+  },
+  "KOR": {
+    "text": "15 August 1945 (from Japan)",
+    "anchor": "KS"
+  },
+  "KWT": {
+    "text": "19 June 1961 (from the UK)",
+    "anchor": "KU"
+  },
+  "LAO": {
+    "text": "19 July 1949 (from France)",
+    "anchor": "LA"
+  },
+  "LBN": {
+    "text": "22 November 1943 (from League of Nations mandate under French administration)",
+    "anchor": "LE"
+  },
+  "LBR": {
+    "text": "26 July 1847",
+    "anchor": "LI"
+  },
+  "LBY": {
+    "text": "24 December 1951 (from UN trusteeship)",
+    "anchor": "LY"
+  },
+  "LCA": {
+    "text": "22 February 1979 (from the UK)",
+    "anchor": "ST"
+  },
+  "LIE": {
+    "text": "23 January 1719 (Principality of Liechtenstein established); 12 July 1806 (independence from the Holy Roman Empire)",
+    "anchor": "LS"
+  },
+  "LKA": {
+    "text": "4 February 1948 (from the UK)",
+    "anchor": "CE"
+  },
+  "LSO": {
+    "text": "4 October 1966 (from the UK)",
+    "anchor": "LT"
+  },
+  "LTU": {
+    "text": "11 March 1990 (declared); 6 September 1991 (recognized by the Soviet Union)",
+    "anchor": "LH"
+  },
+  "LUX": {
+    "text": "1839 (from the Netherlands)",
+    "anchor": "LU"
+  },
+  "LVA": {
+    "text": "18 November 1918 (from the Soviet Russia)",
+    "anchor": "LG"
+  },
+  "MAR": {
+    "text": "2 March 1956 (from France)",
+    "anchor": "MO"
+  },
+  "MCO": {
+    "text": "1419 (beginning of permanent rule by the House of Grimaldi)",
+    "anchor": "MN"
+  },
+  "MDA": {
+    "text": "27 August 1991 (from the Soviet Union)",
+    "anchor": "MD"
+  },
+  "MDG": {
+    "text": "26 June 1960 (from France)",
+    "anchor": "MA"
+  },
+  "MDV": {
+    "text": "26 July 1965 (from the UK)",
+    "anchor": "MV"
+  },
+  "MEX": {
+    "text": "16 September 1810 (declared); 27 September 1821 (recognized by Spain)",
+    "anchor": "MX"
+  },
+  "MHL": {
+    "text": "21 October 1986 (from the US-administered UN trusteeship)",
+    "anchor": "RM"
+  },
+  "MKD": {
+    "text": "8 September 1991 (referendum by registered voters endorsed independence from Yugoslavia)",
+    "anchor": "MK"
+  },
+  "MLI": {
+    "text": "22 September 1960 (from France)",
+    "anchor": "ML"
+  },
+  "MLT": {
+    "text": "21 September 1964 (from the UK)",
+    "anchor": "MT"
+  },
+  "MMR": {
+    "text": "4 January 1948 (from the UK)",
+    "anchor": "BM"
+  },
+  "MNE": {
+    "text": "3 June 2006 (from Serbia and Montenegro)",
+    "anchor": "MJ"
+  },
+  "MNG": {
+    "text": "11 July 1921 (from China)",
+    "anchor": "MG"
+  },
+  "MOZ": {
+    "text": "25 June 1975 (from Portugal)",
+    "anchor": "MZ"
+  },
+  "MRT": {
+    "text": "28 November 1960 (from France)",
+    "anchor": "MR"
+  },
+  "MUS": {
+    "text": "12 March 1968 (from the UK)",
+    "anchor": "MP"
+  },
+  "MWI": {
+    "text": "6 July 1964 (from the UK)",
+    "anchor": "MI"
+  },
+  "MYS": {
+    "text": "31 August 1957 (from the UK)",
+    "anchor": "MY"
+  },
+  "NAM": {
+    "text": "21 March 1990 (from South African mandate)",
+    "anchor": "WA"
+  },
+  "NER": {
+    "text": "3 August 1960 (from France)",
+    "anchor": "NG"
+  },
+  "NGA": {
+    "text": "1 October 1960 (from the UK)",
+    "anchor": "NI"
+  },
+  "NIC": {
+    "text": "15 September 1821 (from Spain)",
+    "anchor": "NU"
+  },
+  "NLD": {
+    "text": "23 January 1579 (the northern provinces of the Low Countries conclude the Union of Utrecht breaking with Spain; on 26 July 1581 they formally declared their independence with an Act of Abjuration; however, it was not until 30 January 1648 and the Peace of Westphalia that Spain recognized this independence)",
+    "anchor": "NL"
+  },
+  "NOR": {
+    "text": "7 June 1905 (Norway declared the union with Sweden dissolved); 26 October 1905 (Sweden agreed to the repeal of the union)",
+    "anchor": "NO"
+  },
+  "NPL": {
+    "text": "1768 (unified by Prithvi Narayan SHAH)",
+    "anchor": "NP"
+  },
+  "NRU": {
+    "text": "31 January 1968 (from the Australia-, NZ-, and UK-administered UN trusteeship)",
+    "anchor": "NR"
+  },
+  "NZL": {
+    "text": "26 September 1907 (from the UK)",
+    "anchor": "NZ"
+  },
+  "OMN": {
+    "text": "1650 (expulsion of the Portuguese)",
+    "anchor": "MU"
+  },
+  "PAK": {
+    "text": "14 August 1947 (from British India)",
+    "anchor": "PK"
+  },
+  "PAN": {
+    "text": "3 November 1903 (from Colombia; became independent from Spain 28 November 1821)",
+    "anchor": "PM"
+  },
+  "PER": {
+    "text": "28 July 1821 (from Spain)",
+    "anchor": "PE"
+  },
+  "PHL": {
+    "text": "12 June 1898 (independence proclaimed from Spain); 4 July 1946 (from the US)",
+    "anchor": "RP"
+  },
+  "PLW": {
+    "text": "1 October 1994 (from the US-administered UN trusteeship)",
+    "anchor": "PS"
+  },
+  "PNG": {
+    "text": "16 September 1975 (from the Australian-administered UN trusteeship)",
+    "anchor": "PP"
+  },
+  "POL": {
+    "text": "11 November 1918 (republic proclaimed)",
+    "anchor": "PL"
+  },
+  "PRK": {
+    "text": "15 August 1945 (from Japan)",
+    "anchor": "KN"
+  },
+  "PRT": {
+    "text": "1143 (Kingdom of Portugal recognized); 5 October 1910 (republic proclaimed)",
+    "anchor": "PO"
+  },
+  "PRY": {
+    "text": "14 May 1811 (from Spain)",
+    "anchor": "PA"
+  },
+  "QAT": {
+    "text": "3 September 1971 (from the UK)",
+    "anchor": "QA"
+  },
+  "ROU": {
+    "text": "9 May 1877 (independence proclaimed from the Ottoman Empire; independence recognized 13 July 1878 by the Treaty of Berlin); 26 March 1881 (kingdom proclaimed); 30 December 1947 (republic proclaimed)",
+    "anchor": "RO"
+  },
+  "RUS": {
+    "text": "24 August 1991 (from the Soviet Union); notable earlier dates: 1157 (Principality of Vladimir-Suzdal created); 16 January 1547 (Tsardom of Muscovy established); 22 October 1721 (Russian Empire proclaimed); 30 December 1922 (Soviet Union established)",
+    "anchor": "RS"
+  },
+  "RWA": {
+    "text": "1 July 1962 (from Belgium-administered UN trusteeship)",
+    "anchor": "RW"
+  },
+  "SAU": {
+    "text": "23 September 1932 (unification of the kingdom)",
+    "anchor": "SA"
+  },
+  "SDN": {
+    "text": "1 January 1956 (from Egypt and the UK)",
+    "anchor": "SU"
+  },
+  "SEN": {
+    "text": "4 April 1960 (from France); note - complete independence achieved upon dissolution of federation with Mali on 20 August 1960",
+    "anchor": "SG"
+  },
+  "SGP": {
+    "text": "9 August 1965 (from Malaysian Federation)",
+    "anchor": "SN"
+  },
+  "SLB": {
+    "text": "7 July 1978 (from the UK)",
+    "anchor": "BP"
+  },
+  "SLE": {
+    "text": "27 April 1961 (from the UK)",
+    "anchor": "SL"
+  },
+  "SLV": {
+    "text": "15 September 1821 (from Spain)",
+    "anchor": "ES"
+  },
+  "SMR": {
+    "text": "3 September 301",
+    "anchor": "SM"
+  },
+  "SOM": {
+    "text": "1 July 1960 (from a merger of British Somaliland that became independent from the UK on 26 June 1960 and Italian Somaliland that became independent from the Italian-administered UN trusteeship on 1 July 1960 to form the Somali Republic)",
+    "anchor": "SO"
+  },
+  "SRB": {
+    "text": "5 June 2006 (from Serbia and Montenegro)",
+    "anchor": "RI"
+  },
+  "STP": {
+    "text": "12 July 1975 (from Portugal)",
+    "anchor": "TP"
+  },
+  "SUR": {
+    "text": "25 November 1975 (from the Netherlands)",
+    "anchor": "NS"
+  },
+  "SVK": {
+    "text": "1 January 1993 (Czechoslovakia split into the Czech Republic and Slovakia)",
+    "anchor": "LO"
+  },
+  "SVN": {
+    "text": "25 June 1991 (from Yugoslavia)",
+    "anchor": "SI"
+  },
+  "SWE": {
+    "text": "6 June 1523 (Gustav VASA elected king)",
+    "anchor": "SW"
+  },
+  "SWZ": {
+    "text": "6 September 1968 (from the UK)",
+    "anchor": "WZ"
+  },
+  "SYC": {
+    "text": "29 June 1976 (from the UK)",
+    "anchor": "SE"
+  },
+  "SYR": {
+    "text": "17 April 1946 (from League of Nations mandate under French administration)",
+    "anchor": "SY"
+  },
+  "TCD": {
+    "text": "11 August 1960 (from France)",
+    "anchor": "CD"
+  },
+  "TGO": {
+    "text": "27 April 1960 (from French-administered UN trusteeship)",
+    "anchor": "TO"
+  },
+  "THA": {
+    "text": "1238 (traditional founding date; never colonized)",
+    "anchor": "TH"
+  },
+  "TJK": {
+    "text": "9 September 1991 (from the Soviet Union)",
+    "anchor": "TI"
+  },
+  "TKM": {
+    "text": "27 October 1991 (from the Soviet Union)",
+    "anchor": "TX"
+  },
+  "TLS": {
+    "text": "28 November 1975 (independence proclaimed from Portugal); note - 20 May 2002 is the official date of international recognition of Timor-Leste's independence from Indonesia",
+    "anchor": "TT"
+  },
+  "TON": {
+    "text": "4 June 1970 (from UK protectorate)",
+    "anchor": "TN"
+  },
+  "TTO": {
+    "text": "31 August 1962 (from the UK)",
+    "anchor": "TD"
+  },
+  "TUN": {
+    "text": "20 March 1956 (from France)",
+    "anchor": "TS"
+  },
+  "TUR": {
+    "text": "29 October 1923 (successor state to the Ottoman Empire)",
+    "anchor": "TU"
+  },
+  "TUV": {
+    "text": "1 October 1978 (from the UK)",
+    "anchor": "TV"
+  },
+  "TZA": {
+    "text": "26 April 1964; Tanganyika became independent 9 December 1961 (from UK-administered UN trusteeship); Zanzibar became independent 19 December 1963 (from UK); Tanganyika united with Zanzibar 26 April 1964 to form the United Republic of Tanganyika and Zanzibar; renamed United Republic of Tanzania 29 October 1964",
+    "anchor": "TZ"
+  },
+  "UGA": {
+    "text": "9 October 1962 (from the UK)",
+    "anchor": "UG"
+  },
+  "UKR": {
+    "text": "24 August 1991 (from the Soviet Union)",
+    "anchor": "UP"
+  },
+  "URY": {
+    "text": "25 August 1825 (from Brazil)",
+    "anchor": "UY"
+  },
+  "USA": {
+    "text": "4 July 1776 (from Great Britain)",
+    "anchor": "US"
+  },
+  "UZB": {
+    "text": "1 September 1991 (from the Soviet Union)",
+    "anchor": "UZ"
+  },
+  "VAT": {
+    "text": "11 February 1929 (from Italy); note - the three treaties signed with Italy on 11 February 1929 acknowledged, among other things, the full sovereignty of the Vatican and established its territorial extent; however, the origin of the Papal States, which over the years have varied considerably in extent, may be traced back to the 8th century",
+    "anchor": "VT"
+  },
+  "VCT": {
+    "text": "27 October 1979 (from the UK)",
+    "anchor": "VC"
+  },
+  "VEN": {
+    "text": "5 July 1811 (from Spain)",
+    "anchor": "VE"
+  },
+  "VNM": {
+    "text": "2 September 1945 (from France)",
+    "anchor": "VM"
+  },
+  "VUT": {
+    "text": "30 July 1980 (from France and the UK)",
+    "anchor": "NH"
+  },
+  "WSM": {
+    "text": "1 January 1962 (from New Zealand-administered UN trusteeship)",
+    "anchor": "WS"
+  },
+  "YEM": {
+    "text": "22 May 1990 (Republic of Yemen was established with the merger of the Yemen Arab Republic [Yemen (Sanaa) or North Yemen] and the Marxist-dominated People's Democratic Republic of Yemen [Yemen (Aden) or South Yemen]); note - previously North Yemen became independent in November 1918 (from the Ottoman Empire) and became a republic with the overthrow of the theocratic Imamate in 1962; South Yemen became independent on 30 November 1967 (from the UK)",
+    "anchor": "YM"
+  },
+  "ZAF": {
+    "text": "31 May 1910 (Union of South Africa formed from four British colonies: Cape Colony, Natal, Transvaal, and Orange Free State); 31 May 1961 (republic declared); 27 April 1994 (majority rule)",
+    "anchor": "SF"
+  },
+  "ZMB": {
+    "text": "24 October 1964 (from the UK)",
+    "anchor": "ZA"
+  },
+  "ZWE": {
+    "text": "18 April 1980 (from the UK)",
+    "anchor": "ZI"
+  }
+}

@@ -1,0 +1,2732 @@
+{
+  "DZA": {
+    "land_area": "2,381,740 km²",
+    "land_area_km2": 2381740,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=DZ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=DZ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "AGO": {
+    "land_area": "1,246,700 km²",
+    "land_area_km2": 1246700,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AO",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AO"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BEN": {
+    "land_area": "112,760 km²",
+    "land_area_km2": 112760,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BJ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BJ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BWA": {
+    "land_area": "566,730 km²",
+    "land_area_km2": 566730,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BW",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BW"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BFA": {
+    "land_area": "273,600 km²",
+    "land_area_km2": 273600,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BF",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BF"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BDI": {
+    "land_area": "25,680 km²",
+    "land_area_km2": 25680,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BI",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BI"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "CPV": {
+    "land_area": "4,030 km²",
+    "land_area_km2": 4030,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CV",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CV"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "CMR": {
+    "land_area": "472,710 km²",
+    "land_area_km2": 472710,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CM",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CM"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "CAF": {
+    "land_area": "622,980 km²",
+    "land_area_km2": 622980,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CF",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CF"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "TCD": {
+    "land_area": "1,259,200 km²",
+    "land_area_km2": 1259200,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TD",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TD"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "COM": {
+    "land_area": "1,869.7 km²",
+    "land_area_km2": 1869.7,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KM",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KM"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "CIV": {
+    "land_area": "318,000 km²",
+    "land_area_km2": 318000,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CI",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CI"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "COD": {
+    "land_area": "2,267,050 km²",
+    "land_area_km2": 2267050,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CD",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CD"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "DJI": {
+    "land_area": "23,180 km²",
+    "land_area_km2": 23180,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=DJ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=DJ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "EGY": {
+    "land_area": "995,450 km²",
+    "land_area_km2": 995450,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=EG",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=EG"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "GNQ": {
+    "land_area": "28,051.5 km²",
+    "land_area_km2": 28051.5,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GQ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GQ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ERI": {
+    "land_area": "120,800 km²",
+    "land_area_km2": 120800,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ER",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ER"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SWZ": {
+    "land_area": "17,200 km²",
+    "land_area_km2": 17200,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SZ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SZ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ETH": {
+    "land_area": "1,122,134.8 km²",
+    "land_area_km2": 1122134.8,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ET",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ET"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "GAB": {
+    "land_area": "257,670 km²",
+    "land_area_km2": 257670,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GA",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GA"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "GMB": {
+    "land_area": "10,120 km²",
+    "land_area_km2": 10120,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GM",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GM"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "GHA": {
+    "land_area": "227,533 km²",
+    "land_area_km2": 227533,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GH",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GH"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "GIN": {
+    "land_area": "245,720 km²",
+    "land_area_km2": 245720,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GN",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GN"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "GNB": {
+    "land_area": "28,120 km²",
+    "land_area_km2": 28120,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GW",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GW"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "KEN": {
+    "land_area": "580,880 km²",
+    "land_area_km2": 580880,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KE",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KE"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "LSO": {
+    "land_area": "30,360 km²",
+    "land_area_km2": 30360,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LS",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LS"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "LBR": {
+    "land_area": "96,320 km²",
+    "land_area_km2": 96320,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "LBY": {
+    "land_area": "1,759,540 km²",
+    "land_area_km2": 1759540,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LY",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LY"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MDG": {
+    "land_area": "581,800 km²",
+    "land_area_km2": 581800,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MG",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MG"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MWI": {
+    "land_area": "94,280 km²",
+    "land_area_km2": 94280,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MW",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MW"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MLI": {
+    "land_area": "1,220,190 km²",
+    "land_area_km2": 1220190,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ML",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ML"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MRT": {
+    "land_area": "1,030,700 km²",
+    "land_area_km2": 1030700,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MUS": {
+    "land_area": "2,000 km²",
+    "land_area_km2": 2000,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MU",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MU"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MAR": {
+    "land_area": "446,300 km²",
+    "land_area_km2": 446300,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MA",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MA"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MOZ": {
+    "land_area": "786,380 km²",
+    "land_area_km2": 786380,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MZ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MZ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "NAM": {
+    "land_area": "823,290 km²",
+    "land_area_km2": 823290,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NA",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NA"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "NER": {
+    "land_area": "1,266,700 km²",
+    "land_area_km2": 1266700,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NE",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NE"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "NGA": {
+    "land_area": "910,770 km²",
+    "land_area_km2": 910770,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NG",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NG"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "COG": {
+    "land_area": "341,500 km²",
+    "land_area_km2": 341500,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CG",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CG"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "RWA": {
+    "land_area": "23,762.988 km²",
+    "land_area_km2": 23762.988,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=RW",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=RW"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SEN": {
+    "land_area": "192,530 km²",
+    "land_area_km2": 192530,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SN",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SN"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SYC": {
+    "land_area": "457 km²",
+    "land_area_km2": 457,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SC",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SC"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SLE": {
+    "land_area": "72,180 km²",
+    "land_area_km2": 72180,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SL",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SL"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SOM": {
+    "land_area": "627,340 km²",
+    "land_area_km2": 627340,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SO",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SO"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ZAF": {
+    "land_area": "1,213,090 km²",
+    "land_area_km2": 1213090,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ZA",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ZA"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SSD": {
+    "land_area": "631,930 km²",
+    "land_area_km2": 631930,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SS",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SS"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SDN": {
+    "land_area": "1,868,000 km²",
+    "land_area_km2": 1868000,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SD",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SD"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "STP": {
+    "land_area": "960 km²",
+    "land_area_km2": 960,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ST",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ST"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "TZA": {
+    "land_area": "884,000 km²",
+    "land_area_km2": 884000,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TZ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TZ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "TGO": {
+    "land_area": "54,390 km²",
+    "land_area_km2": 54390,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TG",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TG"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "TUN": {
+    "land_area": "155,360 km²",
+    "land_area_km2": 155360,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TN",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TN"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "UGA": {
+    "land_area": "200,520 km²",
+    "land_area_km2": 200520,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=UG",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=UG"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ZMB": {
+    "land_area": "743,390 km²",
+    "land_area_km2": 743390,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ZM",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ZM"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ZWE": {
+    "land_area": "386,850 km²",
+    "land_area_km2": 386850,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ZW",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ZW"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "AFG": {
+    "land_area": "652,230 km²",
+    "land_area_km2": 652230,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AF",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AF"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ARM": {
+    "land_area": "28,199.4 km²",
+    "land_area_km2": 28199.4,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AM",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AM"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "AZE": {
+    "land_area": "82,650 km²",
+    "land_area_km2": 82650,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AZ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AZ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BHR": {
+    "land_area": "800 km²",
+    "land_area_km2": 800,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BH",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BH"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BGD": {
+    "land_area": "130,170 km²",
+    "land_area_km2": 130170,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BD",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BD"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BTN": {
+    "land_area": "38,140 km²",
+    "land_area_km2": 38140,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BT",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BT"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BRN": {
+    "land_area": "5,270 km²",
+    "land_area_km2": 5270,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BN",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BN"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "KHM": {
+    "land_area": "176,520 km²",
+    "land_area_km2": 176520,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KH",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KH"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "CHN": {
+    "land_area": "9,388,210 km²",
+    "land_area_km2": 9388210,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CN",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CN"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "CYP": {
+    "land_area": "9,240 km²",
+    "land_area_km2": 9240,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CY",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CY"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "GEO": {
+    "land_area": "69,490 km²",
+    "land_area_km2": 69490,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GE",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GE"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "IND": {
+    "land_area": "2,973,190 km²",
+    "land_area_km2": 2973190,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IN",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IN"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "IDN": {
+    "land_area": "1,892,410.1 km²",
+    "land_area_km2": 1892410.1,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ID",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ID"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "IRN": {
+    "land_area": "1,622,500 km²",
+    "land_area_km2": 1622500,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "IRQ": {
+    "land_area": "434,130 km²",
+    "land_area_km2": 434130,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IQ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IQ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ISR": {
+    "land_area": "21,640 km²",
+    "land_area_km2": 21640,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IL",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IL"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "JPN": {
+    "land_area": "364,500 km²",
+    "land_area_km2": 364500,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=JP",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=JP"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "JOR": {
+    "land_area": "88,794 km²",
+    "land_area_km2": 88794,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=JO",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=JO"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "KAZ": {
+    "land_area": "2,699,700 km²",
+    "land_area_km2": 2699700,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KZ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KZ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "KWT": {
+    "land_area": "17,820 km²",
+    "land_area_km2": 17820,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KW",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KW"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "KGZ": {
+    "land_area": "191,800 km²",
+    "land_area_km2": 191800,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KG",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KG"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "LAO": {
+    "land_area": "230,800 km²",
+    "land_area_km2": 230800,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LA",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LA"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "LBN": {
+    "land_area": "10,230 km²",
+    "land_area_km2": 10230,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LB",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LB"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MYS": {
+    "land_area": "328,550 km²",
+    "land_area_km2": 328550,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MY",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MY"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MDV": {
+    "land_area": "298 km²",
+    "land_area_km2": 298,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MV",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MV"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MNG": {
+    "land_area": "1,558,500.846 km²",
+    "land_area_km2": 1558500.846,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MN",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MN"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MMR": {
+    "land_area": "652,670 km²",
+    "land_area_km2": 652670,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MM",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MM"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "NPL": {
+    "land_area": "143,350 km²",
+    "land_area_km2": 143350,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NP",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NP"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "PRK": {
+    "land_area": "120,410 km²",
+    "land_area_km2": 120410,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KP",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KP"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "OMN": {
+    "land_area": "309,500 km²",
+    "land_area_km2": 309500,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=OM",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=OM"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "PAK": {
+    "land_area": "770,880 km²",
+    "land_area_km2": 770880,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PK",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PK"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "PSE": {
+    "land_area": "6,025 km²",
+    "land_area_km2": 6025,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms. Source area: West Bank and Gaza.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PS",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PS"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "PHL": {
+    "land_area": "298,170 km²",
+    "land_area_km2": 298170,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PH",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PH"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "QAT": {
+    "land_area": "11,490 km²",
+    "land_area_km2": 11490,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=QA",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=QA"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SAU": {
+    "land_area": "2,149,690 km²",
+    "land_area_km2": 2149690,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SA",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SA"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SGP": {
+    "land_area": "724.8 km²",
+    "land_area_km2": 724.8,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SG",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SG"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "KOR": {
+    "land_area": "97,600 km²",
+    "land_area_km2": 97600,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "LKA": {
+    "land_area": "61,860 km²",
+    "land_area_km2": 61860,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LK",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LK"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SYR": {
+    "land_area": "183,630 km²",
+    "land_area_km2": 183630,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SY",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SY"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "TJK": {
+    "land_area": "138,790 km²",
+    "land_area_km2": 138790,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TJ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TJ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "THA": {
+    "land_area": "510,890 km²",
+    "land_area_km2": 510890,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TH",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TH"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "TLS": {
+    "land_area": "14,870 km²",
+    "land_area_km2": 14870,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TL",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TL"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "TKM": {
+    "land_area": "469,930 km²",
+    "land_area_km2": 469930,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TM",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TM"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "TUR": {
+    "land_area": "769,630 km²",
+    "land_area_km2": 769630,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ARE": {
+    "land_area": "71,020 km²",
+    "land_area_km2": 71020,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AE",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AE"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "UZB": {
+    "land_area": "438,510 km²",
+    "land_area_km2": 438510,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=UZ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=UZ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "VNM": {
+    "land_area": "313,429 km²",
+    "land_area_km2": 313429,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=VN",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=VN"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "YEM": {
+    "land_area": "527,968 km²",
+    "land_area_km2": 527968,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=YE",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=YE"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ALB": {
+    "land_area": "27,400 km²",
+    "land_area_km2": 27400,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AL",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AL"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "AND": {
+    "land_area": "468 km²",
+    "land_area_km2": 468,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AD",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AD"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "AUT": {
+    "land_area": "82,520 km²",
+    "land_area_km2": 82520,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AT",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AT"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BLR": {
+    "land_area": "202,976 km²",
+    "land_area_km2": 202976,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BY",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BY"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BEL": {
+    "land_area": "30,494.22 km²",
+    "land_area_km2": 30494.22,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BE",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BE"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BIH": {
+    "land_area": "51,200 km²",
+    "land_area_km2": 51200,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BA",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BA"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BGR": {
+    "land_area": "108,560 km²",
+    "land_area_km2": 108560,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BG",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BG"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "HRV": {
+    "land_area": "55,960 km²",
+    "land_area_km2": 55960,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=HR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=HR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "CZE": {
+    "land_area": "77,155.54 km²",
+    "land_area_km2": 77155.54,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CZ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CZ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "DNK": {
+    "land_area": "40,000 km²",
+    "land_area_km2": 40000,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=DK",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=DK"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "EST": {
+    "land_area": "42,730 km²",
+    "land_area_km2": 42730,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=EE",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=EE"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "FIN": {
+    "land_area": "304,000 km²",
+    "land_area_km2": 304000,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=FI",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=FI"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "FRA": {
+    "land_area": "538,950 km²",
+    "land_area_km2": 538950,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=FR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=FR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "DEU": {
+    "land_area": "349,430 km²",
+    "land_area_km2": 349430,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=DE",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=DE"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "GRC": {
+    "land_area": "128,900 km²",
+    "land_area_km2": 128900,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "HUN": {
+    "land_area": "91,260 km²",
+    "land_area_km2": 91260,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=HU",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=HU"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ISL": {
+    "land_area": "100,830 km²",
+    "land_area_km2": 100830,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IS",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IS"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "IRL": {
+    "land_area": "68,890 km²",
+    "land_area_km2": 68890,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IE",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IE"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ITA": {
+    "land_area": "295,720 km²",
+    "land_area_km2": 295720,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IT",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=IT"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "LVA": {
+    "land_area": "62,230 km²",
+    "land_area_km2": 62230,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LV",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LV"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "LIE": {
+    "land_area": "160 km²",
+    "land_area_km2": 160,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LI",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LI"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "LTU": {
+    "land_area": "62,590 km²",
+    "land_area_km2": 62590,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LT",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LT"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "LUX": {
+    "land_area": "2,574.46 km²",
+    "land_area_km2": 2574.46,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LU",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LU"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MLT": {
+    "land_area": "315.15 km²",
+    "land_area_km2": 315.15,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MT",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MT"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MDA": {
+    "land_area": "32,930 km²",
+    "land_area_km2": 32930,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MD",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MD"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MCO": {
+    "land_area": "2.084 km²",
+    "land_area_km2": 2.084,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MC",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MC"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MNE": {
+    "land_area": "13,450 km²",
+    "land_area_km2": 13450,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ME",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ME"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "NLD": {
+    "land_area": "33,670 km²",
+    "land_area_km2": 33670,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NL",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NL"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MKD": {
+    "land_area": "25,220 km²",
+    "land_area_km2": 25220,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MK",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MK"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "NOR": {
+    "land_area": "364,270 km²",
+    "land_area_km2": 364270,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NO",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NO"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "POL": {
+    "land_area": "306,070 km²",
+    "land_area_km2": 306070,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PL",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PL"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "PRT": {
+    "land_area": "91,605.6 km²",
+    "land_area_km2": 91605.6,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PT",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PT"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ROU": {
+    "land_area": "230,080 km²",
+    "land_area_km2": 230080,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=RO",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=RO"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "RUS": {
+    "land_area": "16,376,870 km²",
+    "land_area_km2": 16376870,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=RU",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=RU"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SMR": {
+    "land_area": "61.2 km²",
+    "land_area_km2": 61.2,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SM",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SM"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SRB": {
+    "land_area": "87,588.7 km²",
+    "land_area_km2": 87588.7,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=RS",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=RS"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SVK": {
+    "land_area": "48,080 km²",
+    "land_area_km2": 48080,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SK",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SK"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SVN": {
+    "land_area": "20,134.5 km²",
+    "land_area_km2": 20134.5,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SI",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SI"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ESP": {
+    "land_area": "499,685.509 km²",
+    "land_area_km2": 499685.509,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ES",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=ES"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SWE": {
+    "land_area": "407,270 km²",
+    "land_area_km2": 407270,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SE",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SE"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "CHE": {
+    "land_area": "39,509.63 km²",
+    "land_area_km2": 39509.63,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CH",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CH"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "UKR": {
+    "land_area": "579,400 km²",
+    "land_area_km2": 579400,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=UA",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=UA"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "GBR": {
+    "land_area": "241,930 km²",
+    "land_area_km2": 241930,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GB",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GB"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "VAT": {
+    "land_area": "0.44 km²",
+    "land_area_km2": 0.44,
+    "land_area_year": null,
+    "land_area_note": "Official territory figure (44 hectares); source does not specify a reference year.",
+    "land_area_source": "https://www.vaticanstate.va/en/state-and-government/general-informations/geography.html",
+    "land_area_sources": [
+      [
+        "Land area: Vatican City government",
+        "https://www.vaticanstate.va/en/state-and-government/general-informations/geography.html"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ATG": {
+    "land_area": "440.298 km²",
+    "land_area_km2": 440.298,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AG",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AG"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BHS": {
+    "land_area": "10,010 km²",
+    "land_area_km2": 10010,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BS",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BS"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BRB": {
+    "land_area": "431 km²",
+    "land_area_km2": 431,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BB",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BB"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BLZ": {
+    "land_area": "22,810 km²",
+    "land_area_km2": 22810,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BZ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BZ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "CAN": {
+    "land_area": "8,788,700 km²",
+    "land_area_km2": 8788700,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CA",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CA"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "CRI": {
+    "land_area": "50,560 km²",
+    "land_area_km2": 50560,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "CUB": {
+    "land_area": "103,800 km²",
+    "land_area_km2": 103800,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CU",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CU"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "DMA": {
+    "land_area": "751 km²",
+    "land_area_km2": 751,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=DM",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=DM"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "DOM": {
+    "land_area": "48,198.02 km²",
+    "land_area_km2": 48198.02,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=DO",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=DO"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SLV": {
+    "land_area": "20,720 km²",
+    "land_area_km2": 20720,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SV",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SV"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "GRD": {
+    "land_area": "344 km²",
+    "land_area_km2": 344,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GD",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GD"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "GTM": {
+    "land_area": "107,160 km²",
+    "land_area_km2": 107160,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GT",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GT"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "HTI": {
+    "land_area": "27,560 km²",
+    "land_area_km2": 27560,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=HT",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=HT"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "HND": {
+    "land_area": "111,890 km²",
+    "land_area_km2": 111890,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=HN",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=HN"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "JAM": {
+    "land_area": "10,830 km²",
+    "land_area_km2": 10830,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=JM",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=JM"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MEX": {
+    "land_area": "1,943,950 km²",
+    "land_area_km2": 1943950,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MX",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MX"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "NIC": {
+    "land_area": "120,340 km²",
+    "land_area_km2": 120340,
+    "land_area_year": 2023,
+    "land_area_note": "2023 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NI",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NI"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "PAN": {
+    "land_area": "74,180 km²",
+    "land_area_km2": 74180,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PA",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PA"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "KNA": {
+    "land_area": "261 km²",
+    "land_area_km2": 261,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KN",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KN"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "LCA": {
+    "land_area": "610 km²",
+    "land_area_km2": 610,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LC",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=LC"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "VCT": {
+    "land_area": "389 km²",
+    "land_area_km2": 389,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=VC",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=VC"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "TTO": {
+    "land_area": "5,128 km²",
+    "land_area_km2": 5128,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TT",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TT"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "USA": {
+    "land_area": "9,147,420 km²",
+    "land_area_km2": 9147420,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=US",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=US"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "AUS": {
+    "land_area": "7,688,287 km²",
+    "land_area_km2": 7688287,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AU",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AU"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "FSM": {
+    "land_area": "701 km²",
+    "land_area_km2": 701,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=FM",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=FM"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "FJI": {
+    "land_area": "18,333 km²",
+    "land_area_km2": 18333,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=FJ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=FJ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "KIR": {
+    "land_area": "811 km²",
+    "land_area_km2": 811,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KI",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=KI"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "MHL": {
+    "land_area": "181 km²",
+    "land_area_km2": 181,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MH",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=MH"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "NRU": {
+    "land_area": "21 km²",
+    "land_area_km2": 21,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "NZL": {
+    "land_area": "263,310 km²",
+    "land_area_km2": 263310,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NZ",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=NZ"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "PLW": {
+    "land_area": "460 km²",
+    "land_area_km2": 460,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PW",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PW"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "PNG": {
+    "land_area": "452,860 km²",
+    "land_area_km2": 452860,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PG",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PG"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "WSM": {
+    "land_area": "2,780 km²",
+    "land_area_km2": 2780,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=WS",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=WS"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SLB": {
+    "land_area": "27,990 km²",
+    "land_area_km2": 27990,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SB",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SB"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "TON": {
+    "land_area": "720 km²",
+    "land_area_km2": 720,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TO",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TO"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "TUV": {
+    "land_area": "26 km²",
+    "land_area_km2": 26,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TV",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=TV"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "VUT": {
+    "land_area": "12,189 km²",
+    "land_area_km2": 12189,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=VU",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=VU"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ARG": {
+    "land_area": "2,736,690 km²",
+    "land_area_km2": 2736690,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=AR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BOL": {
+    "land_area": "1,087,959.02 km²",
+    "land_area_km2": 1087959.02,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BO",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BO"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "BRA": {
+    "land_area": "8,358,140 km²",
+    "land_area_km2": 8358140,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=BR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "CHL": {
+    "land_area": "742,031.98 km²",
+    "land_area_km2": 742031.98,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CL",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CL"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "COL": {
+    "land_area": "1,109,500 km²",
+    "land_area_km2": 1109500,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CO",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=CO"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "ECU": {
+    "land_area": "248,360 km²",
+    "land_area_km2": 248360,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=EC",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=EC"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "GUY": {
+    "land_area": "211,140 km²",
+    "land_area_km2": 211140,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GY",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=GY"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "PRY": {
+    "land_area": "396,012.03 km²",
+    "land_area_km2": 396012.03,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PY",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PY"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "PER": {
+    "land_area": "1,280,000 km²",
+    "land_area_km2": 1280000,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PE",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=PE"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "SUR": {
+    "land_area": "160,507.61 km²",
+    "land_area_km2": 160507.61,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SR",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SR"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "URY": {
+    "land_area": "175,016 km²",
+    "land_area_km2": 175016,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=UY",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=UY"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  },
+  "VEN": {
+    "land_area": "882,050 km²",
+    "land_area_km2": 882050,
+    "land_area_year": 2024,
+    "land_area_note": "2024 · World Bank / FAO. Excludes inland water; geographic coverage follows the source, not combined overseas realms.",
+    "land_area_source": "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=VE",
+    "land_area_sources": [
+      [
+        "Land area: World Bank / FAO",
+        "https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=VE"
+      ]
+    ],
+    "land_area_checked": "2026-12-09"
+  }
+}

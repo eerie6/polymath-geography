@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path('study-guide-template.html')
+s=p.read_text(encoding='utf-8')
+s=s.replace('</style></head>','</style><style>.locator{display:block;width:100%;max-width:520px;margin:12px auto}</style></head>')
+s=s.replace('<label>Country<select','<label id="country-label">Country<select')
+s=s.replace("function render(){const r=items[index],mode=$('mode').value;", "function render(){const r=items[index],mode=$('mode').value;$('country-label').hidden=['map','flag'].includes(mode)&&!revealed;")
+s=s.replace('<div class="details"><section>', '<img class="locator" src="${r.locator}" alt="World location"><div class="details"><section>')
+s=s.replace("esc(r.neighbors.join(' · ')||'None')", "esc(r.neighbors.map((n,i)=>`${i+1}. ${n}`).join(' · ')||'None')")
+s=s.replace('alt="Identify the country highlighted in blue">`', 'alt="Identify the country highlighted in blue"><p style="font-size:15px">${esc(r.neighbors.map((n,i)=>`${i+1}. ${n}`).join(\' · \')||\'No land neighbors\')}</p><img class="locator" src="${r.locator}" alt="World location">`')
+p.write_text(s,encoding='utf-8')

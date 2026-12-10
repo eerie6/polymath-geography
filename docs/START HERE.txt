@@ -1,0 +1,125 @@
+POLYMATH PROTOCOL — GEOGRAPHY STUDY KIT
+Prepared 8 December 2026
+
+START HERE
+1. Copy "Polymath Geography.apkg" to your Android phone.
+2. Open the file with AnkiDroid, or use AnkiDroid's Import option and select it.
+3. Study a continent subdeck. Start with 5–10 new cards a day and adjust to your review time.
+4. Every answer shows: 1 flag; 2 country name and capital; 3 maps and neighbors;
+   4 known for; 5 why this place matters; 6 languages and visual recognition;
+   7 physical geography; 8 climate and seasons; 9 currency; 10 population;
+   11 founding / independence; 12 land area.
+5. Dark mode is the default. The offline guide has a Light mode / Dark mode toggle.
+   Download the HTML and open it in a browser on Android. All study content is embedded.
+6. Import the new APKG without deleting your deck. The upgrade test preserved review
+   scheduling. Anki may retain old map files as unused media after importing revised maps.
+
+NEW SECTIONS AND SOURCES
+Capital exceptions and source links are in each profile. Terrain and climate are broad
+historical reference descriptions, not live forecasts or recent climate normals.
+Why this place matters contains editorial learning connections grounded in those facts.
+See Geography expansion sources.json for the per-country provenance.
+
+WHAT IS INCLUDED
+195 country profiles, with 4 focused recall cards each (780 cards total): map recognition,
+flag recognition, languages, and two known-for anchors. The main study guide also has a
+Country → neighbors quiz. In Anki, you can practice neighbor recall by covering the map key.
+The HTML study guide is a single offline file: open it in a browser. It includes continent
+filters, country selection, study mode and reveal-answer quizzes. No account or paid service
+is needed. Source links require internet; images and study interactions do not.
+
+CONTINENTS
+Africa: 54 countries / 216 Anki cards
+Asia: 48 countries / 192 Anki cards
+Europe: 44 countries / 176 Anki cards
+North America: 23 countries / 92 Anki cards
+South America: 12 countries / 48 Anki cards
+Oceania: 14 countries / 56 Anki cards
+
+North America includes Central America and the Caribbean. Oceania includes Australia and
+Pacific island countries. Antarctica has no sovereign countries and therefore no country
+cards. Transcontinental states are filed once: Russia in Europe; Türkiye and Kazakhstan in
+Asia; Egypt in Africa. Cyprus and Timor-Leste are in Asia in this study grouping.
+
+SCOPE AND INTERPRETATION
+Land area: latest non-null World Bank / FAO AG.LND.TOTL.K2 observation per country,
+with the year displayed; excludes inland water, continental shelf claims and EEZs.
+Geographic coverage follows the source, not combined overseas realms. Vatican City
+uses its government figure of 0.44 km². Checked 9 December 2026.
+World Bank data: CC BY 4.0; source audit: Land area sources.json.
+
+Population: UN WPP 2024 medium projections for 1 July 2026, including the UN correction
+file for Togo. These are rounded projections, not current census counts. Coverage follows
+UN country/area definitions, not combined overseas realms. Checked 9 December 2026.
+History: government/UN sources and a historical CIA World Factbook archive hosted by MIT.
+Dates distinguish independence, unification, restoration, constitutional milestones and
+traditional origins. There is no single exact founding year for every country.
+Country-specific source links appear in each profile. The population/history source audit
+is included as Population and history sources.json.
+
+Currency entries were checked 8 December 2026 against the SIX ISO 4217 register
+(published 17 September 2026) and linked usage sources. They cover main currencies
+and selected significant parallel/regional uses, not every locally accepted payment method.
+Currency register: https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html
+
+The core list is the 193 UN members plus Palestine and Vatican City (Holy See). It is a
+defined learning checklist, not a claim that statehood questions are universally settled.
+Kosovo and Western Sahara appear as separately labeled neighboring entities where relevant,
+but do not have core cards. Taiwan and other territories can be a later extension.
+
+"Main language(s)" is a learning summary of major everyday, shared and/or official languages.
+It is not a complete list or a population ranking. Multilingual countries are not reduced
+to a single language. A language labeled official need not be the main home language.
+"Known for" means selected educational memory anchors, not an objective popularity ranking
+or a complete description of a country's people and culture. These are original concise
+editorial summaries; the country-overview links are further reading, not claim-by-claim citations.
+
+MAP CONVENTIONS
+Blue = target country. Amber = its listed land neighbors. Gray = other land.
+Numbered badges match the full neighbor-name key beneath the map. North is up.
+Neighbors include borders along inland rivers and lakes; sea boundaries and bridge/causeway
+connections are excluded. Overseas land borders are included with insets and explicit notes
+for France, the Kingdoms of Denmark and the Netherlands, and UK sovereign territories.
+Maps are generalized study illustrations from Natural Earth 1:10m data, not cadastral or
+navigation maps, and not up-to-the-minute military-control maps. Tiny islands and enclaves
+may be simplified; all listed neighbors are represented and numbered. Insets use different
+scales. Remote islands without land borders may be omitted from mainland-focused panels.
+The 2022 Canada–Denmark boundary is marked by location; its tiny dividing line is not
+resolved in the source geometry. Disputed situations have country-specific notes.
+
+FLAGS
+Flags are stored as actual SVG images, not emoji. Syria uses the green-white-black,
+three-red-star design adopted in 2025. Afghanistan uses the white flag of the de facto
+authorities, with a note about the former republic tricolor.
+
+SOURCES AND CREDITS
+Country checklist: https://www.un.org/en/model-united-nations/un-glance
+Country metadata: https://github.com/mledoze/countries (ODbL-1.0; see accompanying license).
+Metadata was used as a starting point; languages and border corrections are editorial.
+Made with Natural Earth: https://www.naturalearthdata.com/ — public-domain map data.
+Vatican City detail: geoBoundaries / Wikimedia Commons, public domain, 2017 outline.
+https://www.geoboundaries.org/api/current/gbOpen/VAT/ADM0/
+The Crimea outline is reassigned from Natural Earth's disputed-area layer to Ukraine
+to match its internationally recognized country outline; this is not a control map.
+Flag images: https://github.com/hampusborgos/country-flags — repository identifies the
+flag designs as public domain, sourced largely from Wikimedia Commons.
+Afghanistan flag override: Wikimedia Commons, File:Flag of the Taliban.svg; public domain,
+vector by Lexicon. https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg
+Country-overview and flag links are included on each profile.
+
+Selected checks:
+Canada/Denmark: https://www.canada.ca/en/global-affairs/news/2022/06/boundary-dispute.html
+UK/Cyprus: https://commonslibrary.parliament.uk/research-briefings/cbp-10540/
+Syria flag: https://en.wikipedia.org/wiki/Flag_of_Syria
+Afghanistan flag: https://mfa.gov.af/en/flag-and-symbol/
+Sri Lanka geography: https://www.tourismsrilanka.org/about-sri-lanka/geography/
+Further landmark research: https://whc.unesco.org/en/list/
+
+REUSE AND REBUILD
+The adapted country database is supplied as countries.json under ODbL-1.0, with source
+attribution retained. Map images are made from public-domain Natural Earth data. The source
+script and editorial content remain in the parent workspace for future corrections.
+Validation checks cover country counts, complete fields, packaged media, card counts, and
+whether every listed neighbor is shown and numbered on its country's map. Representative
+map layouts are visually inspected. This is not a claim of exhaustive scholarly fact-checking
+or an on-device AnkiDroid import test.

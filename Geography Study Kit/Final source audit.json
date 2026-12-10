@@ -1,0 +1,1588 @@
+{
+  "review_date": "2026-12-09",
+  "profiles": 195,
+  "palestine_included": true,
+  "palestine_continent": "Asia",
+  "palestine_neighbors": [
+    "Egypt",
+    "Israel",
+    "Jordan"
+  ],
+  "automated_checks": [
+    {
+      "iso": "DZA",
+      "name": "Algeria",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "AGO",
+      "name": "Angola",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BEN",
+      "name": "Benin",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BWA",
+      "name": "Botswana",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BFA",
+      "name": "Burkina Faso",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BDI",
+      "name": "Burundi",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "CPV",
+      "name": "Cabo Verde",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "CMR",
+      "name": "Cameroon",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "CAF",
+      "name": "Central African Republic",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "TCD",
+      "name": "Chad",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "COM",
+      "name": "Comoros",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "CIV",
+      "name": "Côte d’Ivoire",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "COD",
+      "name": "Democratic Republic of the Congo",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "DJI",
+      "name": "Djibouti",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "EGY",
+      "name": "Egypt",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "GNQ",
+      "name": "Equatorial Guinea",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ERI",
+      "name": "Eritrea",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SWZ",
+      "name": "Eswatini",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ETH",
+      "name": "Ethiopia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "GAB",
+      "name": "Gabon",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "GMB",
+      "name": "Gambia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "GHA",
+      "name": "Ghana",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "GIN",
+      "name": "Guinea",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "GNB",
+      "name": "Guinea-Bissau",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "KEN",
+      "name": "Kenya",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "LSO",
+      "name": "Lesotho",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "LBR",
+      "name": "Liberia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "LBY",
+      "name": "Libya",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MDG",
+      "name": "Madagascar",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MWI",
+      "name": "Malawi",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MLI",
+      "name": "Mali",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MRT",
+      "name": "Mauritania",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MUS",
+      "name": "Mauritius",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MAR",
+      "name": "Morocco",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MOZ",
+      "name": "Mozambique",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "NAM",
+      "name": "Namibia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "NER",
+      "name": "Niger",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "NGA",
+      "name": "Nigeria",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "COG",
+      "name": "Republic of the Congo",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "RWA",
+      "name": "Rwanda",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SEN",
+      "name": "Senegal",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SYC",
+      "name": "Seychelles",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SLE",
+      "name": "Sierra Leone",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SOM",
+      "name": "Somalia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ZAF",
+      "name": "South Africa",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SSD",
+      "name": "South Sudan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SDN",
+      "name": "Sudan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "STP",
+      "name": "São Tomé and Príncipe",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "TZA",
+      "name": "Tanzania",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "TGO",
+      "name": "Togo",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "TUN",
+      "name": "Tunisia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "UGA",
+      "name": "Uganda",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ZMB",
+      "name": "Zambia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ZWE",
+      "name": "Zimbabwe",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "AFG",
+      "name": "Afghanistan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ARM",
+      "name": "Armenia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "AZE",
+      "name": "Azerbaijan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BHR",
+      "name": "Bahrain",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BGD",
+      "name": "Bangladesh",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BTN",
+      "name": "Bhutan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BRN",
+      "name": "Brunei",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "KHM",
+      "name": "Cambodia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "CHN",
+      "name": "China",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "CYP",
+      "name": "Cyprus",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "GEO",
+      "name": "Georgia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "IND",
+      "name": "India",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "IDN",
+      "name": "Indonesia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "IRN",
+      "name": "Iran",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "IRQ",
+      "name": "Iraq",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ISR",
+      "name": "Israel",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "JPN",
+      "name": "Japan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "JOR",
+      "name": "Jordan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "KAZ",
+      "name": "Kazakhstan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "KWT",
+      "name": "Kuwait",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "KGZ",
+      "name": "Kyrgyzstan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "LAO",
+      "name": "Laos",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "LBN",
+      "name": "Lebanon",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MYS",
+      "name": "Malaysia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MDV",
+      "name": "Maldives",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MNG",
+      "name": "Mongolia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MMR",
+      "name": "Myanmar",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "NPL",
+      "name": "Nepal",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "PRK",
+      "name": "North Korea",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "OMN",
+      "name": "Oman",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "PAK",
+      "name": "Pakistan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "PSE",
+      "name": "Palestine",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "PHL",
+      "name": "Philippines",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "QAT",
+      "name": "Qatar",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SAU",
+      "name": "Saudi Arabia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SGP",
+      "name": "Singapore",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "KOR",
+      "name": "South Korea",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "LKA",
+      "name": "Sri Lanka",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SYR",
+      "name": "Syria",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "TJK",
+      "name": "Tajikistan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "THA",
+      "name": "Thailand",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "TLS",
+      "name": "Timor-Leste",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "TKM",
+      "name": "Turkmenistan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "TUR",
+      "name": "Türkiye",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ARE",
+      "name": "United Arab Emirates",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "UZB",
+      "name": "Uzbekistan",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "VNM",
+      "name": "Vietnam",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "YEM",
+      "name": "Yemen",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ALB",
+      "name": "Albania",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "AND",
+      "name": "Andorra",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "AUT",
+      "name": "Austria",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BLR",
+      "name": "Belarus",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BEL",
+      "name": "Belgium",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BIH",
+      "name": "Bosnia and Herzegovina",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BGR",
+      "name": "Bulgaria",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "HRV",
+      "name": "Croatia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "CZE",
+      "name": "Czechia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "DNK",
+      "name": "Denmark",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "EST",
+      "name": "Estonia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "FIN",
+      "name": "Finland",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "FRA",
+      "name": "France",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "DEU",
+      "name": "Germany",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "GRC",
+      "name": "Greece",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "HUN",
+      "name": "Hungary",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ISL",
+      "name": "Iceland",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "IRL",
+      "name": "Ireland",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ITA",
+      "name": "Italy",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "LVA",
+      "name": "Latvia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "LIE",
+      "name": "Liechtenstein",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "LTU",
+      "name": "Lithuania",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "LUX",
+      "name": "Luxembourg",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MLT",
+      "name": "Malta",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MDA",
+      "name": "Moldova",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MCO",
+      "name": "Monaco",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MNE",
+      "name": "Montenegro",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "NLD",
+      "name": "Netherlands",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MKD",
+      "name": "North Macedonia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "NOR",
+      "name": "Norway",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "POL",
+      "name": "Poland",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "PRT",
+      "name": "Portugal",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ROU",
+      "name": "Romania",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "RUS",
+      "name": "Russia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SMR",
+      "name": "San Marino",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SRB",
+      "name": "Serbia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SVK",
+      "name": "Slovakia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SVN",
+      "name": "Slovenia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ESP",
+      "name": "Spain",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SWE",
+      "name": "Sweden",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "CHE",
+      "name": "Switzerland",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "UKR",
+      "name": "Ukraine",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "GBR",
+      "name": "United Kingdom",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "VAT",
+      "name": "Vatican City (Holy See)",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ATG",
+      "name": "Antigua and Barbuda",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BHS",
+      "name": "Bahamas",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BRB",
+      "name": "Barbados",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BLZ",
+      "name": "Belize",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "CAN",
+      "name": "Canada",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "CRI",
+      "name": "Costa Rica",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "CUB",
+      "name": "Cuba",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "DMA",
+      "name": "Dominica",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "DOM",
+      "name": "Dominican Republic",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SLV",
+      "name": "El Salvador",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "GRD",
+      "name": "Grenada",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "GTM",
+      "name": "Guatemala",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "HTI",
+      "name": "Haiti",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "HND",
+      "name": "Honduras",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "JAM",
+      "name": "Jamaica",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MEX",
+      "name": "Mexico",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "NIC",
+      "name": "Nicaragua",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "PAN",
+      "name": "Panama",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "KNA",
+      "name": "Saint Kitts and Nevis",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "LCA",
+      "name": "Saint Lucia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "VCT",
+      "name": "Saint Vincent and the Grenadines",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "TTO",
+      "name": "Trinidad and Tobago",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "USA",
+      "name": "United States",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "AUS",
+      "name": "Australia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "FSM",
+      "name": "Federated States of Micronesia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "FJI",
+      "name": "Fiji",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "KIR",
+      "name": "Kiribati",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "MHL",
+      "name": "Marshall Islands",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "NRU",
+      "name": "Nauru",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "NZL",
+      "name": "New Zealand",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "PLW",
+      "name": "Palau",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "PNG",
+      "name": "Papua New Guinea",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "WSM",
+      "name": "Samoa",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SLB",
+      "name": "Solomon Islands",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "TON",
+      "name": "Tonga",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "TUV",
+      "name": "Tuvalu",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "VUT",
+      "name": "Vanuatu",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ARG",
+      "name": "Argentina",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BOL",
+      "name": "Bolivia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "BRA",
+      "name": "Brazil",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "CHL",
+      "name": "Chile",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "COL",
+      "name": "Colombia",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "ECU",
+      "name": "Ecuador",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "GUY",
+      "name": "Guyana",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "PRY",
+      "name": "Paraguay",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "PER",
+      "name": "Peru",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "SUR",
+      "name": "Suriname",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "URY",
+      "name": "Uruguay",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    },
+    {
+      "iso": "VEN",
+      "name": "Venezuela",
+      "media_assignment_matches_iso": true,
+      "neighbor_order_matches_map_generator": true,
+      "geometry_valid": true,
+      "language_and_anchors_independently_verified": false
+    }
+  ],
+  "visual_spot_checks": [
+    "Palestine map: West Bank and Gaza highlighted; three neighbors numbered",
+    "Palestine SVG: black-white-green bands and red hoist triangle",
+    "Syria SVG: green-white-black bands and three red stars"
+  ],
+  "source_assessment": {
+    "population": "UN WPP official download; medium projections, dated",
+    "land_area": "World Bank / FAO and Vatican government, dated",
+    "currency": "SIX ISO register plus usage sources",
+    "history": "CIA historical archive plus government/UN corrections; milestones not universal founding dates",
+    "maps": "Natural Earth generalized geometry with documented editorial corrections; not a legal boundary authority",
+    "flags": "Community-maintained vector assets; source provenance is not independent verification of every flag",
+    "language_and_memory_anchors": "Editorial summaries with general further-reading links; exhaustive claim-level verification outstanding"
+  },
+  "certification": "Structural consistency checked; NOT an independent factual certification of every country fact or every boundary."
+}

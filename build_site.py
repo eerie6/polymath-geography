@@ -1,0 +1,33 @@
+"""Build the GitHub Pages version using only Python's standard library.
+The self-contained offline HTML remains a separate download.
+"""
+from pathlib import Path
+import json
+import shutil
+
+ROOT = Path(__file__).resolve().parent
+KIT = ROOT / 'Geography Study Kit'
+DEST = ROOT / 'docs'
+DEST.mkdir(exist_ok=True)
+rows = json.loads((KIT / 'countries.json').read_text(encoding='utf-8'))
+for row in rows:
+    for field in ('flag', 'map', 'locator'):
+        row[field] = 'media/' + Path(row[field]).name
+page = (ROOT / 'study-guide-template.html').read_text(encoding='utf-8')
+page = page.replace('/*COUNTRY_DATA*/[]', json.dumps(rows, ensure_ascii=False).replace('</', '<\\/'))
+page = page.replace('/*CHALLENGE_DATA*/{}', (ROOT / 'challenge-data.json').read_text(encoding='utf-8'))
+links = '<p class="downloads"><a href="../Geography%20Study%20Kit/Geography%20Study%20Guide.html" download>Download offline guide</a> · <a href="../Geography%20Study%20Kit/Polymath%20Geography.apkg" download>Download Anki deck</a></p>'
+# Downloads are placed inside the Pages publishing folder, so links also work at a project URL.
+links = links.replace('../Geography%20Study%20Kit/', 'downloads/')
+page = page.replace('</header>', links + '</header>', 1)
+page = page.replace('</head>', '<style>header .downloads a{color:#fff;text-decoration:underline}</style></head>', 1)
+(DEST / 'index.html').write_text(page, encoding='utf-8')
+(DEST / '.nojekyll').write_text('', encoding='utf-8')
+shutil.copytree(KIT / 'media', DEST / 'media', dirs_exist_ok=True)
+(DEST / 'downloads').mkdir(exist_ok=True)
+for name in ['Geography Study Guide.html', 'Polymath Geography.apkg']:
+    shutil.copy2(KIT / name, DEST / 'downloads' / name)
+for name in ['START HERE.txt', 'ODbL-LICENSE.txt']:
+    shutil.copy2(KIT / name, DEST / name)
+assert '/*COUNTRY_DATA*/' not in page and '/*CHALLENGE_DATA*/' not in page
+print(f'Built {DEST}: {len(rows)} countries; images loaded individually.')

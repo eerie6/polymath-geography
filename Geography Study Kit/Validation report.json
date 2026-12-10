@@ -1,0 +1,18 @@
+{
+  "country_profiles": 195,
+  "anki_cards": 780,
+  "embedded_media_files": 585,
+  "continent_counts": {
+    "Africa": 54,
+    "Asia": 48,
+    "Europe": 44,
+    "North America": 23,
+    "Oceania": 14,
+    "South America": 12
+  },
+  "all_listed_neighbors_shown_and_numbered": true,
+  "all_svg_flags_parse": true,
+  "apkg_zip_and_database_valid": true,
+  "validation_date": "2026-12-08",
+  "limitations": "No on-device AnkiDroid import test; country summaries are editorial, not exhaustively fact-checked."
+}

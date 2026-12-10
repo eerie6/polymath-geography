@@ -1,0 +1,2819 @@
+{
+  "AFG": {
+    "currency": "Afghan afghani (AFN).",
+    "currency_codes": [
+      "AFN"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "AGO": {
+    "currency": "Angolan kwanza (AOA).",
+    "currency_codes": [
+      "AOA"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ALB": {
+    "currency": "Albanian lek (ALL).",
+    "currency_codes": [
+      "ALL"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "AND": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ARE": {
+    "currency": "United Arab Emirates dirham (AED).",
+    "currency_codes": [
+      "AED"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ARG": {
+    "currency": "Argentine peso (ARS).",
+    "currency_codes": [
+      "ARS"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ARM": {
+    "currency": "Armenian dram (AMD).",
+    "currency_codes": [
+      "AMD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ATG": {
+    "currency": "Eastern Caribbean dollar (XCD).",
+    "currency_codes": [
+      "XCD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "AUS": {
+    "currency": "Australian dollar (AUD).",
+    "currency_codes": [
+      "AUD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "AUT": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "AZE": {
+    "currency": "Azerbaijani manat (AZN).",
+    "currency_codes": [
+      "AZN"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BDI": {
+    "currency": "Burundian franc (BIF).",
+    "currency_codes": [
+      "BIF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BEL": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BEN": {
+    "currency": "West African CFA franc (XOF).",
+    "currency_codes": [
+      "XOF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BFA": {
+    "currency": "West African CFA franc (XOF).",
+    "currency_codes": [
+      "XOF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BGD": {
+    "currency": "Bangladeshi taka (BDT).",
+    "currency_codes": [
+      "BDT"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BGR": {
+    "currency": "Euro (EUR), adopted on 1 January 2026.",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BHR": {
+    "currency": "Bahraini dinar (BHD).",
+    "currency_codes": [
+      "BHD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BHS": {
+    "currency": "Bahamian dollar (BSD); US dollars (USD) are also widely accepted.",
+    "currency_codes": [
+      "BSD",
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://www.bahamas.com/plan-your-trip/island-faq/travel-basics"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BIH": {
+    "currency": "Bosnia and Herzegovina convertible mark (BAM).",
+    "currency_codes": [
+      "BAM"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BLR": {
+    "currency": "Belarusian ruble (BYN).",
+    "currency_codes": [
+      "BYN"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BLZ": {
+    "currency": "Belize dollar (BZD).",
+    "currency_codes": [
+      "BZD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BOL": {
+    "currency": "Bolivian boliviano (BOB).",
+    "currency_codes": [
+      "BOB"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BRA": {
+    "currency": "Brazilian real (BRL).",
+    "currency_codes": [
+      "BRL"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BRB": {
+    "currency": "Barbadian dollar (BBD).",
+    "currency_codes": [
+      "BBD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BRN": {
+    "currency": "Brunei dollar (BND); Singapore dollars (SGD) are interchangeable at par through the banking agreement.",
+    "currency_codes": [
+      "BND",
+      "SGD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://www.mas.gov.sg/currency/brunei-singapore-currency-interchangeability-agreement"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BTN": {
+    "currency": "Bhutanese ngultrum (BTN); Indian rupee (INR).",
+    "currency_codes": [
+      "BTN",
+      "INR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "BWA": {
+    "currency": "Botswana pula (BWP).",
+    "currency_codes": [
+      "BWP"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "CAF": {
+    "currency": "Central African CFA franc (XAF).",
+    "currency_codes": [
+      "XAF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "CAN": {
+    "currency": "Canadian dollar (CAD).",
+    "currency_codes": [
+      "CAD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "CHE": {
+    "currency": "Swiss franc (CHF).",
+    "currency_codes": [
+      "CHF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "CHL": {
+    "currency": "Chilean peso (CLP).",
+    "currency_codes": [
+      "CLP"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "CHN": {
+    "currency": "Chinese renminbi / yuan (CNY) in mainland China; Hong Kong dollar (HKD) in Hong Kong and pataca (MOP) in Macao.",
+    "currency_codes": [
+      "CNY",
+      "HKD",
+      "MOP"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "CIV": {
+    "currency": "West African CFA franc (XOF).",
+    "currency_codes": [
+      "XOF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "CMR": {
+    "currency": "Central African CFA franc (XAF).",
+    "currency_codes": [
+      "XAF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "COD": {
+    "currency": "Congolese franc (CDF).",
+    "currency_codes": [
+      "CDF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "COG": {
+    "currency": "Central African CFA franc (XAF).",
+    "currency_codes": [
+      "XAF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "COL": {
+    "currency": "Colombian peso (COP).",
+    "currency_codes": [
+      "COP"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "COM": {
+    "currency": "Comorian franc (KMF).",
+    "currency_codes": [
+      "KMF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "CPV": {
+    "currency": "Cape Verdean escudo (CVE).",
+    "currency_codes": [
+      "CVE"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "CRI": {
+    "currency": "Costa Rican colón (CRC).",
+    "currency_codes": [
+      "CRC"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "CUB": {
+    "currency": "Cuban peso (CUP).",
+    "currency_codes": [
+      "CUP"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "CYP": {
+    "currency": "Euro (EUR) in the Republic of Cyprus; Turkish lira (TRY) is the main currency in the north.",
+    "currency_codes": [
+      "EUR",
+      "TRY"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://www.smartraveller.gov.au/destinations/europe/cyprus"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "CZE": {
+    "currency": "Czech koruna (CZK).",
+    "currency_codes": [
+      "CZK"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "DEU": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "DJI": {
+    "currency": "Djiboutian franc (DJF).",
+    "currency_codes": [
+      "DJF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "DMA": {
+    "currency": "Eastern Caribbean dollar (XCD).",
+    "currency_codes": [
+      "XCD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "DNK": {
+    "currency": "Danish krone (DKK).",
+    "currency_codes": [
+      "DKK"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "DOM": {
+    "currency": "Dominican peso (DOP).",
+    "currency_codes": [
+      "DOP"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "DZA": {
+    "currency": "Algerian dinar (DZD).",
+    "currency_codes": [
+      "DZD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ECU": {
+    "currency": "United States dollar (USD).",
+    "currency_codes": [
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "EGY": {
+    "currency": "Egyptian pound (EGP).",
+    "currency_codes": [
+      "EGP"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ERI": {
+    "currency": "Eritrean nakfa (ERN).",
+    "currency_codes": [
+      "ERN"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ESP": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "EST": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ETH": {
+    "currency": "Ethiopian birr (ETB).",
+    "currency_codes": [
+      "ETB"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "FIN": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "FJI": {
+    "currency": "Fijian dollar (FJD).",
+    "currency_codes": [
+      "FJD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "FRA": {
+    "currency": "Euro (EUR). CFP franc (XPF) in French Polynesia, New Caledonia, and Wallis and Futuna.",
+    "currency_codes": [
+      "EUR",
+      "XPF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://www.ieom.fr/Les-pieces-et-billets-en-circulation?lang=en"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "FSM": {
+    "currency": "United States dollar (USD).",
+    "currency_codes": [
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://www.gov.uk/foreign-travel-advice/federated-states-of-micronesia/safety-and-security"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "GAB": {
+    "currency": "Central African CFA franc (XAF).",
+    "currency_codes": [
+      "XAF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "GBR": {
+    "currency": "Pound sterling (GBP) in the UK. Overseas border insets: Gibraltar pound (GIP) in Gibraltar; euro (EUR) in the Sovereign Base Areas of Cyprus.",
+    "currency_codes": [
+      "GBP",
+      "GIP",
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "GEO": {
+    "currency": "Georgian lari (GEL).",
+    "currency_codes": [
+      "GEL"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "GHA": {
+    "currency": "Ghanaian cedi (GHS).",
+    "currency_codes": [
+      "GHS"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "GIN": {
+    "currency": "Guinean franc (GNF).",
+    "currency_codes": [
+      "GNF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "GMB": {
+    "currency": "Gambian dalasi (GMD).",
+    "currency_codes": [
+      "GMD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "GNB": {
+    "currency": "West African CFA franc (XOF).",
+    "currency_codes": [
+      "XOF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "GNQ": {
+    "currency": "Central African CFA franc (XAF).",
+    "currency_codes": [
+      "XAF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "GRC": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "GRD": {
+    "currency": "Eastern Caribbean dollar (XCD).",
+    "currency_codes": [
+      "XCD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "GTM": {
+    "currency": "Guatemalan quetzal (GTQ).",
+    "currency_codes": [
+      "GTQ"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "GUY": {
+    "currency": "Guyanese dollar (GYD).",
+    "currency_codes": [
+      "GYD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "HND": {
+    "currency": "Honduran lempira (HNL).",
+    "currency_codes": [
+      "HNL"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "HRV": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "HTI": {
+    "currency": "Haitian gourde (HTG).",
+    "currency_codes": [
+      "HTG"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "HUN": {
+    "currency": "Hungarian forint (HUF).",
+    "currency_codes": [
+      "HUF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "IDN": {
+    "currency": "Indonesian rupiah (IDR).",
+    "currency_codes": [
+      "IDR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "IND": {
+    "currency": "Indian rupee (INR).",
+    "currency_codes": [
+      "INR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "IRL": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "IRN": {
+    "currency": "Iranian rial (IRR).",
+    "currency_codes": [
+      "IRR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "IRQ": {
+    "currency": "Iraqi dinar (IQD).",
+    "currency_codes": [
+      "IQD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ISL": {
+    "currency": "Icelandic króna (ISK).",
+    "currency_codes": [
+      "ISK"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ISR": {
+    "currency": "Israeli new shekel (ILS).",
+    "currency_codes": [
+      "ILS"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ITA": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "JAM": {
+    "currency": "Jamaican dollar (JMD).",
+    "currency_codes": [
+      "JMD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "JOR": {
+    "currency": "Jordanian dinar (JOD).",
+    "currency_codes": [
+      "JOD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "JPN": {
+    "currency": "Japanese yen (JPY).",
+    "currency_codes": [
+      "JPY"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "KAZ": {
+    "currency": "Kazakhstani tenge (KZT).",
+    "currency_codes": [
+      "KZT"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "KEN": {
+    "currency": "Kenyan shilling (KES).",
+    "currency_codes": [
+      "KES"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "KGZ": {
+    "currency": "Kyrgyzstani som (KGS).",
+    "currency_codes": [
+      "KGS"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "KHM": {
+    "currency": "Cambodian riel (KHR); US dollars (USD) are also widely used.",
+    "currency_codes": [
+      "KHR",
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://www.gov.uk/guidance/living-in-cambodia"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "KIR": {
+    "currency": "Australian dollar (AUD).",
+    "currency_codes": [
+      "AUD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "KNA": {
+    "currency": "Eastern Caribbean dollar (XCD).",
+    "currency_codes": [
+      "XCD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "KOR": {
+    "currency": "South Korean won (KRW).",
+    "currency_codes": [
+      "KRW"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "KWT": {
+    "currency": "Kuwaiti dinar (KWD).",
+    "currency_codes": [
+      "KWD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "LAO": {
+    "currency": "Lao kip (LAK).",
+    "currency_codes": [
+      "LAK"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "LBN": {
+    "currency": "Lebanese pound (LBP); US dollars (USD) are also widely used for cash payments.",
+    "currency_codes": [
+      "LBP",
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://www.gov.uk/foreign-travel-advice/lebanon/safety-and-security"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "LBR": {
+    "currency": "Liberian dollar (LRD) and United States dollar (USD).",
+    "currency_codes": [
+      "LRD",
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://cbl.org.lr/general/currency"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "LBY": {
+    "currency": "Libyan dinar (LYD).",
+    "currency_codes": [
+      "LYD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "LCA": {
+    "currency": "Eastern Caribbean dollar (XCD).",
+    "currency_codes": [
+      "XCD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "LIE": {
+    "currency": "Swiss franc (CHF).",
+    "currency_codes": [
+      "CHF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "LKA": {
+    "currency": "Sri Lankan rupee (LKR).",
+    "currency_codes": [
+      "LKR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "LSO": {
+    "currency": "Lesotho loti (LSL); South African rand (ZAR).",
+    "currency_codes": [
+      "LSL",
+      "ZAR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "LTU": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "LUX": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "LVA": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MAR": {
+    "currency": "Moroccan dirham (MAD).",
+    "currency_codes": [
+      "MAD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MCO": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MDA": {
+    "currency": "Moldovan leu (MDL).",
+    "currency_codes": [
+      "MDL"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MDG": {
+    "currency": "Malagasy ariary (MGA).",
+    "currency_codes": [
+      "MGA"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MDV": {
+    "currency": "Maldivian rufiyaa (MVR).",
+    "currency_codes": [
+      "MVR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MEX": {
+    "currency": "Mexican peso (MXN).",
+    "currency_codes": [
+      "MXN"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MHL": {
+    "currency": "United States dollar (USD).",
+    "currency_codes": [
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MKD": {
+    "currency": "Macedonian denar (MKD).",
+    "currency_codes": [
+      "MKD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MLI": {
+    "currency": "West African CFA franc (XOF).",
+    "currency_codes": [
+      "XOF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MLT": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MMR": {
+    "currency": "Burmese kyat (MMK).",
+    "currency_codes": [
+      "MMK"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MNE": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MNG": {
+    "currency": "Mongolian tögrög (MNT).",
+    "currency_codes": [
+      "MNT"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MOZ": {
+    "currency": "Mozambican metical (MZN).",
+    "currency_codes": [
+      "MZN"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MRT": {
+    "currency": "Mauritanian ouguiya (MRU).",
+    "currency_codes": [
+      "MRU"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MUS": {
+    "currency": "Mauritian rupee (MUR).",
+    "currency_codes": [
+      "MUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MWI": {
+    "currency": "Malawian kwacha (MWK).",
+    "currency_codes": [
+      "MWK"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "MYS": {
+    "currency": "Malaysian ringgit (MYR).",
+    "currency_codes": [
+      "MYR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "NAM": {
+    "currency": "Namibian dollar (NAD); South African rand (ZAR).",
+    "currency_codes": [
+      "NAD",
+      "ZAR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "NER": {
+    "currency": "West African CFA franc (XOF).",
+    "currency_codes": [
+      "XOF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "NGA": {
+    "currency": "Nigerian naira (NGN).",
+    "currency_codes": [
+      "NGN"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "NIC": {
+    "currency": "Nicaraguan córdoba (NIO).",
+    "currency_codes": [
+      "NIO"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "NLD": {
+    "currency": "Euro (EUR) in European Netherlands; US dollar (USD) in the Caribbean Netherlands. Other Kingdom countries: Aruban florin (AWG) in Aruba; Caribbean guilder (XCG) in Curaçao and Sint Maarten.",
+    "currency_codes": [
+      "EUR",
+      "USD",
+      "AWG",
+      "XCG"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Caribbean Netherlands currency",
+        "https://www.dnb.nl/en/caribbean-netherlands/cash-and-payment-systems/"
+      ],
+      [
+        "Caribbean guilder",
+        "https://www.centralbank.cw/faq/currency"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "NOR": {
+    "currency": "Norwegian krone (NOK).",
+    "currency_codes": [
+      "NOK"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "NPL": {
+    "currency": "Nepalese rupee (NPR).",
+    "currency_codes": [
+      "NPR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "NRU": {
+    "currency": "Australian dollar (AUD).",
+    "currency_codes": [
+      "AUD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "NZL": {
+    "currency": "New Zealand dollar (NZD).",
+    "currency_codes": [
+      "NZD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "OMN": {
+    "currency": "Omani rial (OMR).",
+    "currency_codes": [
+      "OMR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "PAK": {
+    "currency": "Pakistani rupee (PKR).",
+    "currency_codes": [
+      "PKR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "PAN": {
+    "currency": "Panamanian balboa (PAB); United States dollar (USD).",
+    "currency_codes": [
+      "PAB",
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "PER": {
+    "currency": "Peruvian sol (PEN).",
+    "currency_codes": [
+      "PEN"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "PHL": {
+    "currency": "Philippine peso (PHP).",
+    "currency_codes": [
+      "PHP"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "PLW": {
+    "currency": "United States dollar (USD).",
+    "currency_codes": [
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "PNG": {
+    "currency": "Papua New Guinean kina (PGK).",
+    "currency_codes": [
+      "PGK"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "POL": {
+    "currency": "Polish złoty (PLN).",
+    "currency_codes": [
+      "PLN"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "PRK": {
+    "currency": "North Korean won (KPW).",
+    "currency_codes": [
+      "KPW"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "PRT": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "PRY": {
+    "currency": "Paraguayan guaraní (PYG).",
+    "currency_codes": [
+      "PYG"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "PSE": {
+    "currency": "Israeli new shekel (ILS); Jordanian dinar (JOD) and US dollar (USD) also used. Palestine has no separate national currency.",
+    "currency_codes": [
+      "ILS",
+      "JOD",
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://dsbb.imf.org/sdds/dqaf-base/country/WBG/category/EXR00"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "QAT": {
+    "currency": "Qatari riyal (QAR).",
+    "currency_codes": [
+      "QAR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ROU": {
+    "currency": "Romanian leu (RON).",
+    "currency_codes": [
+      "RON"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "RUS": {
+    "currency": "Russian ruble (RUB).",
+    "currency_codes": [
+      "RUB"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "RWA": {
+    "currency": "Rwandan franc (RWF).",
+    "currency_codes": [
+      "RWF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SAU": {
+    "currency": "Saudi riyal (SAR).",
+    "currency_codes": [
+      "SAR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SDN": {
+    "currency": "Sudanese pound (SDG).",
+    "currency_codes": [
+      "SDG"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SEN": {
+    "currency": "West African CFA franc (XOF).",
+    "currency_codes": [
+      "XOF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SGP": {
+    "currency": "Singapore dollar (SGD); Brunei dollars (BND) are interchangeable at par through the banking agreement.",
+    "currency_codes": [
+      "SGD",
+      "BND"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://www.mas.gov.sg/currency/brunei-singapore-currency-interchangeability-agreement"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SLB": {
+    "currency": "Solomon Islands dollar (SBD).",
+    "currency_codes": [
+      "SBD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SLE": {
+    "currency": "Sierra Leonean leone (SLE).",
+    "currency_codes": [
+      "SLE"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SLV": {
+    "currency": "United States dollar (USD).",
+    "currency_codes": [
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SMR": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SOM": {
+    "currency": "Somali shilling (SOS); Somaliland uses the Somaliland shilling (no ISO 4217 code).",
+    "currency_codes": [
+      "SOS"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://travel.state.gov/en/international-travel/travel-advisories/somalia.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SRB": {
+    "currency": "Serbian dinar (RSD).",
+    "currency_codes": [
+      "RSD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SSD": {
+    "currency": "South Sudanese pound (SSP).",
+    "currency_codes": [
+      "SSP"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "STP": {
+    "currency": "São Tomé and Príncipe dobra (STN).",
+    "currency_codes": [
+      "STN"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SUR": {
+    "currency": "Surinamese dollar (SRD).",
+    "currency_codes": [
+      "SRD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SVK": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SVN": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SWE": {
+    "currency": "Swedish krona (SEK).",
+    "currency_codes": [
+      "SEK"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SWZ": {
+    "currency": "Eswatini lilangeni (SZL); South African rand (ZAR) also used.",
+    "currency_codes": [
+      "SZL",
+      "ZAR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://www.centralbank.org.sz/currency/"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SYC": {
+    "currency": "Seychellois rupee (SCR).",
+    "currency_codes": [
+      "SCR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "SYR": {
+    "currency": "Syrian pound (SYP).",
+    "currency_codes": [
+      "SYP"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "TCD": {
+    "currency": "Central African CFA franc (XAF).",
+    "currency_codes": [
+      "XAF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "TGO": {
+    "currency": "West African CFA franc (XOF).",
+    "currency_codes": [
+      "XOF"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "THA": {
+    "currency": "Thai baht (THB).",
+    "currency_codes": [
+      "THB"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "TJK": {
+    "currency": "Tajikistani somoni (TJS).",
+    "currency_codes": [
+      "TJS"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "TKM": {
+    "currency": "Turkmenistan manat (TMT).",
+    "currency_codes": [
+      "TMT"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "TLS": {
+    "currency": "United States dollar (USD).",
+    "currency_codes": [
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "TON": {
+    "currency": "Tongan paʻanga (TOP).",
+    "currency_codes": [
+      "TOP"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "TTO": {
+    "currency": "Trinidad and Tobago dollar (TTD).",
+    "currency_codes": [
+      "TTD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "TUN": {
+    "currency": "Tunisian dinar (TND).",
+    "currency_codes": [
+      "TND"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "TUR": {
+    "currency": "Turkish lira (TRY).",
+    "currency_codes": [
+      "TRY"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "TUV": {
+    "currency": "Australian dollar (AUD).",
+    "currency_codes": [
+      "AUD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "TZA": {
+    "currency": "Tanzanian shilling (TZS).",
+    "currency_codes": [
+      "TZS"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "UGA": {
+    "currency": "Ugandan shilling (UGX).",
+    "currency_codes": [
+      "UGX"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "UKR": {
+    "currency": "Ukrainian hryvnia (UAH).",
+    "currency_codes": [
+      "UAH"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "URY": {
+    "currency": "Uruguayan peso (UYU).",
+    "currency_codes": [
+      "UYU"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "USA": {
+    "currency": "United States dollar (USD).",
+    "currency_codes": [
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "UZB": {
+    "currency": "Uzbekistani soʻm (UZS).",
+    "currency_codes": [
+      "UZS"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "VAT": {
+    "currency": "Euro (EUR).",
+    "currency_codes": [
+      "EUR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "VCT": {
+    "currency": "Eastern Caribbean dollar (XCD).",
+    "currency_codes": [
+      "XCD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "VEN": {
+    "currency": "Venezuelan bolívar (VES).",
+    "currency_codes": [
+      "VES"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "VNM": {
+    "currency": "Vietnamese đồng (VND).",
+    "currency_codes": [
+      "VND"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "VUT": {
+    "currency": "Vanuatu vatu (VUV).",
+    "currency_codes": [
+      "VUV"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "WSM": {
+    "currency": "Samoan tālā (WST).",
+    "currency_codes": [
+      "WST"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "YEM": {
+    "currency": "Yemeni rial (YER).",
+    "currency_codes": [
+      "YER"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ZAF": {
+    "currency": "South African rand (ZAR).",
+    "currency_codes": [
+      "ZAR"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ZMB": {
+    "currency": "Zambian kwacha (ZMW).",
+    "currency_codes": [
+      "ZMW"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  },
+  "ZWE": {
+    "currency": "Zimbabwe Gold / ZiG (ZWG); US dollars (USD) also circulate within a multicurrency system.",
+    "currency_codes": [
+      "ZWG",
+      "USD"
+    ],
+    "currency_sources": [
+      [
+        "Currency register (ISO 4217)",
+        "https://www.six-group.com/en/products-services/financial-information/market-reference-data/data-standards.html"
+      ],
+      [
+        "Currency usage",
+        "https://www.rbz.co.zw/documents/Regulations_Acts/2025/Guidelines_to_Authorised_Dealers_and_their_Clients_on_Foreign_Exchange_Transactions_8_Aug_2025_FXD4.pdf"
+      ]
+    ],
+    "currency_checked": "2026-12-08",
+    "currency_register_published": "2026-09-17"
+  }
+}

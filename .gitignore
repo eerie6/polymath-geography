@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.build-deps/
+.anki-check-deps/
+.tools/
+anki-media-import-*/
+.env
+.env.*
+*.log
+Geography Study Kit/*.apkg
+!Geography Study Kit/Polymath Geography.apkg
+Geography Study Kit/*.png
+Geography Study Kit/*.jpg

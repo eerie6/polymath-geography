@@ -1,0 +1,3761 @@
+{
+  "DZA": {
+    "neighbors": [
+      "LBY",
+      "MLI",
+      "MRT",
+      "MAR",
+      "NER",
+      "TUN",
+      "ESH"
+    ],
+    "visible": [
+      "ESH",
+      "LBY",
+      "MAR",
+      "MLI",
+      "MRT",
+      "NER",
+      "TUN"
+    ],
+    "labeled": [
+      "ESH",
+      "LBY",
+      "MAR",
+      "MLI",
+      "MRT",
+      "NER",
+      "TUN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "AGO": {
+    "neighbors": [
+      "COD",
+      "NAM",
+      "COG",
+      "ZMB"
+    ],
+    "visible": [
+      "COD",
+      "COG",
+      "NAM",
+      "ZMB"
+    ],
+    "labeled": [
+      "COD",
+      "COG",
+      "NAM",
+      "ZMB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BEN": {
+    "neighbors": [
+      "BFA",
+      "NER",
+      "NGA",
+      "TGO"
+    ],
+    "visible": [
+      "BFA",
+      "NER",
+      "NGA",
+      "TGO"
+    ],
+    "labeled": [
+      "BFA",
+      "NER",
+      "NGA",
+      "TGO"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BWA": {
+    "neighbors": [
+      "NAM",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "visible": [
+      "NAM",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "labeled": [
+      "NAM",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BFA": {
+    "neighbors": [
+      "BEN",
+      "CIV",
+      "GHA",
+      "MLI",
+      "NER",
+      "TGO"
+    ],
+    "visible": [
+      "BEN",
+      "CIV",
+      "GHA",
+      "MLI",
+      "NER",
+      "TGO"
+    ],
+    "labeled": [
+      "BEN",
+      "CIV",
+      "GHA",
+      "MLI",
+      "NER",
+      "TGO"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BDI": {
+    "neighbors": [
+      "COD",
+      "RWA",
+      "TZA"
+    ],
+    "visible": [
+      "COD",
+      "RWA",
+      "TZA"
+    ],
+    "labeled": [
+      "COD",
+      "RWA",
+      "TZA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "CPV": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "CMR": {
+    "neighbors": [
+      "CAF",
+      "TCD",
+      "GNQ",
+      "GAB",
+      "NGA",
+      "COG"
+    ],
+    "visible": [
+      "CAF",
+      "COG",
+      "GAB",
+      "GNQ",
+      "NGA",
+      "TCD"
+    ],
+    "labeled": [
+      "CAF",
+      "COG",
+      "GAB",
+      "GNQ",
+      "NGA",
+      "TCD"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "CAF": {
+    "neighbors": [
+      "CMR",
+      "TCD",
+      "COD",
+      "COG",
+      "SSD",
+      "SDN"
+    ],
+    "visible": [
+      "CMR",
+      "COD",
+      "COG",
+      "SDN",
+      "SSD",
+      "TCD"
+    ],
+    "labeled": [
+      "CMR",
+      "COD",
+      "COG",
+      "SDN",
+      "SSD",
+      "TCD"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "TCD": {
+    "neighbors": [
+      "CMR",
+      "CAF",
+      "LBY",
+      "NER",
+      "NGA",
+      "SDN"
+    ],
+    "visible": [
+      "CAF",
+      "CMR",
+      "LBY",
+      "NER",
+      "NGA",
+      "SDN"
+    ],
+    "labeled": [
+      "CAF",
+      "CMR",
+      "LBY",
+      "NER",
+      "NGA",
+      "SDN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "COM": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "CIV": {
+    "neighbors": [
+      "BFA",
+      "GHA",
+      "GIN",
+      "LBR",
+      "MLI"
+    ],
+    "visible": [
+      "BFA",
+      "GHA",
+      "GIN",
+      "LBR",
+      "MLI"
+    ],
+    "labeled": [
+      "BFA",
+      "GHA",
+      "GIN",
+      "LBR",
+      "MLI"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "COD": {
+    "neighbors": [
+      "AGO",
+      "BDI",
+      "CAF",
+      "COG",
+      "RWA",
+      "SSD",
+      "TZA",
+      "UGA",
+      "ZMB"
+    ],
+    "visible": [
+      "AGO",
+      "BDI",
+      "CAF",
+      "COG",
+      "RWA",
+      "SSD",
+      "TZA",
+      "UGA",
+      "ZMB"
+    ],
+    "labeled": [
+      "AGO",
+      "BDI",
+      "CAF",
+      "COG",
+      "RWA",
+      "SSD",
+      "TZA",
+      "UGA",
+      "ZMB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "DJI": {
+    "neighbors": [
+      "ERI",
+      "ETH",
+      "SOM"
+    ],
+    "visible": [
+      "ERI",
+      "ETH",
+      "SOM"
+    ],
+    "labeled": [
+      "ERI",
+      "ETH",
+      "SOM"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "EGY": {
+    "neighbors": [
+      "ISR",
+      "LBY",
+      "PSE",
+      "SDN"
+    ],
+    "visible": [
+      "ISR",
+      "LBY",
+      "PSE",
+      "SDN"
+    ],
+    "labeled": [
+      "ISR",
+      "LBY",
+      "PSE",
+      "SDN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "GNQ": {
+    "neighbors": [
+      "CMR",
+      "GAB"
+    ],
+    "visible": [
+      "CMR",
+      "GAB"
+    ],
+    "labeled": [
+      "CMR",
+      "GAB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ERI": {
+    "neighbors": [
+      "DJI",
+      "ETH",
+      "SDN"
+    ],
+    "visible": [
+      "DJI",
+      "ETH",
+      "SDN"
+    ],
+    "labeled": [
+      "DJI",
+      "ETH",
+      "SDN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SWZ": {
+    "neighbors": [
+      "MOZ",
+      "ZAF"
+    ],
+    "visible": [
+      "MOZ",
+      "ZAF"
+    ],
+    "labeled": [
+      "MOZ",
+      "ZAF"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ETH": {
+    "neighbors": [
+      "DJI",
+      "ERI",
+      "KEN",
+      "SOM",
+      "SSD",
+      "SDN"
+    ],
+    "visible": [
+      "DJI",
+      "ERI",
+      "KEN",
+      "SDN",
+      "SOM",
+      "SSD"
+    ],
+    "labeled": [
+      "DJI",
+      "ERI",
+      "KEN",
+      "SDN",
+      "SOM",
+      "SSD"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "GAB": {
+    "neighbors": [
+      "CMR",
+      "GNQ",
+      "COG"
+    ],
+    "visible": [
+      "CMR",
+      "COG",
+      "GNQ"
+    ],
+    "labeled": [
+      "CMR",
+      "COG",
+      "GNQ"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "GMB": {
+    "neighbors": [
+      "SEN"
+    ],
+    "visible": [
+      "SEN"
+    ],
+    "labeled": [
+      "SEN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "GHA": {
+    "neighbors": [
+      "BFA",
+      "CIV",
+      "TGO"
+    ],
+    "visible": [
+      "BFA",
+      "CIV",
+      "TGO"
+    ],
+    "labeled": [
+      "BFA",
+      "CIV",
+      "TGO"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "GIN": {
+    "neighbors": [
+      "CIV",
+      "GNB",
+      "LBR",
+      "MLI",
+      "SEN",
+      "SLE"
+    ],
+    "visible": [
+      "CIV",
+      "GNB",
+      "LBR",
+      "MLI",
+      "SEN",
+      "SLE"
+    ],
+    "labeled": [
+      "CIV",
+      "GNB",
+      "LBR",
+      "MLI",
+      "SEN",
+      "SLE"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "GNB": {
+    "neighbors": [
+      "GIN",
+      "SEN"
+    ],
+    "visible": [
+      "GIN",
+      "SEN"
+    ],
+    "labeled": [
+      "GIN",
+      "SEN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "KEN": {
+    "neighbors": [
+      "ETH",
+      "SOM",
+      "SSD",
+      "TZA",
+      "UGA"
+    ],
+    "visible": [
+      "ETH",
+      "SOM",
+      "SSD",
+      "TZA",
+      "UGA"
+    ],
+    "labeled": [
+      "ETH",
+      "SOM",
+      "SSD",
+      "TZA",
+      "UGA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "LSO": {
+    "neighbors": [
+      "ZAF"
+    ],
+    "visible": [
+      "ZAF"
+    ],
+    "labeled": [
+      "ZAF"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "LBR": {
+    "neighbors": [
+      "CIV",
+      "GIN",
+      "SLE"
+    ],
+    "visible": [
+      "CIV",
+      "GIN",
+      "SLE"
+    ],
+    "labeled": [
+      "CIV",
+      "GIN",
+      "SLE"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "LBY": {
+    "neighbors": [
+      "DZA",
+      "TCD",
+      "EGY",
+      "NER",
+      "SDN",
+      "TUN"
+    ],
+    "visible": [
+      "DZA",
+      "EGY",
+      "NER",
+      "SDN",
+      "TCD",
+      "TUN"
+    ],
+    "labeled": [
+      "DZA",
+      "EGY",
+      "NER",
+      "SDN",
+      "TCD",
+      "TUN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "MDG": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "MWI": {
+    "neighbors": [
+      "MOZ",
+      "TZA",
+      "ZMB"
+    ],
+    "visible": [
+      "MOZ",
+      "TZA",
+      "ZMB"
+    ],
+    "labeled": [
+      "MOZ",
+      "TZA",
+      "ZMB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "MLI": {
+    "neighbors": [
+      "DZA",
+      "BFA",
+      "CIV",
+      "GIN",
+      "MRT",
+      "NER",
+      "SEN"
+    ],
+    "visible": [
+      "BFA",
+      "CIV",
+      "DZA",
+      "GIN",
+      "MRT",
+      "NER",
+      "SEN"
+    ],
+    "labeled": [
+      "BFA",
+      "CIV",
+      "DZA",
+      "GIN",
+      "MRT",
+      "NER",
+      "SEN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "MRT": {
+    "neighbors": [
+      "DZA",
+      "MLI",
+      "SEN",
+      "ESH"
+    ],
+    "visible": [
+      "DZA",
+      "ESH",
+      "MLI",
+      "SEN"
+    ],
+    "labeled": [
+      "DZA",
+      "ESH",
+      "MLI",
+      "SEN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "MUS": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "MAR": {
+    "neighbors": [
+      "DZA",
+      "ESP",
+      "ESH"
+    ],
+    "visible": [
+      "DZA",
+      "ESH",
+      "ESP"
+    ],
+    "labeled": [
+      "DZA",
+      "ESH",
+      "ESP"
+    ],
+    "missing": [],
+    "panels": 3
+  },
+  "MOZ": {
+    "neighbors": [
+      "SWZ",
+      "MWI",
+      "ZAF",
+      "TZA",
+      "ZMB",
+      "ZWE"
+    ],
+    "visible": [
+      "MWI",
+      "SWZ",
+      "TZA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "labeled": [
+      "MWI",
+      "SWZ",
+      "TZA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "NAM": {
+    "neighbors": [
+      "AGO",
+      "BWA",
+      "ZAF",
+      "ZMB"
+    ],
+    "visible": [
+      "AGO",
+      "BWA",
+      "ZAF",
+      "ZMB"
+    ],
+    "labeled": [
+      "AGO",
+      "BWA",
+      "ZAF",
+      "ZMB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "NER": {
+    "neighbors": [
+      "DZA",
+      "BEN",
+      "BFA",
+      "TCD",
+      "LBY",
+      "MLI",
+      "NGA"
+    ],
+    "visible": [
+      "BEN",
+      "BFA",
+      "DZA",
+      "LBY",
+      "MLI",
+      "NGA",
+      "TCD"
+    ],
+    "labeled": [
+      "BEN",
+      "BFA",
+      "DZA",
+      "LBY",
+      "MLI",
+      "NGA",
+      "TCD"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "NGA": {
+    "neighbors": [
+      "BEN",
+      "CMR",
+      "TCD",
+      "NER"
+    ],
+    "visible": [
+      "BEN",
+      "CMR",
+      "NER",
+      "TCD"
+    ],
+    "labeled": [
+      "BEN",
+      "CMR",
+      "NER",
+      "TCD"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "COG": {
+    "neighbors": [
+      "AGO",
+      "CMR",
+      "CAF",
+      "COD",
+      "GAB"
+    ],
+    "visible": [
+      "AGO",
+      "CAF",
+      "CMR",
+      "COD",
+      "GAB"
+    ],
+    "labeled": [
+      "AGO",
+      "CAF",
+      "CMR",
+      "COD",
+      "GAB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "RWA": {
+    "neighbors": [
+      "BDI",
+      "COD",
+      "TZA",
+      "UGA"
+    ],
+    "visible": [
+      "BDI",
+      "COD",
+      "TZA",
+      "UGA"
+    ],
+    "labeled": [
+      "BDI",
+      "COD",
+      "TZA",
+      "UGA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SEN": {
+    "neighbors": [
+      "GMB",
+      "GIN",
+      "GNB",
+      "MLI",
+      "MRT"
+    ],
+    "visible": [
+      "GIN",
+      "GMB",
+      "GNB",
+      "MLI",
+      "MRT"
+    ],
+    "labeled": [
+      "GIN",
+      "GMB",
+      "GNB",
+      "MLI",
+      "MRT"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SYC": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "SLE": {
+    "neighbors": [
+      "GIN",
+      "LBR"
+    ],
+    "visible": [
+      "GIN",
+      "LBR"
+    ],
+    "labeled": [
+      "GIN",
+      "LBR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SOM": {
+    "neighbors": [
+      "DJI",
+      "ETH",
+      "KEN"
+    ],
+    "visible": [
+      "DJI",
+      "ETH",
+      "KEN"
+    ],
+    "labeled": [
+      "DJI",
+      "ETH",
+      "KEN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ZAF": {
+    "neighbors": [
+      "BWA",
+      "SWZ",
+      "LSO",
+      "MOZ",
+      "NAM",
+      "ZWE"
+    ],
+    "visible": [
+      "BWA",
+      "LSO",
+      "MOZ",
+      "NAM",
+      "SWZ",
+      "ZWE"
+    ],
+    "labeled": [
+      "BWA",
+      "LSO",
+      "MOZ",
+      "NAM",
+      "SWZ",
+      "ZWE"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SSD": {
+    "neighbors": [
+      "CAF",
+      "COD",
+      "ETH",
+      "KEN",
+      "SDN",
+      "UGA"
+    ],
+    "visible": [
+      "CAF",
+      "COD",
+      "ETH",
+      "KEN",
+      "SDN",
+      "UGA"
+    ],
+    "labeled": [
+      "CAF",
+      "COD",
+      "ETH",
+      "KEN",
+      "SDN",
+      "UGA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SDN": {
+    "neighbors": [
+      "CAF",
+      "TCD",
+      "EGY",
+      "ERI",
+      "ETH",
+      "LBY",
+      "SSD"
+    ],
+    "visible": [
+      "CAF",
+      "EGY",
+      "ERI",
+      "ETH",
+      "LBY",
+      "SSD",
+      "TCD"
+    ],
+    "labeled": [
+      "CAF",
+      "EGY",
+      "ERI",
+      "ETH",
+      "LBY",
+      "SSD",
+      "TCD"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "STP": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "TZA": {
+    "neighbors": [
+      "BDI",
+      "COD",
+      "KEN",
+      "MWI",
+      "MOZ",
+      "RWA",
+      "UGA",
+      "ZMB"
+    ],
+    "visible": [
+      "BDI",
+      "COD",
+      "KEN",
+      "MOZ",
+      "MWI",
+      "RWA",
+      "UGA",
+      "ZMB"
+    ],
+    "labeled": [
+      "BDI",
+      "COD",
+      "KEN",
+      "MOZ",
+      "MWI",
+      "RWA",
+      "UGA",
+      "ZMB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "TGO": {
+    "neighbors": [
+      "BEN",
+      "BFA",
+      "GHA"
+    ],
+    "visible": [
+      "BEN",
+      "BFA",
+      "GHA"
+    ],
+    "labeled": [
+      "BEN",
+      "BFA",
+      "GHA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "TUN": {
+    "neighbors": [
+      "DZA",
+      "LBY"
+    ],
+    "visible": [
+      "DZA",
+      "LBY"
+    ],
+    "labeled": [
+      "DZA",
+      "LBY"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "UGA": {
+    "neighbors": [
+      "COD",
+      "KEN",
+      "RWA",
+      "SSD",
+      "TZA"
+    ],
+    "visible": [
+      "COD",
+      "KEN",
+      "RWA",
+      "SSD",
+      "TZA"
+    ],
+    "labeled": [
+      "COD",
+      "KEN",
+      "RWA",
+      "SSD",
+      "TZA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ZMB": {
+    "neighbors": [
+      "AGO",
+      "BWA",
+      "COD",
+      "MWI",
+      "MOZ",
+      "NAM",
+      "TZA",
+      "ZWE"
+    ],
+    "visible": [
+      "AGO",
+      "BWA",
+      "COD",
+      "MOZ",
+      "MWI",
+      "NAM",
+      "TZA",
+      "ZWE"
+    ],
+    "labeled": [
+      "AGO",
+      "BWA",
+      "COD",
+      "MOZ",
+      "MWI",
+      "NAM",
+      "TZA",
+      "ZWE"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ZWE": {
+    "neighbors": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZMB"
+    ],
+    "visible": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZMB"
+    ],
+    "labeled": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZMB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "AFG": {
+    "neighbors": [
+      "CHN",
+      "IRN",
+      "PAK",
+      "TJK",
+      "TKM",
+      "UZB"
+    ],
+    "visible": [
+      "CHN",
+      "IRN",
+      "PAK",
+      "TJK",
+      "TKM",
+      "UZB"
+    ],
+    "labeled": [
+      "CHN",
+      "IRN",
+      "PAK",
+      "TJK",
+      "TKM",
+      "UZB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ARM": {
+    "neighbors": [
+      "AZE",
+      "GEO",
+      "IRN",
+      "TUR"
+    ],
+    "visible": [
+      "AZE",
+      "GEO",
+      "IRN",
+      "TUR"
+    ],
+    "labeled": [
+      "AZE",
+      "GEO",
+      "IRN",
+      "TUR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "AZE": {
+    "neighbors": [
+      "ARM",
+      "GEO",
+      "IRN",
+      "RUS",
+      "TUR"
+    ],
+    "visible": [
+      "ARM",
+      "GEO",
+      "IRN",
+      "RUS",
+      "TUR"
+    ],
+    "labeled": [
+      "ARM",
+      "GEO",
+      "IRN",
+      "RUS",
+      "TUR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BHR": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "BGD": {
+    "neighbors": [
+      "IND",
+      "MMR"
+    ],
+    "visible": [
+      "IND",
+      "MMR"
+    ],
+    "labeled": [
+      "IND",
+      "MMR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BTN": {
+    "neighbors": [
+      "CHN",
+      "IND"
+    ],
+    "visible": [
+      "CHN",
+      "IND"
+    ],
+    "labeled": [
+      "CHN",
+      "IND"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BRN": {
+    "neighbors": [
+      "MYS"
+    ],
+    "visible": [
+      "MYS"
+    ],
+    "labeled": [
+      "MYS"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "KHM": {
+    "neighbors": [
+      "LAO",
+      "THA",
+      "VNM"
+    ],
+    "visible": [
+      "LAO",
+      "THA",
+      "VNM"
+    ],
+    "labeled": [
+      "LAO",
+      "THA",
+      "VNM"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "CHN": {
+    "neighbors": [
+      "AFG",
+      "BTN",
+      "IND",
+      "KAZ",
+      "KGZ",
+      "LAO",
+      "MNG",
+      "MMR",
+      "NPL",
+      "PRK",
+      "PAK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ],
+    "visible": [
+      "AFG",
+      "BTN",
+      "IND",
+      "KAZ",
+      "KGZ",
+      "LAO",
+      "MMR",
+      "MNG",
+      "NPL",
+      "PAK",
+      "PRK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ],
+    "labeled": [
+      "AFG",
+      "BTN",
+      "IND",
+      "KAZ",
+      "KGZ",
+      "LAO",
+      "MMR",
+      "MNG",
+      "NPL",
+      "PAK",
+      "PRK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "CYP": {
+    "neighbors": [
+      "GBR"
+    ],
+    "visible": [
+      "GBR"
+    ],
+    "labeled": [
+      "GBR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "GEO": {
+    "neighbors": [
+      "ARM",
+      "AZE",
+      "RUS",
+      "TUR"
+    ],
+    "visible": [
+      "ARM",
+      "AZE",
+      "RUS",
+      "TUR"
+    ],
+    "labeled": [
+      "ARM",
+      "AZE",
+      "RUS",
+      "TUR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "IND": {
+    "neighbors": [
+      "BGD",
+      "BTN",
+      "CHN",
+      "MMR",
+      "NPL",
+      "PAK"
+    ],
+    "visible": [
+      "BGD",
+      "BTN",
+      "CHN",
+      "MMR",
+      "NPL",
+      "PAK"
+    ],
+    "labeled": [
+      "BGD",
+      "BTN",
+      "CHN",
+      "MMR",
+      "NPL",
+      "PAK"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "IDN": {
+    "neighbors": [
+      "MYS",
+      "PNG",
+      "TLS"
+    ],
+    "visible": [
+      "MYS",
+      "PNG",
+      "TLS"
+    ],
+    "labeled": [
+      "MYS",
+      "PNG",
+      "TLS"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "IRN": {
+    "neighbors": [
+      "AFG",
+      "ARM",
+      "AZE",
+      "IRQ",
+      "PAK",
+      "TKM",
+      "TUR"
+    ],
+    "visible": [
+      "AFG",
+      "ARM",
+      "AZE",
+      "IRQ",
+      "PAK",
+      "TKM",
+      "TUR"
+    ],
+    "labeled": [
+      "AFG",
+      "ARM",
+      "AZE",
+      "IRQ",
+      "PAK",
+      "TKM",
+      "TUR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "IRQ": {
+    "neighbors": [
+      "IRN",
+      "JOR",
+      "KWT",
+      "SAU",
+      "SYR",
+      "TUR"
+    ],
+    "visible": [
+      "IRN",
+      "JOR",
+      "KWT",
+      "SAU",
+      "SYR",
+      "TUR"
+    ],
+    "labeled": [
+      "IRN",
+      "JOR",
+      "KWT",
+      "SAU",
+      "SYR",
+      "TUR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ISR": {
+    "neighbors": [
+      "EGY",
+      "JOR",
+      "LBN",
+      "PSE",
+      "SYR"
+    ],
+    "visible": [
+      "EGY",
+      "JOR",
+      "LBN",
+      "PSE",
+      "SYR"
+    ],
+    "labeled": [
+      "EGY",
+      "JOR",
+      "LBN",
+      "PSE",
+      "SYR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "JPN": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "JOR": {
+    "neighbors": [
+      "IRQ",
+      "ISR",
+      "PSE",
+      "SAU",
+      "SYR"
+    ],
+    "visible": [
+      "IRQ",
+      "ISR",
+      "PSE",
+      "SAU",
+      "SYR"
+    ],
+    "labeled": [
+      "IRQ",
+      "ISR",
+      "PSE",
+      "SAU",
+      "SYR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "KAZ": {
+    "neighbors": [
+      "CHN",
+      "KGZ",
+      "RUS",
+      "TKM",
+      "UZB"
+    ],
+    "visible": [
+      "CHN",
+      "KGZ",
+      "RUS",
+      "TKM",
+      "UZB"
+    ],
+    "labeled": [
+      "CHN",
+      "KGZ",
+      "RUS",
+      "TKM",
+      "UZB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "KWT": {
+    "neighbors": [
+      "IRQ",
+      "SAU"
+    ],
+    "visible": [
+      "IRQ",
+      "SAU"
+    ],
+    "labeled": [
+      "IRQ",
+      "SAU"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "KGZ": {
+    "neighbors": [
+      "CHN",
+      "KAZ",
+      "TJK",
+      "UZB"
+    ],
+    "visible": [
+      "CHN",
+      "KAZ",
+      "TJK",
+      "UZB"
+    ],
+    "labeled": [
+      "CHN",
+      "KAZ",
+      "TJK",
+      "UZB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "LAO": {
+    "neighbors": [
+      "KHM",
+      "CHN",
+      "MMR",
+      "THA",
+      "VNM"
+    ],
+    "visible": [
+      "CHN",
+      "KHM",
+      "MMR",
+      "THA",
+      "VNM"
+    ],
+    "labeled": [
+      "CHN",
+      "KHM",
+      "MMR",
+      "THA",
+      "VNM"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "LBN": {
+    "neighbors": [
+      "ISR",
+      "SYR"
+    ],
+    "visible": [
+      "ISR",
+      "SYR"
+    ],
+    "labeled": [
+      "ISR",
+      "SYR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "MYS": {
+    "neighbors": [
+      "BRN",
+      "IDN",
+      "THA"
+    ],
+    "visible": [
+      "BRN",
+      "IDN",
+      "THA"
+    ],
+    "labeled": [
+      "BRN",
+      "IDN",
+      "THA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "MDV": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "MNG": {
+    "neighbors": [
+      "CHN",
+      "RUS"
+    ],
+    "visible": [
+      "CHN",
+      "RUS"
+    ],
+    "labeled": [
+      "CHN",
+      "RUS"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "MMR": {
+    "neighbors": [
+      "BGD",
+      "CHN",
+      "IND",
+      "LAO",
+      "THA"
+    ],
+    "visible": [
+      "BGD",
+      "CHN",
+      "IND",
+      "LAO",
+      "THA"
+    ],
+    "labeled": [
+      "BGD",
+      "CHN",
+      "IND",
+      "LAO",
+      "THA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "NPL": {
+    "neighbors": [
+      "CHN",
+      "IND"
+    ],
+    "visible": [
+      "CHN",
+      "IND"
+    ],
+    "labeled": [
+      "CHN",
+      "IND"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "PRK": {
+    "neighbors": [
+      "CHN",
+      "RUS",
+      "KOR"
+    ],
+    "visible": [
+      "CHN",
+      "KOR",
+      "RUS"
+    ],
+    "labeled": [
+      "CHN",
+      "KOR",
+      "RUS"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "OMN": {
+    "neighbors": [
+      "SAU",
+      "ARE",
+      "YEM"
+    ],
+    "visible": [
+      "ARE",
+      "SAU",
+      "YEM"
+    ],
+    "labeled": [
+      "ARE",
+      "SAU",
+      "YEM"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "PAK": {
+    "neighbors": [
+      "AFG",
+      "CHN",
+      "IND",
+      "IRN"
+    ],
+    "visible": [
+      "AFG",
+      "CHN",
+      "IND",
+      "IRN"
+    ],
+    "labeled": [
+      "AFG",
+      "CHN",
+      "IND",
+      "IRN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "PSE": {
+    "neighbors": [
+      "EGY",
+      "ISR",
+      "JOR"
+    ],
+    "visible": [
+      "EGY",
+      "ISR",
+      "JOR"
+    ],
+    "labeled": [
+      "EGY",
+      "ISR",
+      "JOR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "PHL": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "QAT": {
+    "neighbors": [
+      "SAU"
+    ],
+    "visible": [
+      "SAU"
+    ],
+    "labeled": [
+      "SAU"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SAU": {
+    "neighbors": [
+      "IRQ",
+      "JOR",
+      "KWT",
+      "OMN",
+      "QAT",
+      "ARE",
+      "YEM"
+    ],
+    "visible": [
+      "ARE",
+      "IRQ",
+      "JOR",
+      "KWT",
+      "OMN",
+      "QAT",
+      "YEM"
+    ],
+    "labeled": [
+      "ARE",
+      "IRQ",
+      "JOR",
+      "KWT",
+      "OMN",
+      "QAT",
+      "YEM"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SGP": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "KOR": {
+    "neighbors": [
+      "PRK"
+    ],
+    "visible": [
+      "PRK"
+    ],
+    "labeled": [
+      "PRK"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "LKA": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "SYR": {
+    "neighbors": [
+      "IRQ",
+      "ISR",
+      "JOR",
+      "LBN",
+      "TUR"
+    ],
+    "visible": [
+      "IRQ",
+      "ISR",
+      "JOR",
+      "LBN",
+      "TUR"
+    ],
+    "labeled": [
+      "IRQ",
+      "ISR",
+      "JOR",
+      "LBN",
+      "TUR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "TJK": {
+    "neighbors": [
+      "AFG",
+      "CHN",
+      "KGZ",
+      "UZB"
+    ],
+    "visible": [
+      "AFG",
+      "CHN",
+      "KGZ",
+      "UZB"
+    ],
+    "labeled": [
+      "AFG",
+      "CHN",
+      "KGZ",
+      "UZB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "THA": {
+    "neighbors": [
+      "KHM",
+      "LAO",
+      "MYS",
+      "MMR"
+    ],
+    "visible": [
+      "KHM",
+      "LAO",
+      "MMR",
+      "MYS"
+    ],
+    "labeled": [
+      "KHM",
+      "LAO",
+      "MMR",
+      "MYS"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "TLS": {
+    "neighbors": [
+      "IDN"
+    ],
+    "visible": [
+      "IDN"
+    ],
+    "labeled": [
+      "IDN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "TKM": {
+    "neighbors": [
+      "AFG",
+      "IRN",
+      "KAZ",
+      "UZB"
+    ],
+    "visible": [
+      "AFG",
+      "IRN",
+      "KAZ",
+      "UZB"
+    ],
+    "labeled": [
+      "AFG",
+      "IRN",
+      "KAZ",
+      "UZB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "TUR": {
+    "neighbors": [
+      "ARM",
+      "AZE",
+      "BGR",
+      "GEO",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "SYR"
+    ],
+    "visible": [
+      "ARM",
+      "AZE",
+      "BGR",
+      "GEO",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "SYR"
+    ],
+    "labeled": [
+      "ARM",
+      "AZE",
+      "BGR",
+      "GEO",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "SYR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ARE": {
+    "neighbors": [
+      "OMN",
+      "SAU"
+    ],
+    "visible": [
+      "OMN",
+      "SAU"
+    ],
+    "labeled": [
+      "OMN",
+      "SAU"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "UZB": {
+    "neighbors": [
+      "AFG",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "TKM"
+    ],
+    "visible": [
+      "AFG",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "TKM"
+    ],
+    "labeled": [
+      "AFG",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "TKM"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "VNM": {
+    "neighbors": [
+      "KHM",
+      "CHN",
+      "LAO"
+    ],
+    "visible": [
+      "CHN",
+      "KHM",
+      "LAO"
+    ],
+    "labeled": [
+      "CHN",
+      "KHM",
+      "LAO"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "YEM": {
+    "neighbors": [
+      "OMN",
+      "SAU"
+    ],
+    "visible": [
+      "OMN",
+      "SAU"
+    ],
+    "labeled": [
+      "OMN",
+      "SAU"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ALB": {
+    "neighbors": [
+      "GRC",
+      "KOS",
+      "MNE",
+      "MKD"
+    ],
+    "visible": [
+      "GRC",
+      "KOS",
+      "MKD",
+      "MNE"
+    ],
+    "labeled": [
+      "GRC",
+      "KOS",
+      "MKD",
+      "MNE"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "AND": {
+    "neighbors": [
+      "FRA",
+      "ESP"
+    ],
+    "visible": [
+      "ESP",
+      "FRA"
+    ],
+    "labeled": [
+      "ESP",
+      "FRA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "AUT": {
+    "neighbors": [
+      "CZE",
+      "DEU",
+      "HUN",
+      "ITA",
+      "LIE",
+      "SVK",
+      "SVN",
+      "CHE"
+    ],
+    "visible": [
+      "CHE",
+      "CZE",
+      "DEU",
+      "HUN",
+      "ITA",
+      "LIE",
+      "SVK",
+      "SVN"
+    ],
+    "labeled": [
+      "CHE",
+      "CZE",
+      "DEU",
+      "HUN",
+      "ITA",
+      "LIE",
+      "SVK",
+      "SVN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BLR": {
+    "neighbors": [
+      "LVA",
+      "LTU",
+      "POL",
+      "RUS",
+      "UKR"
+    ],
+    "visible": [
+      "LTU",
+      "LVA",
+      "POL",
+      "RUS",
+      "UKR"
+    ],
+    "labeled": [
+      "LTU",
+      "LVA",
+      "POL",
+      "RUS",
+      "UKR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BEL": {
+    "neighbors": [
+      "FRA",
+      "DEU",
+      "LUX",
+      "NLD"
+    ],
+    "visible": [
+      "DEU",
+      "FRA",
+      "LUX",
+      "NLD"
+    ],
+    "labeled": [
+      "DEU",
+      "FRA",
+      "LUX",
+      "NLD"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BIH": {
+    "neighbors": [
+      "HRV",
+      "MNE",
+      "SRB"
+    ],
+    "visible": [
+      "HRV",
+      "MNE",
+      "SRB"
+    ],
+    "labeled": [
+      "HRV",
+      "MNE",
+      "SRB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BGR": {
+    "neighbors": [
+      "GRC",
+      "MKD",
+      "ROU",
+      "SRB",
+      "TUR"
+    ],
+    "visible": [
+      "GRC",
+      "MKD",
+      "ROU",
+      "SRB",
+      "TUR"
+    ],
+    "labeled": [
+      "GRC",
+      "MKD",
+      "ROU",
+      "SRB",
+      "TUR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "HRV": {
+    "neighbors": [
+      "BIH",
+      "HUN",
+      "MNE",
+      "SRB",
+      "SVN"
+    ],
+    "visible": [
+      "BIH",
+      "HUN",
+      "MNE",
+      "SRB",
+      "SVN"
+    ],
+    "labeled": [
+      "BIH",
+      "HUN",
+      "MNE",
+      "SRB",
+      "SVN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "CZE": {
+    "neighbors": [
+      "AUT",
+      "DEU",
+      "POL",
+      "SVK"
+    ],
+    "visible": [
+      "AUT",
+      "DEU",
+      "POL",
+      "SVK"
+    ],
+    "labeled": [
+      "AUT",
+      "DEU",
+      "POL",
+      "SVK"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "DNK": {
+    "neighbors": [
+      "CAN",
+      "DEU"
+    ],
+    "visible": [
+      "CAN",
+      "DEU"
+    ],
+    "labeled": [
+      "CAN",
+      "DEU"
+    ],
+    "missing": [],
+    "panels": 2
+  },
+  "EST": {
+    "neighbors": [
+      "LVA",
+      "RUS"
+    ],
+    "visible": [
+      "LVA",
+      "RUS"
+    ],
+    "labeled": [
+      "LVA",
+      "RUS"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "FIN": {
+    "neighbors": [
+      "NOR",
+      "RUS",
+      "SWE"
+    ],
+    "visible": [
+      "NOR",
+      "RUS",
+      "SWE"
+    ],
+    "labeled": [
+      "NOR",
+      "RUS",
+      "SWE"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "FRA": {
+    "neighbors": [
+      "AND",
+      "BEL",
+      "BRA",
+      "DEU",
+      "ITA",
+      "LUX",
+      "MCO",
+      "NLD",
+      "ESP",
+      "SUR",
+      "CHE"
+    ],
+    "visible": [
+      "AND",
+      "BEL",
+      "BRA",
+      "CHE",
+      "DEU",
+      "ESP",
+      "ITA",
+      "LUX",
+      "MCO",
+      "NLD",
+      "SUR"
+    ],
+    "labeled": [
+      "AND",
+      "BEL",
+      "BRA",
+      "CHE",
+      "DEU",
+      "ESP",
+      "ITA",
+      "LUX",
+      "MCO",
+      "NLD",
+      "SUR"
+    ],
+    "missing": [],
+    "panels": 3
+  },
+  "DEU": {
+    "neighbors": [
+      "AUT",
+      "BEL",
+      "CZE",
+      "DNK",
+      "FRA",
+      "LUX",
+      "NLD",
+      "POL",
+      "CHE"
+    ],
+    "visible": [
+      "AUT",
+      "BEL",
+      "CHE",
+      "CZE",
+      "DNK",
+      "FRA",
+      "LUX",
+      "NLD",
+      "POL"
+    ],
+    "labeled": [
+      "AUT",
+      "BEL",
+      "CHE",
+      "CZE",
+      "DNK",
+      "FRA",
+      "LUX",
+      "NLD",
+      "POL"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "GRC": {
+    "neighbors": [
+      "ALB",
+      "BGR",
+      "MKD",
+      "TUR"
+    ],
+    "visible": [
+      "ALB",
+      "BGR",
+      "MKD",
+      "TUR"
+    ],
+    "labeled": [
+      "ALB",
+      "BGR",
+      "MKD",
+      "TUR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "HUN": {
+    "neighbors": [
+      "AUT",
+      "HRV",
+      "ROU",
+      "SRB",
+      "SVK",
+      "SVN",
+      "UKR"
+    ],
+    "visible": [
+      "AUT",
+      "HRV",
+      "ROU",
+      "SRB",
+      "SVK",
+      "SVN",
+      "UKR"
+    ],
+    "labeled": [
+      "AUT",
+      "HRV",
+      "ROU",
+      "SRB",
+      "SVK",
+      "SVN",
+      "UKR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ISL": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "IRL": {
+    "neighbors": [
+      "GBR"
+    ],
+    "visible": [
+      "GBR"
+    ],
+    "labeled": [
+      "GBR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ITA": {
+    "neighbors": [
+      "AUT",
+      "FRA",
+      "SMR",
+      "SVN",
+      "CHE",
+      "VAT"
+    ],
+    "visible": [
+      "AUT",
+      "CHE",
+      "FRA",
+      "SMR",
+      "SVN",
+      "VAT"
+    ],
+    "labeled": [
+      "AUT",
+      "CHE",
+      "FRA",
+      "SMR",
+      "SVN",
+      "VAT"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "LVA": {
+    "neighbors": [
+      "BLR",
+      "EST",
+      "LTU",
+      "RUS"
+    ],
+    "visible": [
+      "BLR",
+      "EST",
+      "LTU",
+      "RUS"
+    ],
+    "labeled": [
+      "BLR",
+      "EST",
+      "LTU",
+      "RUS"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "LIE": {
+    "neighbors": [
+      "AUT",
+      "CHE"
+    ],
+    "visible": [
+      "AUT",
+      "CHE"
+    ],
+    "labeled": [
+      "AUT",
+      "CHE"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "LTU": {
+    "neighbors": [
+      "BLR",
+      "LVA",
+      "POL",
+      "RUS"
+    ],
+    "visible": [
+      "BLR",
+      "LVA",
+      "POL",
+      "RUS"
+    ],
+    "labeled": [
+      "BLR",
+      "LVA",
+      "POL",
+      "RUS"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "LUX": {
+    "neighbors": [
+      "BEL",
+      "FRA",
+      "DEU"
+    ],
+    "visible": [
+      "BEL",
+      "DEU",
+      "FRA"
+    ],
+    "labeled": [
+      "BEL",
+      "DEU",
+      "FRA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "MLT": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "MDA": {
+    "neighbors": [
+      "ROU",
+      "UKR"
+    ],
+    "visible": [
+      "ROU",
+      "UKR"
+    ],
+    "labeled": [
+      "ROU",
+      "UKR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "MCO": {
+    "neighbors": [
+      "FRA"
+    ],
+    "visible": [
+      "FRA"
+    ],
+    "labeled": [
+      "FRA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "MNE": {
+    "neighbors": [
+      "ALB",
+      "BIH",
+      "HRV",
+      "KOS",
+      "SRB"
+    ],
+    "visible": [
+      "ALB",
+      "BIH",
+      "HRV",
+      "KOS",
+      "SRB"
+    ],
+    "labeled": [
+      "ALB",
+      "BIH",
+      "HRV",
+      "KOS",
+      "SRB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "NLD": {
+    "neighbors": [
+      "BEL",
+      "FRA",
+      "DEU"
+    ],
+    "visible": [
+      "BEL",
+      "DEU",
+      "FRA"
+    ],
+    "labeled": [
+      "BEL",
+      "DEU",
+      "FRA"
+    ],
+    "missing": [],
+    "panels": 2
+  },
+  "MKD": {
+    "neighbors": [
+      "ALB",
+      "BGR",
+      "GRC",
+      "KOS",
+      "SRB"
+    ],
+    "visible": [
+      "ALB",
+      "BGR",
+      "GRC",
+      "KOS",
+      "SRB"
+    ],
+    "labeled": [
+      "ALB",
+      "BGR",
+      "GRC",
+      "KOS",
+      "SRB"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "NOR": {
+    "neighbors": [
+      "FIN",
+      "RUS",
+      "SWE"
+    ],
+    "visible": [
+      "FIN",
+      "RUS",
+      "SWE"
+    ],
+    "labeled": [
+      "FIN",
+      "RUS",
+      "SWE"
+    ],
+    "missing": [],
+    "panels": 2
+  },
+  "POL": {
+    "neighbors": [
+      "BLR",
+      "CZE",
+      "DEU",
+      "LTU",
+      "RUS",
+      "SVK",
+      "UKR"
+    ],
+    "visible": [
+      "BLR",
+      "CZE",
+      "DEU",
+      "LTU",
+      "RUS",
+      "SVK",
+      "UKR"
+    ],
+    "labeled": [
+      "BLR",
+      "CZE",
+      "DEU",
+      "LTU",
+      "RUS",
+      "SVK",
+      "UKR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "PRT": {
+    "neighbors": [
+      "ESP"
+    ],
+    "visible": [
+      "ESP"
+    ],
+    "labeled": [
+      "ESP"
+    ],
+    "missing": [],
+    "panels": 3
+  },
+  "ROU": {
+    "neighbors": [
+      "BGR",
+      "HUN",
+      "MDA",
+      "SRB",
+      "UKR"
+    ],
+    "visible": [
+      "BGR",
+      "HUN",
+      "MDA",
+      "SRB",
+      "UKR"
+    ],
+    "labeled": [
+      "BGR",
+      "HUN",
+      "MDA",
+      "SRB",
+      "UKR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "RUS": {
+    "neighbors": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "LVA",
+      "LTU",
+      "MNG",
+      "PRK",
+      "NOR",
+      "POL",
+      "UKR"
+    ],
+    "visible": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "LTU",
+      "LVA",
+      "MNG",
+      "NOR",
+      "POL",
+      "PRK",
+      "UKR"
+    ],
+    "labeled": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "LTU",
+      "LVA",
+      "MNG",
+      "NOR",
+      "POL",
+      "PRK",
+      "UKR"
+    ],
+    "missing": [],
+    "panels": 3
+  },
+  "SMR": {
+    "neighbors": [
+      "ITA"
+    ],
+    "visible": [
+      "ITA"
+    ],
+    "labeled": [
+      "ITA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SRB": {
+    "neighbors": [
+      "BIH",
+      "BGR",
+      "HRV",
+      "HUN",
+      "KOS",
+      "MNE",
+      "MKD",
+      "ROU"
+    ],
+    "visible": [
+      "BGR",
+      "BIH",
+      "HRV",
+      "HUN",
+      "KOS",
+      "MKD",
+      "MNE",
+      "ROU"
+    ],
+    "labeled": [
+      "BGR",
+      "BIH",
+      "HRV",
+      "HUN",
+      "KOS",
+      "MKD",
+      "MNE",
+      "ROU"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SVK": {
+    "neighbors": [
+      "AUT",
+      "CZE",
+      "HUN",
+      "POL",
+      "UKR"
+    ],
+    "visible": [
+      "AUT",
+      "CZE",
+      "HUN",
+      "POL",
+      "UKR"
+    ],
+    "labeled": [
+      "AUT",
+      "CZE",
+      "HUN",
+      "POL",
+      "UKR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SVN": {
+    "neighbors": [
+      "AUT",
+      "HRV",
+      "HUN",
+      "ITA"
+    ],
+    "visible": [
+      "AUT",
+      "HRV",
+      "HUN",
+      "ITA"
+    ],
+    "labeled": [
+      "AUT",
+      "HRV",
+      "HUN",
+      "ITA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ESP": {
+    "neighbors": [
+      "AND",
+      "FRA",
+      "MAR",
+      "PRT",
+      "GBR"
+    ],
+    "visible": [
+      "AND",
+      "FRA",
+      "GBR",
+      "MAR",
+      "PRT"
+    ],
+    "labeled": [
+      "AND",
+      "FRA",
+      "GBR",
+      "MAR",
+      "PRT"
+    ],
+    "missing": [],
+    "panels": 3
+  },
+  "SWE": {
+    "neighbors": [
+      "FIN",
+      "NOR"
+    ],
+    "visible": [
+      "FIN",
+      "NOR"
+    ],
+    "labeled": [
+      "FIN",
+      "NOR"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "CHE": {
+    "neighbors": [
+      "AUT",
+      "FRA",
+      "DEU",
+      "ITA",
+      "LIE"
+    ],
+    "visible": [
+      "AUT",
+      "DEU",
+      "FRA",
+      "ITA",
+      "LIE"
+    ],
+    "labeled": [
+      "AUT",
+      "DEU",
+      "FRA",
+      "ITA",
+      "LIE"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "UKR": {
+    "neighbors": [
+      "BLR",
+      "HUN",
+      "MDA",
+      "POL",
+      "ROU",
+      "RUS",
+      "SVK"
+    ],
+    "visible": [
+      "BLR",
+      "HUN",
+      "MDA",
+      "POL",
+      "ROU",
+      "RUS",
+      "SVK"
+    ],
+    "labeled": [
+      "BLR",
+      "HUN",
+      "MDA",
+      "POL",
+      "ROU",
+      "RUS",
+      "SVK"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "GBR": {
+    "neighbors": [
+      "CYP",
+      "IRL",
+      "ESP"
+    ],
+    "visible": [
+      "CYP",
+      "ESP",
+      "IRL"
+    ],
+    "labeled": [
+      "CYP",
+      "ESP",
+      "IRL"
+    ],
+    "missing": [],
+    "panels": 3
+  },
+  "VAT": {
+    "neighbors": [
+      "ITA"
+    ],
+    "visible": [
+      "ITA"
+    ],
+    "labeled": [
+      "ITA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ATG": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "BHS": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "BRB": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "BLZ": {
+    "neighbors": [
+      "GTM",
+      "MEX"
+    ],
+    "visible": [
+      "GTM",
+      "MEX"
+    ],
+    "labeled": [
+      "GTM",
+      "MEX"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "CAN": {
+    "neighbors": [
+      "DNK",
+      "USA"
+    ],
+    "visible": [
+      "DNK",
+      "USA"
+    ],
+    "labeled": [
+      "DNK",
+      "USA"
+    ],
+    "missing": [],
+    "panels": 2
+  },
+  "CRI": {
+    "neighbors": [
+      "NIC",
+      "PAN"
+    ],
+    "visible": [
+      "NIC",
+      "PAN"
+    ],
+    "labeled": [
+      "NIC",
+      "PAN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "CUB": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "DMA": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "DOM": {
+    "neighbors": [
+      "HTI"
+    ],
+    "visible": [
+      "HTI"
+    ],
+    "labeled": [
+      "HTI"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SLV": {
+    "neighbors": [
+      "GTM",
+      "HND"
+    ],
+    "visible": [
+      "GTM",
+      "HND"
+    ],
+    "labeled": [
+      "GTM",
+      "HND"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "GRD": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "GTM": {
+    "neighbors": [
+      "BLZ",
+      "SLV",
+      "HND",
+      "MEX"
+    ],
+    "visible": [
+      "BLZ",
+      "HND",
+      "MEX",
+      "SLV"
+    ],
+    "labeled": [
+      "BLZ",
+      "HND",
+      "MEX",
+      "SLV"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "HTI": {
+    "neighbors": [
+      "DOM"
+    ],
+    "visible": [
+      "DOM"
+    ],
+    "labeled": [
+      "DOM"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "HND": {
+    "neighbors": [
+      "SLV",
+      "GTM",
+      "NIC"
+    ],
+    "visible": [
+      "GTM",
+      "NIC",
+      "SLV"
+    ],
+    "labeled": [
+      "GTM",
+      "NIC",
+      "SLV"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "JAM": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "MEX": {
+    "neighbors": [
+      "BLZ",
+      "GTM",
+      "USA"
+    ],
+    "visible": [
+      "BLZ",
+      "GTM",
+      "USA"
+    ],
+    "labeled": [
+      "BLZ",
+      "GTM",
+      "USA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "NIC": {
+    "neighbors": [
+      "CRI",
+      "HND"
+    ],
+    "visible": [
+      "CRI",
+      "HND"
+    ],
+    "labeled": [
+      "CRI",
+      "HND"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "PAN": {
+    "neighbors": [
+      "COL",
+      "CRI"
+    ],
+    "visible": [
+      "COL",
+      "CRI"
+    ],
+    "labeled": [
+      "COL",
+      "CRI"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "KNA": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "LCA": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "VCT": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "TTO": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "USA": {
+    "neighbors": [
+      "CAN",
+      "MEX"
+    ],
+    "visible": [
+      "CAN",
+      "MEX"
+    ],
+    "labeled": [
+      "CAN",
+      "MEX"
+    ],
+    "missing": [],
+    "panels": 3
+  },
+  "AUS": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "FSM": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "FJI": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "KIR": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 3
+  },
+  "MHL": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "NRU": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "NZL": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 2
+  },
+  "PLW": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "PNG": {
+    "neighbors": [
+      "IDN"
+    ],
+    "visible": [
+      "IDN"
+    ],
+    "labeled": [
+      "IDN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "WSM": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "SLB": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "TON": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "TUV": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "VUT": {
+    "neighbors": [],
+    "visible": [],
+    "labeled": [],
+    "missing": [],
+    "panels": 1
+  },
+  "ARG": {
+    "neighbors": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ],
+    "visible": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ],
+    "labeled": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BOL": {
+    "neighbors": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "PRY",
+      "PER"
+    ],
+    "visible": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "PER",
+      "PRY"
+    ],
+    "labeled": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "PER",
+      "PRY"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "BRA": {
+    "neighbors": [
+      "ARG",
+      "BOL",
+      "COL",
+      "FRA",
+      "GUY",
+      "PRY",
+      "PER",
+      "SUR",
+      "URY",
+      "VEN"
+    ],
+    "visible": [
+      "ARG",
+      "BOL",
+      "COL",
+      "FRA",
+      "GUY",
+      "PER",
+      "PRY",
+      "SUR",
+      "URY",
+      "VEN"
+    ],
+    "labeled": [
+      "ARG",
+      "BOL",
+      "COL",
+      "FRA",
+      "GUY",
+      "PER",
+      "PRY",
+      "SUR",
+      "URY",
+      "VEN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "CHL": {
+    "neighbors": [
+      "ARG",
+      "BOL",
+      "PER"
+    ],
+    "visible": [
+      "ARG",
+      "BOL",
+      "PER"
+    ],
+    "labeled": [
+      "ARG",
+      "BOL",
+      "PER"
+    ],
+    "missing": [],
+    "panels": 2
+  },
+  "COL": {
+    "neighbors": [
+      "BRA",
+      "ECU",
+      "PAN",
+      "PER",
+      "VEN"
+    ],
+    "visible": [
+      "BRA",
+      "ECU",
+      "PAN",
+      "PER",
+      "VEN"
+    ],
+    "labeled": [
+      "BRA",
+      "ECU",
+      "PAN",
+      "PER",
+      "VEN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "ECU": {
+    "neighbors": [
+      "COL",
+      "PER"
+    ],
+    "visible": [
+      "COL",
+      "PER"
+    ],
+    "labeled": [
+      "COL",
+      "PER"
+    ],
+    "missing": [],
+    "panels": 2
+  },
+  "GUY": {
+    "neighbors": [
+      "BRA",
+      "SUR",
+      "VEN"
+    ],
+    "visible": [
+      "BRA",
+      "SUR",
+      "VEN"
+    ],
+    "labeled": [
+      "BRA",
+      "SUR",
+      "VEN"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "PRY": {
+    "neighbors": [
+      "ARG",
+      "BOL",
+      "BRA"
+    ],
+    "visible": [
+      "ARG",
+      "BOL",
+      "BRA"
+    ],
+    "labeled": [
+      "ARG",
+      "BOL",
+      "BRA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "PER": {
+    "neighbors": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "COL",
+      "ECU"
+    ],
+    "visible": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "COL",
+      "ECU"
+    ],
+    "labeled": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "COL",
+      "ECU"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "SUR": {
+    "neighbors": [
+      "BRA",
+      "FRA",
+      "GUY"
+    ],
+    "visible": [
+      "BRA",
+      "FRA",
+      "GUY"
+    ],
+    "labeled": [
+      "BRA",
+      "FRA",
+      "GUY"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "URY": {
+    "neighbors": [
+      "ARG",
+      "BRA"
+    ],
+    "visible": [
+      "ARG",
+      "BRA"
+    ],
+    "labeled": [
+      "ARG",
+      "BRA"
+    ],
+    "missing": [],
+    "panels": 1
+  },
+  "VEN": {
+    "neighbors": [
+      "BRA",
+      "COL",
+      "GUY"
+    ],
+    "visible": [
+      "BRA",
+      "COL",
+      "GUY"
+    ],
+    "labeled": [
+      "BRA",
+      "COL",
+      "GUY"
+    ],
+    "missing": [],
+    "panels": 1
+  }
+}

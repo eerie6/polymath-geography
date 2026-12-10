@@ -1,0 +1,1290 @@
+PUBLICATION REVIEW
+
+Target: eerie6/polymath-geography
+Requested hosting: GitHub Pages
+Proposed visibility: PUBLIC (anyone can view and download these files)
+
+Includes: current study guide, current Anki deck, country profiles, source snapshots, build scripts, checks, and generated docs website.
+Excludes: installed dependencies, temporary Anki import directories, CLI/authentication tools, environment files, and superseded exported decks.
+
+Staged files (1280):
+.gitignore
+Geography Study Kit/Android offline validation.json
+Geography Study Kit/Controls validation.json
+Geography Study Kit/Country connections revision.json
+Geography Study Kit/Currency update validation.json
+Geography Study Kit/Expanded edition validation.json
+Geography Study Kit/Final source audit.json
+Geography Study Kit/Geography Study Guide.html
+Geography Study Kit/Geography expansion sources.json
+Geography Study Kit/Image fix validation.json
+Geography Study Kit/Land area sources.json
+Geography Study Kit/Land area validation.json
+Geography Study Kit/Language recognition sources.json
+Geography Study Kit/Language update validation.json
+Geography Study Kit/ODbL-LICENSE.txt
+Geography Study Kit/Polymath Geography.apkg
+Geography Study Kit/Population and history sources.json
+Geography Study Kit/Population history validation.json
+Geography Study Kit/START HERE.txt
+Geography Study Kit/Validation report.json
+Geography Study Kit/countries.json
+Geography Study Kit/map-validation.json
+Geography Study Kit/media/flag_afg.svg
+Geography Study Kit/media/flag_ago.svg
+Geography Study Kit/media/flag_alb.svg
+Geography Study Kit/media/flag_and.svg
+Geography Study Kit/media/flag_are.svg
+Geography Study Kit/media/flag_arg.svg
+Geography Study Kit/media/flag_arm.svg
+Geography Study Kit/media/flag_atg.svg
+Geography Study Kit/media/flag_aus.svg
+Geography Study Kit/media/flag_aut.svg
+Geography Study Kit/media/flag_aze.svg
+Geography Study Kit/media/flag_bdi.svg
+Geography Study Kit/media/flag_bel.svg
+Geography Study Kit/media/flag_ben.svg
+Geography Study Kit/media/flag_bfa.svg
+Geography Study Kit/media/flag_bgd.svg
+Geography Study Kit/media/flag_bgr.svg
+Geography Study Kit/media/flag_bhr.svg
+Geography Study Kit/media/flag_bhs.svg
+Geography Study Kit/media/flag_bih.svg
+Geography Study Kit/media/flag_blr.svg
+Geography Study Kit/media/flag_blz.svg
+Geography Study Kit/media/flag_bol.svg
+Geography Study Kit/media/flag_bra.svg
+Geography Study Kit/media/flag_brb.svg
+Geography Study Kit/media/flag_brn.svg
+Geography Study Kit/media/flag_btn.svg
+Geography Study Kit/media/flag_bwa.svg
+Geography Study Kit/media/flag_caf.svg
+Geography Study Kit/media/flag_can.svg
+Geography Study Kit/media/flag_che.svg
+Geography Study Kit/media/flag_chl.svg
+Geography Study Kit/media/flag_chn.svg
+Geography Study Kit/media/flag_civ.svg
+Geography Study Kit/media/flag_cmr.svg
+Geography Study Kit/media/flag_cod.svg
+Geography Study Kit/media/flag_cog.svg
+Geography Study Kit/media/flag_col.svg
+Geography Study Kit/media/flag_com.svg
+Geography Study Kit/media/flag_cpv.svg
+Geography Study Kit/media/flag_cri.svg
+Geography Study Kit/media/flag_cub.svg
+Geography Study Kit/media/flag_cyp.svg
+Geography Study Kit/media/flag_cze.svg
+Geography Study Kit/media/flag_deu.svg
+Geography Study Kit/media/flag_dji.svg
+Geography Study Kit/media/flag_dma.svg
+Geography Study Kit/media/flag_dnk.svg
+Geography Study Kit/media/flag_dom.svg
+Geography Study Kit/media/flag_dza.svg
+Geography Study Kit/media/flag_ecu.svg
+Geography Study Kit/media/flag_egy.svg
+Geography Study Kit/media/flag_eri.svg
+Geography Study Kit/media/flag_esp.svg
+Geography Study Kit/media/flag_est.svg
+Geography Study Kit/media/flag_eth.svg
+Geography Study Kit/media/flag_fin.svg
+Geography Study Kit/media/flag_fji.svg
+Geography Study Kit/media/flag_fra.svg
+Geography Study Kit/media/flag_fsm.svg
+Geography Study Kit/media/flag_gab.svg
+Geography Study Kit/media/flag_gbr.svg
+Geography Study Kit/media/flag_geo.svg
+Geography Study Kit/media/flag_gha.svg
+Geography Study Kit/media/flag_gin.svg
+Geography Study Kit/media/flag_gmb.svg
+Geography Study Kit/media/flag_gnb.svg
+Geography Study Kit/media/flag_gnq.svg
+Geography Study Kit/media/flag_grc.svg
+Geography Study Kit/media/flag_grd.svg
+Geography Study Kit/media/flag_gtm.svg
+Geography Study Kit/media/flag_guy.svg
+Geography Study Kit/media/flag_hnd.svg
+Geography Study Kit/media/flag_hrv.svg
+Geography Study Kit/media/flag_hti.svg
+Geography Study Kit/media/flag_hun.svg
+Geography Study Kit/media/flag_idn.svg
+Geography Study Kit/media/flag_ind.svg
+Geography Study Kit/media/flag_irl.svg
+Geography Study Kit/media/flag_irn.svg
+Geography Study Kit/media/flag_irq.svg
+Geography Study Kit/media/flag_isl.svg
+Geography Study Kit/media/flag_isr.svg
+Geography Study Kit/media/flag_ita.svg
+Geography Study Kit/media/flag_jam.svg
+Geography Study Kit/media/flag_jor.svg
+Geography Study Kit/media/flag_jpn.svg
+Geography Study Kit/media/flag_kaz.svg
+Geography Study Kit/media/flag_ken.svg
+Geography Study Kit/media/flag_kgz.svg
+Geography Study Kit/media/flag_khm.svg
+Geography Study Kit/media/flag_kir.svg
+Geography Study Kit/media/flag_kna.svg
+Geography Study Kit/media/flag_kor.svg
+Geography Study Kit/media/flag_kwt.svg
+Geography Study Kit/media/flag_lao.svg
+Geography Study Kit/media/flag_lbn.svg
+Geography Study Kit/media/flag_lbr.svg
+Geography Study Kit/media/flag_lby.svg
+Geography Study Kit/media/flag_lca.svg
+Geography Study Kit/media/flag_lie.svg
+Geography Study Kit/media/flag_lka.svg
+Geography Study Kit/media/flag_lso.svg
+Geography Study Kit/media/flag_ltu.svg
+Geography Study Kit/media/flag_lux.svg
+Geography Study Kit/media/flag_lva.svg
+Geography Study Kit/media/flag_mar.svg
+Geography Study Kit/media/flag_mco.svg
+Geography Study Kit/media/flag_mda.svg
+Geography Study Kit/media/flag_mdg.svg
+Geography Study Kit/media/flag_mdv.svg
+Geography Study Kit/media/flag_mex.svg
+Geography Study Kit/media/flag_mhl.svg
+Geography Study Kit/media/flag_mkd.svg
+Geography Study Kit/media/flag_mli.svg
+Geography Study Kit/media/flag_mlt.svg
+Geography Study Kit/media/flag_mmr.svg
+Geography Study Kit/media/flag_mne.svg
+Geography Study Kit/media/flag_mng.svg
+Geography Study Kit/media/flag_moz.svg
+Geography Study Kit/media/flag_mrt.svg
+Geography Study Kit/media/flag_mus.svg
+Geography Study Kit/media/flag_mwi.svg
+Geography Study Kit/media/flag_mys.svg
+Geography Study Kit/media/flag_nam.svg
+Geography Study Kit/media/flag_ner.svg
+Geography Study Kit/media/flag_nga.svg
+Geography Study Kit/media/flag_nic.svg
+Geography Study Kit/media/flag_nld.svg
+Geography Study Kit/media/flag_nor.svg
+Geography Study Kit/media/flag_npl.svg
+Geography Study Kit/media/flag_nru.svg
+Geography Study Kit/media/flag_nzl.svg
+Geography Study Kit/media/flag_omn.svg
+Geography Study Kit/media/flag_pak.svg
+Geography Study Kit/media/flag_pan.svg
+Geography Study Kit/media/flag_per.svg
+Geography Study Kit/media/flag_phl.svg
+Geography Study Kit/media/flag_plw.svg
+Geography Study Kit/media/flag_png.svg
+Geography Study Kit/media/flag_pol.svg
+Geography Study Kit/media/flag_prk.svg
+Geography Study Kit/media/flag_prt.svg
+Geography Study Kit/media/flag_pry.svg
+Geography Study Kit/media/flag_pse.svg
+Geography Study Kit/media/flag_qat.svg
+Geography Study Kit/media/flag_rou.svg
+Geography Study Kit/media/flag_rus.svg
+Geography Study Kit/media/flag_rwa.svg
+Geography Study Kit/media/flag_sau.svg
+Geography Study Kit/media/flag_sdn.svg
+Geography Study Kit/media/flag_sen.svg
+Geography Study Kit/media/flag_sgp.svg
+Geography Study Kit/media/flag_slb.svg
+Geography Study Kit/media/flag_sle.svg
+Geography Study Kit/media/flag_slv.svg
+Geography Study Kit/media/flag_smr.svg
+Geography Study Kit/media/flag_som.svg
+Geography Study Kit/media/flag_srb.svg
+Geography Study Kit/media/flag_ssd.svg
+Geography Study Kit/media/flag_stp.svg
+Geography Study Kit/media/flag_sur.svg
+Geography Study Kit/media/flag_svk.svg
+Geography Study Kit/media/flag_svn.svg
+Geography Study Kit/media/flag_swe.svg
+Geography Study Kit/media/flag_swz.svg
+Geography Study Kit/media/flag_syc.svg
+Geography Study Kit/media/flag_syr.svg
+Geography Study Kit/media/flag_tcd.svg
+Geography Study Kit/media/flag_tgo.svg
+Geography Study Kit/media/flag_tha.svg
+Geography Study Kit/media/flag_tjk.svg
+Geography Study Kit/media/flag_tkm.svg
+Geography Study Kit/media/flag_tls.svg
+Geography Study Kit/media/flag_ton.svg
+Geography Study Kit/media/flag_tto.svg
+Geography Study Kit/media/flag_tun.svg
+Geography Study Kit/media/flag_tur.svg
+Geography Study Kit/media/flag_tuv.svg
+Geography Study Kit/media/flag_tza.svg
+Geography Study Kit/media/flag_uga.svg
+Geography Study Kit/media/flag_ukr.svg
+Geography Study Kit/media/flag_ury.svg
+Geography Study Kit/media/flag_usa.svg
+Geography Study Kit/media/flag_uzb.svg
+Geography Study Kit/media/flag_vat.svg
+Geography Study Kit/media/flag_vct.svg
+Geography Study Kit/media/flag_ven.svg
+Geography Study Kit/media/flag_vnm.svg
+Geography Study Kit/media/flag_vut.svg
+Geography Study Kit/media/flag_wsm.svg
+Geography Study Kit/media/flag_yem.svg
+Geography Study Kit/media/flag_zaf.svg
+Geography Study Kit/media/flag_zmb.svg
+Geography Study Kit/media/flag_zwe.svg
+Geography Study Kit/media/geo_afg.png
+Geography Study Kit/media/geo_ago.png
+Geography Study Kit/media/geo_alb.png
+Geography Study Kit/media/geo_and.png
+Geography Study Kit/media/geo_are.png
+Geography Study Kit/media/geo_arg.png
+Geography Study Kit/media/geo_arm.png
+Geography Study Kit/media/geo_atg.png
+Geography Study Kit/media/geo_aus.png
+Geography Study Kit/media/geo_aut.png
+Geography Study Kit/media/geo_aze.png
+Geography Study Kit/media/geo_bdi.png
+Geography Study Kit/media/geo_bel.png
+Geography Study Kit/media/geo_ben.png
+Geography Study Kit/media/geo_bfa.png
+Geography Study Kit/media/geo_bgd.png
+Geography Study Kit/media/geo_bgr.png
+Geography Study Kit/media/geo_bhr.png
+Geography Study Kit/media/geo_bhs.png
+Geography Study Kit/media/geo_bih.png
+Geography Study Kit/media/geo_blr.png
+Geography Study Kit/media/geo_blz.png
+Geography Study Kit/media/geo_bol.png
+Geography Study Kit/media/geo_bra.png
+Geography Study Kit/media/geo_brb.png
+Geography Study Kit/media/geo_brn.png
+Geography Study Kit/media/geo_btn.png
+Geography Study Kit/media/geo_bwa.png
+Geography Study Kit/media/geo_caf.png
+Geography Study Kit/media/geo_can.png
+Geography Study Kit/media/geo_che.png
+Geography Study Kit/media/geo_chl.png
+Geography Study Kit/media/geo_chn.png
+Geography Study Kit/media/geo_civ.png
+Geography Study Kit/media/geo_cmr.png
+Geography Study Kit/media/geo_cod.png
+Geography Study Kit/media/geo_cog.png
+Geography Study Kit/media/geo_col.png
+Geography Study Kit/media/geo_com.png
+Geography Study Kit/media/geo_cpv.png
+Geography Study Kit/media/geo_cri.png
+Geography Study Kit/media/geo_cub.png
+Geography Study Kit/media/geo_cyp.png
+Geography Study Kit/media/geo_cze.png
+Geography Study Kit/media/geo_deu.png
+Geography Study Kit/media/geo_dji.png
+Geography Study Kit/media/geo_dma.png
+Geography Study Kit/media/geo_dnk.png
+Geography Study Kit/media/geo_dom.png
+Geography Study Kit/media/geo_dza.png
+Geography Study Kit/media/geo_ecu.png
+Geography Study Kit/media/geo_egy.png
+Geography Study Kit/media/geo_eri.png
+Geography Study Kit/media/geo_esp.png
+Geography Study Kit/media/geo_est.png
+Geography Study Kit/media/geo_eth.png
+Geography Study Kit/media/geo_fin.png
+Geography Study Kit/media/geo_fji.png
+Geography Study Kit/media/geo_fra.png
+Geography Study Kit/media/geo_fsm.png
+Geography Study Kit/media/geo_gab.png
+Geography Study Kit/media/geo_gbr.png
+Geography Study Kit/media/geo_geo.png
+Geography Study Kit/media/geo_gha.png
+Geography Study Kit/media/geo_gin.png
+Geography Study Kit/media/geo_gmb.png
+Geography Study Kit/media/geo_gnb.png
+Geography Study Kit/media/geo_gnq.png
+Geography Study Kit/media/geo_grc.png
+Geography Study Kit/media/geo_grd.png
+Geography Study Kit/media/geo_gtm.png
+Geography Study Kit/media/geo_guy.png
+Geography Study Kit/media/geo_hnd.png
+Geography Study Kit/media/geo_hrv.png
+Geography Study Kit/media/geo_hti.png
+Geography Study Kit/media/geo_hun.png
+Geography Study Kit/media/geo_idn.png
+Geography Study Kit/media/geo_ind.png
+Geography Study Kit/media/geo_irl.png
+Geography Study Kit/media/geo_irn.png
+Geography Study Kit/media/geo_irq.png
+Geography Study Kit/media/geo_isl.png
+Geography Study Kit/media/geo_isr.png
+Geography Study Kit/media/geo_ita.png
+Geography Study Kit/media/geo_jam.png
+Geography Study Kit/media/geo_jor.png
+Geography Study Kit/media/geo_jpn.png
+Geography Study Kit/media/geo_kaz.png
+Geography Study Kit/media/geo_ken.png
+Geography Study Kit/media/geo_kgz.png
+Geography Study Kit/media/geo_khm.png
+Geography Study Kit/media/geo_kir.png
+Geography Study Kit/media/geo_kna.png
+Geography Study Kit/media/geo_kor.png
+Geography Study Kit/media/geo_kwt.png
+Geography Study Kit/media/geo_lao.png
+Geography Study Kit/media/geo_lbn.png
+Geography Study Kit/media/geo_lbr.png
+Geography Study Kit/media/geo_lby.png
+Geography Study Kit/media/geo_lca.png
+Geography Study Kit/media/geo_lie.png
+Geography Study Kit/media/geo_lka.png
+Geography Study Kit/media/geo_lso.png
+Geography Study Kit/media/geo_ltu.png
+Geography Study Kit/media/geo_lux.png
+Geography Study Kit/media/geo_lva.png
+Geography Study Kit/media/geo_mar.png
+Geography Study Kit/media/geo_mco.png
+Geography Study Kit/media/geo_mda.png
+Geography Study Kit/media/geo_mdg.png
+Geography Study Kit/media/geo_mdv.png
+Geography Study Kit/media/geo_mex.png
+Geography Study Kit/media/geo_mhl.png
+Geography Study Kit/media/geo_mkd.png
+Geography Study Kit/media/geo_mli.png
+Geography Study Kit/media/geo_mlt.png
+Geography Study Kit/media/geo_mmr.png
+Geography Study Kit/media/geo_mne.png
+Geography Study Kit/media/geo_mng.png
+Geography Study Kit/media/geo_moz.png
+Geography Study Kit/media/geo_mrt.png
+Geography Study Kit/media/geo_mus.png
+Geography Study Kit/media/geo_mwi.png
+Geography Study Kit/media/geo_mys.png
+Geography Study Kit/media/geo_nam.png
+Geography Study Kit/media/geo_ner.png
+Geography Study Kit/media/geo_nga.png
+Geography Study Kit/media/geo_nic.png
+Geography Study Kit/media/geo_nld.png
+Geography Study Kit/media/geo_nor.png
+Geography Study Kit/media/geo_npl.png
+Geography Study Kit/media/geo_nru.png
+Geography Study Kit/media/geo_nzl.png
+Geography Study Kit/media/geo_omn.png
+Geography Study Kit/media/geo_pak.png
+Geography Study Kit/media/geo_pan.png
+Geography Study Kit/media/geo_per.png
+Geography Study Kit/media/geo_phl.png
+Geography Study Kit/media/geo_plw.png
+Geography Study Kit/media/geo_png.png
+Geography Study Kit/media/geo_pol.png
+Geography Study Kit/media/geo_prk.png
+Geography Study Kit/media/geo_prt.png
+Geography Study Kit/media/geo_pry.png
+Geography Study Kit/media/geo_pse.png
+Geography Study Kit/media/geo_qat.png
+Geography Study Kit/media/geo_rou.png
+Geography Study Kit/media/geo_rus.png
+Geography Study Kit/media/geo_rwa.png
+Geography Study Kit/media/geo_sau.png
+Geography Study Kit/media/geo_sdn.png
+Geography Study Kit/media/geo_sen.png
+Geography Study Kit/media/geo_sgp.png
+Geography Study Kit/media/geo_slb.png
+Geography Study Kit/media/geo_sle.png
+Geography Study Kit/media/geo_slv.png
+Geography Study Kit/media/geo_smr.png
+Geography Study Kit/media/geo_som.png
+Geography Study Kit/media/geo_srb.png
+Geography Study Kit/media/geo_ssd.png
+Geography Study Kit/media/geo_stp.png
+Geography Study Kit/media/geo_sur.png
+Geography Study Kit/media/geo_svk.png
+Geography Study Kit/media/geo_svn.png
+Geography Study Kit/media/geo_swe.png
+Geography Study Kit/media/geo_swz.png
+Geography Study Kit/media/geo_syc.png
+Geography Study Kit/media/geo_syr.png
+Geography Study Kit/media/geo_tcd.png
+Geography Study Kit/media/geo_tgo.png
+Geography Study Kit/media/geo_tha.png
+Geography Study Kit/media/geo_tjk.png
+Geography Study Kit/media/geo_tkm.png
+Geography Study Kit/media/geo_tls.png
+Geography Study Kit/media/geo_ton.png
+Geography Study Kit/media/geo_tto.png
+Geography Study Kit/media/geo_tun.png
+Geography Study Kit/media/geo_tur.png
+Geography Study Kit/media/geo_tuv.png
+Geography Study Kit/media/geo_tza.png
+Geography Study Kit/media/geo_uga.png
+Geography Study Kit/media/geo_ukr.png
+Geography Study Kit/media/geo_ury.png
+Geography Study Kit/media/geo_usa.png
+Geography Study Kit/media/geo_uzb.png
+Geography Study Kit/media/geo_vat.png
+Geography Study Kit/media/geo_vct.png
+Geography Study Kit/media/geo_ven.png
+Geography Study Kit/media/geo_vnm.png
+Geography Study Kit/media/geo_vut.png
+Geography Study Kit/media/geo_wsm.png
+Geography Study Kit/media/geo_yem.png
+Geography Study Kit/media/geo_zaf.png
+Geography Study Kit/media/geo_zmb.png
+Geography Study Kit/media/geo_zwe.png
+Geography Study Kit/media/locator_afg.png
+Geography Study Kit/media/locator_ago.png
+Geography Study Kit/media/locator_alb.png
+Geography Study Kit/media/locator_and.png
+Geography Study Kit/media/locator_are.png
+Geography Study Kit/media/locator_arg.png
+Geography Study Kit/media/locator_arm.png
+Geography Study Kit/media/locator_atg.png
+Geography Study Kit/media/locator_aus.png
+Geography Study Kit/media/locator_aut.png
+Geography Study Kit/media/locator_aze.png
+Geography Study Kit/media/locator_bdi.png
+Geography Study Kit/media/locator_bel.png
+Geography Study Kit/media/locator_ben.png
+Geography Study Kit/media/locator_bfa.png
+Geography Study Kit/media/locator_bgd.png
+Geography Study Kit/media/locator_bgr.png
+Geography Study Kit/media/locator_bhr.png
+Geography Study Kit/media/locator_bhs.png
+Geography Study Kit/media/locator_bih.png
+Geography Study Kit/media/locator_blr.png
+Geography Study Kit/media/locator_blz.png
+Geography Study Kit/media/locator_bol.png
+Geography Study Kit/media/locator_bra.png
+Geography Study Kit/media/locator_brb.png
+Geography Study Kit/media/locator_brn.png
+Geography Study Kit/media/locator_btn.png
+Geography Study Kit/media/locator_bwa.png
+Geography Study Kit/media/locator_caf.png
+Geography Study Kit/media/locator_can.png
+Geography Study Kit/media/locator_che.png
+Geography Study Kit/media/locator_chl.png
+Geography Study Kit/media/locator_chn.png
+Geography Study Kit/media/locator_civ.png
+Geography Study Kit/media/locator_cmr.png
+Geography Study Kit/media/locator_cod.png
+Geography Study Kit/media/locator_cog.png
+Geography Study Kit/media/locator_col.png
+Geography Study Kit/media/locator_com.png
+Geography Study Kit/media/locator_cpv.png
+Geography Study Kit/media/locator_cri.png
+Geography Study Kit/media/locator_cub.png
+Geography Study Kit/media/locator_cyp.png
+Geography Study Kit/media/locator_cze.png
+Geography Study Kit/media/locator_deu.png
+Geography Study Kit/media/locator_dji.png
+Geography Study Kit/media/locator_dma.png
+Geography Study Kit/media/locator_dnk.png
+Geography Study Kit/media/locator_dom.png
+Geography Study Kit/media/locator_dza.png
+Geography Study Kit/media/locator_ecu.png
+Geography Study Kit/media/locator_egy.png
+Geography Study Kit/media/locator_eri.png
+Geography Study Kit/media/locator_esp.png
+Geography Study Kit/media/locator_est.png
+Geography Study Kit/media/locator_eth.png
+Geography Study Kit/media/locator_fin.png
+Geography Study Kit/media/locator_fji.png
+Geography Study Kit/media/locator_fra.png
+Geography Study Kit/media/locator_fsm.png
+Geography Study Kit/media/locator_gab.png
+Geography Study Kit/media/locator_gbr.png
+Geography Study Kit/media/locator_geo.png
+Geography Study Kit/media/locator_gha.png
+Geography Study Kit/media/locator_gin.png
+Geography Study Kit/media/locator_gmb.png
+Geography Study Kit/media/locator_gnb.png
+Geography Study Kit/media/locator_gnq.png
+Geography Study Kit/media/locator_grc.png
+Geography Study Kit/media/locator_grd.png
+Geography Study Kit/media/locator_gtm.png
+Geography Study Kit/media/locator_guy.png
+Geography Study Kit/media/locator_hnd.png
+Geography Study Kit/media/locator_hrv.png
+Geography Study Kit/media/locator_hti.png
+Geography Study Kit/media/locator_hun.png
+Geography Study Kit/media/locator_idn.png
+Geography Study Kit/media/locator_ind.png
+Geography Study Kit/media/locator_irl.png
+Geography Study Kit/media/locator_irn.png
+Geography Study Kit/media/locator_irq.png
+Geography Study Kit/media/locator_isl.png
+Geography Study Kit/media/locator_isr.png
+Geography Study Kit/media/locator_ita.png
+Geography Study Kit/media/locator_jam.png
+Geography Study Kit/media/locator_jor.png
+Geography Study Kit/media/locator_jpn.png
+Geography Study Kit/media/locator_kaz.png
+Geography Study Kit/media/locator_ken.png
+Geography Study Kit/media/locator_kgz.png
+Geography Study Kit/media/locator_khm.png
+Geography Study Kit/media/locator_kir.png
+Geography Study Kit/media/locator_kna.png
+Geography Study Kit/media/locator_kor.png
+Geography Study Kit/media/locator_kwt.png
+Geography Study Kit/media/locator_lao.png
+Geography Study Kit/media/locator_lbn.png
+Geography Study Kit/media/locator_lbr.png
+Geography Study Kit/media/locator_lby.png
+Geography Study Kit/media/locator_lca.png
+Geography Study Kit/media/locator_lie.png
+Geography Study Kit/media/locator_lka.png
+Geography Study Kit/media/locator_lso.png
+Geography Study Kit/media/locator_ltu.png
+Geography Study Kit/media/locator_lux.png
+Geography Study Kit/media/locator_lva.png
+Geography Study Kit/media/locator_mar.png
+Geography Study Kit/media/locator_mco.png
+Geography Study Kit/media/locator_mda.png
+Geography Study Kit/media/locator_mdg.png
+Geography Study Kit/media/locator_mdv.png
+Geography Study Kit/media/locator_mex.png
+Geography Study Kit/media/locator_mhl.png
+Geography Study Kit/media/locator_mkd.png
+Geography Study Kit/media/locator_mli.png
+Geography Study Kit/media/locator_mlt.png
+Geography Study Kit/media/locator_mmr.png
+Geography Study Kit/media/locator_mne.png
+Geography Study Kit/media/locator_mng.png
+Geography Study Kit/media/locator_moz.png
+Geography Study Kit/media/locator_mrt.png
+Geography Study Kit/media/locator_mus.png
+Geography Study Kit/media/locator_mwi.png
+Geography Study Kit/media/locator_mys.png
+Geography Study Kit/media/locator_nam.png
+Geography Study Kit/media/locator_ner.png
+Geography Study Kit/media/locator_nga.png
+Geography Study Kit/media/locator_nic.png
+Geography Study Kit/media/locator_nld.png
+Geography Study Kit/media/locator_nor.png
+Geography Study Kit/media/locator_npl.png
+Geography Study Kit/media/locator_nru.png
+Geography Study Kit/media/locator_nzl.png
+Geography Study Kit/media/locator_omn.png
+Geography Study Kit/media/locator_pak.png
+Geography Study Kit/media/locator_pan.png
+Geography Study Kit/media/locator_per.png
+Geography Study Kit/media/locator_phl.png
+Geography Study Kit/media/locator_plw.png
+Geography Study Kit/media/locator_png.png
+Geography Study Kit/media/locator_pol.png
+Geography Study Kit/media/locator_prk.png
+Geography Study Kit/media/locator_prt.png
+Geography Study Kit/media/locator_pry.png
+Geography Study Kit/media/locator_pse.png
+Geography Study Kit/media/locator_qat.png
+Geography Study Kit/media/locator_rou.png
+Geography Study Kit/media/locator_rus.png
+Geography Study Kit/media/locator_rwa.png
+Geography Study Kit/media/locator_sau.png
+Geography Study Kit/media/locator_sdn.png
+Geography Study Kit/media/locator_sen.png
+Geography Study Kit/media/locator_sgp.png
+Geography Study Kit/media/locator_slb.png
+Geography Study Kit/media/locator_sle.png
+Geography Study Kit/media/locator_slv.png
+Geography Study Kit/media/locator_smr.png
+Geography Study Kit/media/locator_som.png
+Geography Study Kit/media/locator_srb.png
+Geography Study Kit/media/locator_ssd.png
+Geography Study Kit/media/locator_stp.png
+Geography Study Kit/media/locator_sur.png
+Geography Study Kit/media/locator_svk.png
+Geography Study Kit/media/locator_svn.png
+Geography Study Kit/media/locator_swe.png
+Geography Study Kit/media/locator_swz.png
+Geography Study Kit/media/locator_syc.png
+Geography Study Kit/media/locator_syr.png
+Geography Study Kit/media/locator_tcd.png
+Geography Study Kit/media/locator_tgo.png
+Geography Study Kit/media/locator_tha.png
+Geography Study Kit/media/locator_tjk.png
+Geography Study Kit/media/locator_tkm.png
+Geography Study Kit/media/locator_tls.png
+Geography Study Kit/media/locator_ton.png
+Geography Study Kit/media/locator_tto.png
+Geography Study Kit/media/locator_tun.png
+Geography Study Kit/media/locator_tur.png
+Geography Study Kit/media/locator_tuv.png
+Geography Study Kit/media/locator_tza.png
+Geography Study Kit/media/locator_uga.png
+Geography Study Kit/media/locator_ukr.png
+Geography Study Kit/media/locator_ury.png
+Geography Study Kit/media/locator_usa.png
+Geography Study Kit/media/locator_uzb.png
+Geography Study Kit/media/locator_vat.png
+Geography Study Kit/media/locator_vct.png
+Geography Study Kit/media/locator_ven.png
+Geography Study Kit/media/locator_vnm.png
+Geography Study Kit/media/locator_vut.png
+Geography Study Kit/media/locator_wsm.png
+Geography Study Kit/media/locator_yem.png
+Geography Study Kit/media/locator_zaf.png
+Geography Study Kit/media/locator_zmb.png
+Geography Study Kit/media/locator_zwe.png
+README.md
+add_currencies.py
+add_land_area.py
+add_map_zoom.py
+add_population_history.py
+afghanistan-flag.svg
+apply_expansion.py
+audit_geography.py
+build_geography.py
+build_site.py
+capitals-extracted.json
+capitals-source.html
+challenge-data.json
+challenge-ui.html
+challenge.js
+check_all_controls.cjs
+check_blank_challenge.cjs
+check_challenge_center.cjs
+check_challenge_labels.cjs
+check_country_search.cjs
+check_fitted_labels.cjs
+check_hosted_site.cjs
+check_language_formats.cjs
+check_map_hint.cjs
+check_navigation_scroll.cjs
+check_nearby_labels.cjs
+check_quiz_formats.cjs
+check_random_sequences.cjs
+check_reveal_all.cjs
+check_shared_challenge.cjs
+check_world_sort.cjs
+check_zoom_anchor.cjs
+climate-extracted.json
+climate-source.html
+countries-source.json
+country-connections.txt
+country-content.txt
+currency-content.json
+currency-iso-source.xml
+disputed-areas-source.geojson
+docs/.nojekyll
+docs/ODbL-LICENSE.txt
+docs/START HERE.txt
+docs/downloads/Geography Study Guide.html
+docs/downloads/Polymath Geography.apkg
+docs/index.html
+docs/media/flag_afg.svg
+docs/media/flag_ago.svg
+docs/media/flag_alb.svg
+docs/media/flag_and.svg
+docs/media/flag_are.svg
+docs/media/flag_arg.svg
+docs/media/flag_arm.svg
+docs/media/flag_atg.svg
+docs/media/flag_aus.svg
+docs/media/flag_aut.svg
+docs/media/flag_aze.svg
+docs/media/flag_bdi.svg
+docs/media/flag_bel.svg
+docs/media/flag_ben.svg
+docs/media/flag_bfa.svg
+docs/media/flag_bgd.svg
+docs/media/flag_bgr.svg
+docs/media/flag_bhr.svg
+docs/media/flag_bhs.svg
+docs/media/flag_bih.svg
+docs/media/flag_blr.svg
+docs/media/flag_blz.svg
+docs/media/flag_bol.svg
+docs/media/flag_bra.svg
+docs/media/flag_brb.svg
+docs/media/flag_brn.svg
+docs/media/flag_btn.svg
+docs/media/flag_bwa.svg
+docs/media/flag_caf.svg
+docs/media/flag_can.svg
+docs/media/flag_che.svg
+docs/media/flag_chl.svg
+docs/media/flag_chn.svg
+docs/media/flag_civ.svg
+docs/media/flag_cmr.svg
+docs/media/flag_cod.svg
+docs/media/flag_cog.svg
+docs/media/flag_col.svg
+docs/media/flag_com.svg
+docs/media/flag_cpv.svg
+docs/media/flag_cri.svg
+docs/media/flag_cub.svg
+docs/media/flag_cyp.svg
+docs/media/flag_cze.svg
+docs/media/flag_deu.svg
+docs/media/flag_dji.svg
+docs/media/flag_dma.svg
+docs/media/flag_dnk.svg
+docs/media/flag_dom.svg
+docs/media/flag_dza.svg
+docs/media/flag_ecu.svg
+docs/media/flag_egy.svg
+docs/media/flag_eri.svg
+docs/media/flag_esp.svg
+docs/media/flag_est.svg
+docs/media/flag_eth.svg
+docs/media/flag_fin.svg
+docs/media/flag_fji.svg
+docs/media/flag_fra.svg
+docs/media/flag_fsm.svg
+docs/media/flag_gab.svg
+docs/media/flag_gbr.svg
+docs/media/flag_geo.svg
+docs/media/flag_gha.svg
+docs/media/flag_gin.svg
+docs/media/flag_gmb.svg
+docs/media/flag_gnb.svg
+docs/media/flag_gnq.svg
+docs/media/flag_grc.svg
+docs/media/flag_grd.svg
+docs/media/flag_gtm.svg
+docs/media/flag_guy.svg
+docs/media/flag_hnd.svg
+docs/media/flag_hrv.svg
+docs/media/flag_hti.svg
+docs/media/flag_hun.svg
+docs/media/flag_idn.svg
+docs/media/flag_ind.svg
+docs/media/flag_irl.svg
+docs/media/flag_irn.svg
+docs/media/flag_irq.svg
+docs/media/flag_isl.svg
+docs/media/flag_isr.svg
+docs/media/flag_ita.svg
+docs/media/flag_jam.svg
+docs/media/flag_jor.svg
+docs/media/flag_jpn.svg
+docs/media/flag_kaz.svg
+docs/media/flag_ken.svg
+docs/media/flag_kgz.svg
+docs/media/flag_khm.svg
+docs/media/flag_kir.svg
+docs/media/flag_kna.svg
+docs/media/flag_kor.svg
+docs/media/flag_kwt.svg
+docs/media/flag_lao.svg
+docs/media/flag_lbn.svg
+docs/media/flag_lbr.svg
+docs/media/flag_lby.svg
+docs/media/flag_lca.svg
+docs/media/flag_lie.svg
+docs/media/flag_lka.svg
+docs/media/flag_lso.svg
+docs/media/flag_ltu.svg
+docs/media/flag_lux.svg
+docs/media/flag_lva.svg
+docs/media/flag_mar.svg
+docs/media/flag_mco.svg
+docs/media/flag_mda.svg
+docs/media/flag_mdg.svg
+docs/media/flag_mdv.svg
+docs/media/flag_mex.svg
+docs/media/flag_mhl.svg
+docs/media/flag_mkd.svg
+docs/media/flag_mli.svg
+docs/media/flag_mlt.svg
+docs/media/flag_mmr.svg
+docs/media/flag_mne.svg
+docs/media/flag_mng.svg
+docs/media/flag_moz.svg
+docs/media/flag_mrt.svg
+docs/media/flag_mus.svg
+docs/media/flag_mwi.svg
+docs/media/flag_mys.svg
+docs/media/flag_nam.svg
+docs/media/flag_ner.svg
+docs/media/flag_nga.svg
+docs/media/flag_nic.svg
+docs/media/flag_nld.svg
+docs/media/flag_nor.svg
+docs/media/flag_npl.svg
+docs/media/flag_nru.svg
+docs/media/flag_nzl.svg
+docs/media/flag_omn.svg
+docs/media/flag_pak.svg
+docs/media/flag_pan.svg
+docs/media/flag_per.svg
+docs/media/flag_phl.svg
+docs/media/flag_plw.svg
+docs/media/flag_png.svg
+docs/media/flag_pol.svg
+docs/media/flag_prk.svg
+docs/media/flag_prt.svg
+docs/media/flag_pry.svg
+docs/media/flag_pse.svg
+docs/media/flag_qat.svg
+docs/media/flag_rou.svg
+docs/media/flag_rus.svg
+docs/media/flag_rwa.svg
+docs/media/flag_sau.svg
+docs/media/flag_sdn.svg
+docs/media/flag_sen.svg
+docs/media/flag_sgp.svg
+docs/media/flag_slb.svg
+docs/media/flag_sle.svg
+docs/media/flag_slv.svg
+docs/media/flag_smr.svg
+docs/media/flag_som.svg
+docs/media/flag_srb.svg
+docs/media/flag_ssd.svg
+docs/media/flag_stp.svg
+docs/media/flag_sur.svg
+docs/media/flag_svk.svg
+docs/media/flag_svn.svg
+docs/media/flag_swe.svg
+docs/media/flag_swz.svg
+docs/media/flag_syc.svg
+docs/media/flag_syr.svg
+docs/media/flag_tcd.svg
+docs/media/flag_tgo.svg
+docs/media/flag_tha.svg
+docs/media/flag_tjk.svg
+docs/media/flag_tkm.svg
+docs/media/flag_tls.svg
+docs/media/flag_ton.svg
+docs/media/flag_tto.svg
+docs/media/flag_tun.svg
+docs/media/flag_tur.svg
+docs/media/flag_tuv.svg
+docs/media/flag_tza.svg
+docs/media/flag_uga.svg
+docs/media/flag_ukr.svg
+docs/media/flag_ury.svg
+docs/media/flag_usa.svg
+docs/media/flag_uzb.svg
+docs/media/flag_vat.svg
+docs/media/flag_vct.svg
+docs/media/flag_ven.svg
+docs/media/flag_vnm.svg
+docs/media/flag_vut.svg
+docs/media/flag_wsm.svg
+docs/media/flag_yem.svg
+docs/media/flag_zaf.svg
+docs/media/flag_zmb.svg
+docs/media/flag_zwe.svg
+docs/media/geo_afg.png
+docs/media/geo_ago.png
+docs/media/geo_alb.png
+docs/media/geo_and.png
+docs/media/geo_are.png
+docs/media/geo_arg.png
+docs/media/geo_arm.png
+docs/media/geo_atg.png
+docs/media/geo_aus.png
+docs/media/geo_aut.png
+docs/media/geo_aze.png
+docs/media/geo_bdi.png
+docs/media/geo_bel.png
+docs/media/geo_ben.png
+docs/media/geo_bfa.png
+docs/media/geo_bgd.png
+docs/media/geo_bgr.png
+docs/media/geo_bhr.png
+docs/media/geo_bhs.png
+docs/media/geo_bih.png
+docs/media/geo_blr.png
+docs/media/geo_blz.png
+docs/media/geo_bol.png
+docs/media/geo_bra.png
+docs/media/geo_brb.png
+docs/media/geo_brn.png
+docs/media/geo_btn.png
+docs/media/geo_bwa.png
+docs/media/geo_caf.png
+docs/media/geo_can.png
+docs/media/geo_che.png
+docs/media/geo_chl.png
+docs/media/geo_chn.png
+docs/media/geo_civ.png
+docs/media/geo_cmr.png
+docs/media/geo_cod.png
+docs/media/geo_cog.png
+docs/media/geo_col.png
+docs/media/geo_com.png
+docs/media/geo_cpv.png
+docs/media/geo_cri.png
+docs/media/geo_cub.png
+docs/media/geo_cyp.png
+docs/media/geo_cze.png
+docs/media/geo_deu.png
+docs/media/geo_dji.png
+docs/media/geo_dma.png
+docs/media/geo_dnk.png
+docs/media/geo_dom.png
+docs/media/geo_dza.png
+docs/media/geo_ecu.png
+docs/media/geo_egy.png
+docs/media/geo_eri.png
+docs/media/geo_esp.png
+docs/media/geo_est.png
+docs/media/geo_eth.png
+docs/media/geo_fin.png
+docs/media/geo_fji.png
+docs/media/geo_fra.png
+docs/media/geo_fsm.png
+docs/media/geo_gab.png
+docs/media/geo_gbr.png
+docs/media/geo_geo.png
+docs/media/geo_gha.png
+docs/media/geo_gin.png
+docs/media/geo_gmb.png
+docs/media/geo_gnb.png
+docs/media/geo_gnq.png
+docs/media/geo_grc.png
+docs/media/geo_grd.png
+docs/media/geo_gtm.png
+docs/media/geo_guy.png
+docs/media/geo_hnd.png
+docs/media/geo_hrv.png
+docs/media/geo_hti.png
+docs/media/geo_hun.png
+docs/media/geo_idn.png
+docs/media/geo_ind.png
+docs/media/geo_irl.png
+docs/media/geo_irn.png
+docs/media/geo_irq.png
+docs/media/geo_isl.png
+docs/media/geo_isr.png
+docs/media/geo_ita.png
+docs/media/geo_jam.png
+docs/media/geo_jor.png
+docs/media/geo_jpn.png
+docs/media/geo_kaz.png
+docs/media/geo_ken.png
+docs/media/geo_kgz.png
+docs/media/geo_khm.png
+docs/media/geo_kir.png
+docs/media/geo_kna.png
+docs/media/geo_kor.png
+docs/media/geo_kwt.png
+docs/media/geo_lao.png
+docs/media/geo_lbn.png
+docs/media/geo_lbr.png
+docs/media/geo_lby.png
+docs/media/geo_lca.png
+docs/media/geo_lie.png
+docs/media/geo_lka.png
+docs/media/geo_lso.png
+docs/media/geo_ltu.png
+docs/media/geo_lux.png
+docs/media/geo_lva.png
+docs/media/geo_mar.png
+docs/media/geo_mco.png
+docs/media/geo_mda.png
+docs/media/geo_mdg.png
+docs/media/geo_mdv.png
+docs/media/geo_mex.png
+docs/media/geo_mhl.png
+docs/media/geo_mkd.png
+docs/media/geo_mli.png
+docs/media/geo_mlt.png
+docs/media/geo_mmr.png
+docs/media/geo_mne.png
+docs/media/geo_mng.png
+docs/media/geo_moz.png
+docs/media/geo_mrt.png
+docs/media/geo_mus.png
+docs/media/geo_mwi.png
+docs/media/geo_mys.png
+docs/media/geo_nam.png
+docs/media/geo_ner.png
+docs/media/geo_nga.png
+docs/media/geo_nic.png
+docs/media/geo_nld.png
+docs/media/geo_nor.png
+docs/media/geo_npl.png
+docs/media/geo_nru.png
+docs/media/geo_nzl.png
+docs/media/geo_omn.png
+docs/media/geo_pak.png
+docs/media/geo_pan.png
+docs/media/geo_per.png
+docs/media/geo_phl.png
+docs/media/geo_plw.png
+docs/media/geo_png.png
+docs/media/geo_pol.png
+docs/media/geo_prk.png
+docs/media/geo_prt.png
+docs/media/geo_pry.png
+docs/media/geo_pse.png
+docs/media/geo_qat.png
+docs/media/geo_rou.png
+docs/media/geo_rus.png
+docs/media/geo_rwa.png
+docs/media/geo_sau.png
+docs/media/geo_sdn.png
+docs/media/geo_sen.png
+docs/media/geo_sgp.png
+docs/media/geo_slb.png
+docs/media/geo_sle.png
+docs/media/geo_slv.png
+docs/media/geo_smr.png
+docs/media/geo_som.png
+docs/media/geo_srb.png
+docs/media/geo_ssd.png
+docs/media/geo_stp.png
+docs/media/geo_sur.png
+docs/media/geo_svk.png
+docs/media/geo_svn.png
+docs/media/geo_swe.png
+docs/media/geo_swz.png
+docs/media/geo_syc.png
+docs/media/geo_syr.png
+docs/media/geo_tcd.png
+docs/media/geo_tgo.png
+docs/media/geo_tha.png
+docs/media/geo_tjk.png
+docs/media/geo_tkm.png
+docs/media/geo_tls.png
+docs/media/geo_ton.png
+docs/media/geo_tto.png
+docs/media/geo_tun.png
+docs/media/geo_tur.png
+docs/media/geo_tuv.png
+docs/media/geo_tza.png
+docs/media/geo_uga.png
+docs/media/geo_ukr.png
+docs/media/geo_ury.png
+docs/media/geo_usa.png
+docs/media/geo_uzb.png
+docs/media/geo_vat.png
+docs/media/geo_vct.png
+docs/media/geo_ven.png
+docs/media/geo_vnm.png
+docs/media/geo_vut.png
+docs/media/geo_wsm.png
+docs/media/geo_yem.png
+docs/media/geo_zaf.png
+docs/media/geo_zmb.png
+docs/media/geo_zwe.png
+docs/media/locator_afg.png
+docs/media/locator_ago.png
+docs/media/locator_alb.png
+docs/media/locator_and.png
+docs/media/locator_are.png
+docs/media/locator_arg.png
+docs/media/locator_arm.png
+docs/media/locator_atg.png
+docs/media/locator_aus.png
+docs/media/locator_aut.png
+docs/media/locator_aze.png
+docs/media/locator_bdi.png
+docs/media/locator_bel.png
+docs/media/locator_ben.png
+docs/media/locator_bfa.png
+docs/media/locator_bgd.png
+docs/media/locator_bgr.png
+docs/media/locator_bhr.png
+docs/media/locator_bhs.png
+docs/media/locator_bih.png
+docs/media/locator_blr.png
+docs/media/locator_blz.png
+docs/media/locator_bol.png
+docs/media/locator_bra.png
+docs/media/locator_brb.png
+docs/media/locator_brn.png
+docs/media/locator_btn.png
+docs/media/locator_bwa.png
+docs/media/locator_caf.png
+docs/media/locator_can.png
+docs/media/locator_che.png
+docs/media/locator_chl.png
+docs/media/locator_chn.png
+docs/media/locator_civ.png
+docs/media/locator_cmr.png
+docs/media/locator_cod.png
+docs/media/locator_cog.png
+docs/media/locator_col.png
+docs/media/locator_com.png
+docs/media/locator_cpv.png
+docs/media/locator_cri.png
+docs/media/locator_cub.png
+docs/media/locator_cyp.png
+docs/media/locator_cze.png
+docs/media/locator_deu.png
+docs/media/locator_dji.png
+docs/media/locator_dma.png
+docs/media/locator_dnk.png
+docs/media/locator_dom.png
+docs/media/locator_dza.png
+docs/media/locator_ecu.png
+docs/media/locator_egy.png
+docs/media/locator_eri.png
+docs/media/locator_esp.png
+docs/media/locator_est.png
+docs/media/locator_eth.png
+docs/media/locator_fin.png
+docs/media/locator_fji.png
+docs/media/locator_fra.png
+docs/media/locator_fsm.png
+docs/media/locator_gab.png
+docs/media/locator_gbr.png
+docs/media/locator_geo.png
+docs/media/locator_gha.png
+docs/media/locator_gin.png
+docs/media/locator_gmb.png
+docs/media/locator_gnb.png
+docs/media/locator_gnq.png
+docs/media/locator_grc.png
+docs/media/locator_grd.png
+docs/media/locator_gtm.png
+docs/media/locator_guy.png
+docs/media/locator_hnd.png
+docs/media/locator_hrv.png
+docs/media/locator_hti.png
+docs/media/locator_hun.png
+docs/media/locator_idn.png
+docs/media/locator_ind.png
+docs/media/locator_irl.png
+docs/media/locator_irn.png
+docs/media/locator_irq.png
+docs/media/locator_isl.png
+docs/media/locator_isr.png
+docs/media/locator_ita.png
+docs/media/locator_jam.png
+docs/media/locator_jor.png
+docs/media/locator_jpn.png
+docs/media/locator_kaz.png
+docs/media/locator_ken.png
+docs/media/locator_kgz.png
+docs/media/locator_khm.png
+docs/media/locator_kir.png
+docs/media/locator_kna.png
+docs/media/locator_kor.png
+docs/media/locator_kwt.png
+docs/media/locator_lao.png
+docs/media/locator_lbn.png
+docs/media/locator_lbr.png
+docs/media/locator_lby.png
+docs/media/locator_lca.png
+docs/media/locator_lie.png
+docs/media/locator_lka.png
+docs/media/locator_lso.png
+docs/media/locator_ltu.png
+docs/media/locator_lux.png
+docs/media/locator_lva.png
+docs/media/locator_mar.png
+docs/media/locator_mco.png
+docs/media/locator_mda.png
+docs/media/locator_mdg.png
+docs/media/locator_mdv.png
+docs/media/locator_mex.png
+docs/media/locator_mhl.png
+docs/media/locator_mkd.png
+docs/media/locator_mli.png
+docs/media/locator_mlt.png
+docs/media/locator_mmr.png
+docs/media/locator_mne.png
+docs/media/locator_mng.png
+docs/media/locator_moz.png
+docs/media/locator_mrt.png
+docs/media/locator_mus.png
+docs/media/locator_mwi.png
+docs/media/locator_mys.png
+docs/media/locator_nam.png
+docs/media/locator_ner.png
+docs/media/locator_nga.png
+docs/media/locator_nic.png
+docs/media/locator_nld.png
+docs/media/locator_nor.png
+docs/media/locator_npl.png
+docs/media/locator_nru.png
+docs/media/locator_nzl.png
+docs/media/locator_omn.png
+docs/media/locator_pak.png
+docs/media/locator_pan.png
+docs/media/locator_per.png
+docs/media/locator_phl.png
+docs/media/locator_plw.png
+docs/media/locator_png.png
+docs/media/locator_pol.png
+docs/media/locator_prk.png
+docs/media/locator_prt.png
+docs/media/locator_pry.png
+docs/media/locator_pse.png
+docs/media/locator_qat.png
+docs/media/locator_rou.png
+docs/media/locator_rus.png
+docs/media/locator_rwa.png
+docs/media/locator_sau.png
+docs/media/locator_sdn.png
+docs/media/locator_sen.png
+docs/media/locator_sgp.png
+docs/media/locator_slb.png
+docs/media/locator_sle.png
+docs/media/locator_slv.png
+docs/media/locator_smr.png
+docs/media/locator_som.png
+docs/media/locator_srb.png
+docs/media/locator_ssd.png
+docs/media/locator_stp.png
+docs/media/locator_sur.png
+docs/media/locator_svk.png
+docs/media/locator_svn.png
+docs/media/locator_swe.png
+docs/media/locator_swz.png
+docs/media/locator_syc.png
+docs/media/locator_syr.png
+docs/media/locator_tcd.png
+docs/media/locator_tgo.png
+docs/media/locator_tha.png
+docs/media/locator_tjk.png
+docs/media/locator_tkm.png
+docs/media/locator_tls.png
+docs/media/locator_ton.png
+docs/media/locator_tto.png
+docs/media/locator_tun.png
+docs/media/locator_tur.png
+docs/media/locator_tuv.png
+docs/media/locator_tza.png
+docs/media/locator_uga.png
+docs/media/locator_ukr.png
+docs/media/locator_ury.png
+docs/media/locator_usa.png
+docs/media/locator_uzb.png
+docs/media/locator_vat.png
+docs/media/locator_vct.png
+docs/media/locator_ven.png
+docs/media/locator_vnm.png
+docs/media/locator_vut.png
+docs/media/locator_wsm.png
+docs/media/locator_yem.png
+docs/media/locator_zaf.png
+docs/media/locator_zmb.png
+docs/media/locator_zwe.png
+expand_languages.py
+extract_population_history.py
+finish_guide.py
+flags-source.zip
+founding-cia-extracted.json
+founding-cia-mit-source.html
+geography-expansion-content.json
+geography-note-extracted.json
+geography-note-source.html
+improve_android_guide.py
+land-area-content.json
+land-area-worldbank.json
+language-map.txt
+language-quiz.js
+language-recognition-content.json
+language-script-clues.txt
+language-special-clues.txt
+make_challenge_maps.py
+population-2026-extracted.json
+population-history-content.json
+population-un-corrections.zip
+population-un-wpp2024.csv.gz
+prepare_expansion.py
+preview_languages.cjs
+preview_nearby.cjs
+preview_study.cjs
+publish_connections.py
+quiz-controls.js
+rebuild_named_maps.py
+reorder_sections.py
+repair_deck.py
+study-guide-template.html
+terrain-extracted.json
+terrain-source.html
+test_android_offline.cjs
+test_anki_import.py
+udhr-source.zip
+update_map_labels.py
+update_mint_palette.py
+vatican-detail-source.geojson
+verify_geography.py
+world-source.geojson

@@ -1,0 +1,15 @@
+{
+  "profiles_with_all_images_decoded_offline": 195,
+  "external_network_requests": 0,
+  "runtime_errors": [],
+  "android_touch_emulation": true,
+  "screen_widths": [
+    320,
+    360,
+    412
+  ],
+  "touch_map_pan_and_close": true,
+  "all_quiz_modes": true,
+  "old_browser_dialog_fallback": true,
+  "limitation": "Chromium Android emulation, not a test on a physical Android phone or its file-opening apps."
+}

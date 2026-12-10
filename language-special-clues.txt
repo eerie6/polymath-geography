@@ -1,0 +1,61 @@
+English|English|No exclusive letter: look for combinations of ordinary words such as the, and, of. One borrowed English word is weak evidence.
+French|français|Look for combinations such as ç, é, è, ê and words like les, des, une. Accents also occur in other languages.
+Spanish|español|Look for ñ and inverted ¿ or ¡. These are useful hints, but ñ is shared with other languages and punctuation may be absent.
+Portuguese|português|Look for ã, õ, ç and endings such as -ção or -ções; nh and lh are also useful hints. Individual marks are not exclusive.
+German|Deutsch|Look for ä, ö, ü and ß, plus many capitalized nouns. Swiss standard German normally uses ss instead of ß.
+Dutch|Nederlands|Look for ij, repeated vowels such as aa/ee/oo, and words like het and een. These are hints, not unique signatures.
+Italian|italiano|Look for common word shapes such as gli, che, della and many vowel endings; there is no uniquely Italian letter.
+Polish|polski|Ł/ł with a diagonal stroke, plus ą, ę, ż, ź and clusters such as szcz are useful combined clues.
+Czech|čeština|Ř/ř and ů are particularly useful clues; also look for č, š, ž. The latter three occur in many other languages.
+Slovak|slovenčina|Look for ľ, ĺ, ŕ, ô and ä alongside č, š, ž. Several clues together are stronger than one accented letter.
+Slovene|slovenščina|Look for č, š, ž, but these are shared widely. Whole words are needed to distinguish it from neighboring Slavic languages.
+Croatian|hrvatski|Latin č, ć, đ, š, ž and digraphs lj/nj/dž are useful, but shared with Bosnian and Serbian Latin.
+Bosnian|bosanski|Latin č, ć, đ, š, ž closely resemble Croatian and Serbian Latin. A short sample often cannot distinguish them reliably.
+Serbian|српски / srpski|Both Cyrillic and Latin are used. Cyrillic љ, њ, ђ, ћ, џ, ј help narrow the possibilities; several are shared with Macedonian.
+Montenegrin|crnogorski|Latin and Cyrillic are used. Ś/ś and Ź/ź are additional clues in the standard alphabet, but many passages contain neither.
+Russian|русский|Cyrillic ы, э, ё, ъ are useful combined hints; these letters are also used by other Cyrillic-writing languages.
+Ukrainian|українська|Look for ї and є alongside і and ґ. This combination is a strong hint within East Slavic writing.
+Belarusian|беларуская|Ў/ў is a useful clue, especially alongside і. It is not globally unique to Belarusian.
+Bulgarian|български|Ъ/ъ used inside words is a useful hint. Cyrillic alone cannot distinguish Bulgarian from Russian or Macedonian.
+Macedonian|македонски|Look for ѓ, ќ, ѕ, plus ј, љ, њ and џ. Compare combinations rather than one letter.
+Turkish|Türkçe|Look for dotless ı, dotted İ, ğ, ş, ç, ö, ü. Azerbaijani shares many of these.
+Azerbaijani|azərbaycanca|Ə/ə combined with ı, ğ, ş is a strong hint for the Latin orthography. Iranian Azerbaijani is usually written in an Arabic-derived script instead.
+Vietnamese|Tiếng Việt|Look for many vowel marks, sometimes stacked: ắ, ậ, ễ, ộ, ờ, ự; also đ. The combined pattern is a strong hint.
+Romanian|română|Look for ă, â, î, ș and ț; ș/ț use a comma below, though older or informal text may use cedillas.
+Hungarian|magyar|Double acute vowels ő and ű are useful hints, alongside cs, gy, sz and zs.
+Finnish|suomi|Look for ä/ö and frequent doubled vowels or consonants. Estonian has similar-looking text, so these are only hints.
+Estonian|eesti|Õ/õ alongside ä, ö, ü helps distinguish it from Finnish; õ also occurs in other languages.
+Swedish|svenska|The combination å, ä, ö is useful. Finnish shares ä/ö; Danish and Norwegian usually use æ/ø instead.
+Danish|dansk|Look for æ, ø, å. Norwegian shares all three, so a short fragment is often ambiguous.
+Norwegian|norsk|Look for æ, ø, å. Both Bokmål and Nynorsk exist; the sample is Bokmål. Danish looks very similar.
+Icelandic|íslenska|Þ/þ and Ð/ð together with æ, ö and accented vowels are useful clues. Faroese also uses ð.
+Faroese|føroyskt|Look for ð, ø, á, í, ó, ú, ý. Shared letters mean this can resemble Icelandic or other Nordic writing.
+Albanian|shqip|Ë/ë and ç, together with clusters such as shq, are useful hints. The letters themselves are not exclusive.
+Maltese|Malti|Look for ħ, għ, ċ, ġ, ż. The combination is especially useful in Latin-script text.
+Welsh|Cymraeg|Look for ll, dd, ff, rh and frequent w/y as vowels; ŵ and ŷ may appear. No single digraph proves Welsh.
+Irish|Gaeilge|Look for á, é, í, ó, ú and combinations such as bh, mh, dh. Scottish Gaelic looks related.
+Scottish Gaelic|Gàidhlig|Grave accents à, è, ì, ò, ù contrast with the acute accents typical of modern Irish; both use bh/mh and similar clusters.
+Catalan|català|Look for the middle-dot sequence l·l, plus ç and combinations such as ny. Many short passages resemble Spanish or French.
+Galician|galego|Ñ/ñ and ll are useful alongside words resembling Portuguese; text can resemble Spanish, so avoid identifying it from one letter.
+Basque|euskara|Tx, tz, ts and frequent k are useful combined hints. They are not unique and loanwords can mislead.
+Latvian|latviešu|Look for ā, ē, ī, ū and the under-letter marks in ģ, ķ, ļ, ņ, alongside č/š/ž.
+Lithuanian|lietuvių|Look for ė and ą, ę, į, ų, ū alongside č/š/ž. Compare this pattern with Latvian's macrons.
+Malay|Bahasa Melayu|Modern Latin text often has ng, ny and words such as yang, dan. Indonesian is extremely similar; Jawi Arabic-script writing also exists.
+Indonesian|Bahasa Indonesia|Look for ng/ny and recurring words such as yang, dan. Malay is closely related and often indistinguishable in a short fragment.
+Swahili|Kiswahili|Look for repeated word beginnings such as ki-, wa-, ku-, and letter sequences like ny/ng. These occur in other Bantu languages too.
+Yoruba|Yorùbá|Look for ẹ, ọ, ṣ and tone accents. Informal messages often omit the marks, making identification much harder.
+Igbo|Igbo|Look for ị, ọ, ụ and sometimes ṅ or tone marks. Dot-below vowels are also used in other West African languages.
+Hausa|Hausa|Hooked letters such as ɓ, ɗ, ƙ can be helpful in Latin writing; Arabic-derived Ajami is also used.
+Persian|فارسی|Persian adds letters such as پ, چ, ژ, گ to the Arabic-script repertoire. These are shared with Dari, Urdu and other languages.
+Dari|دری|Look for Persian-script پ, چ, ژ, گ. Dari and Iranian Persian usually cannot be reliably separated by letter shapes alone.
+Pashto|پښتو|Look for letters such as ښ, ږ, ړ, ڼ, ټ, ډ in Arabic-derived writing. A combination is more useful than one letter.
+Urdu|اردو|Look for ٹ, ڈ, ڑ, ں, ے in Arabic-derived text. Nastaliq often slopes, but fonts vary and neighboring languages share letters.
+Kazakh|қазақ тілі|In Cyrillic, look for ә, ғ, қ, ң, ө, ұ, ү, һ, і. Several are shared with other Turkic languages.
+Kyrgyz|кыргыз тили|In Cyrillic, ң, ө and ү are useful hints, but also occur in Kazakh and other languages.
+Tajik|тоҷикӣ|Cyrillic ғ, ӣ, қ, ӯ, ҳ, ҷ are useful together. It is related to Persian but this sample uses a different script.
+Uzbek|o‘zbek tili|Latin o‘ and g‘ plus sh/ch are useful hints; apostrophe shapes vary. Cyrillic remains in use too.
+Turkmen|türkmençe|Look for ä, ý, ž, ş, ň, ö, ü in Latin writing; ý and ň together are useful hints.
+Mongolian|монгол хэл|Cyrillic ө and ү are useful but shared with other languages. Traditional Mongolian also exists and runs vertically; this sample is Cyrillic.
+Japanese|日本語|Mixed kanji and kana are the strongest quick clue: compare の/は/に with more complex characters. The short document title below is mostly kanji, so also study the kana swatch.
+Korean|한국어 / 조선말|Hangul syllable blocks with circles and straight strokes are a strong script clue. The writing alone does not distinguish North from South Korea.
+Arabic|العربية|Connected right-to-left letters with dots; common shapes include ع, م, ل. This is Standard Arabic, not a transcript of each country's spoken dialect.

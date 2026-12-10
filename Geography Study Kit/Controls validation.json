@@ -1,0 +1,14 @@
+[
+  {
+    "layout": "Desktop",
+    "all_controls_passed": true,
+    "sort_opens_first_country": true,
+    "offline": false
+  },
+  {
+    "layout": "Android emulation",
+    "all_controls_passed": true,
+    "sort_opens_first_country": true,
+    "offline": false
+  }
+]

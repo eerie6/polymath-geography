@@ -1,0 +1,37 @@
+# Polymath Geography
+
+An interactive geography study guide covering 195 countries: the 193 UN members, Palestine, and Vatican City. Includes regional and world maps, flags, capitals, language-writing recognition, country connections, physical geography, climate, currencies, population, history, and land area.
+
+## Study tools
+
+- World and continent filters; country search; alphabetical, land-area, and population sorting.
+- Randomized multiple-choice and written quizzes, full-profile reveal, and optional world-map hints.
+- Two language-recognition directions using sourced writing samples.
+- Blank-map challenges with shared progress between regions, reveal confirmation, zoom, and country labels.
+- Dark mode, mobile layouts, a self-contained offline HTML guide, and an Anki deck.
+
+Challenge progress currently lasts for the open page session. Mobile testing uses browser emulation; physical Android file-opening behavior depends on the browser and file viewer.
+
+## Files and publishing
+
+`docs/index.html` is the GitHub Pages entry point. Configure Pages to publish from `main` and `/docs`.
+
+Rebuild the hosted site after changing the guide or media:
+
+```sh
+python build_site.py
+```
+
+This build uses Python's standard library. The web version loads images separately to avoid a 55 MB initial HTML download. Download links provide the self-contained offline guide and current Anki package.
+
+The main editable UI is `study-guide-template.html`; `Geography Study Kit/countries.json` contains the enriched profiles. `challenge-data.json` stores generated challenge geometry and label placements. Supporting JavaScript files preserve the development modules; the template is the assembled runtime source.
+
+The original map/content build scripts and source snapshots are retained. Full map regeneration requires matplotlib, Shapely, Pillow and genanki, and currently references Windows Segoe UI fonts. Browser checks were written for the original Windows workspace and include local runtime paths. Some older checks describe earlier interfaces; `check_map_hint.cjs`, `check_language_formats.cjs`, and `check_fitted_labels.cjs` are the latest feature-specific checks.
+
+## Sources and conventions
+
+Country profiles link to their sources. See `Geography Study Kit/START HERE.txt`, the source/audit JSON files, and the in-guide scope notes for dates and limitations. Population figures are projections, founding dates are contextual, and maps are generalized rather than current military-control maps. Learning connections and memory anchors are editorial summaries.
+
+Natural Earth map data is public domain. Country metadata derives from mledoze/countries under ODbL-1.0; the included `ODbL-LICENSE.txt` applies to that source and relevant derived database rights. Flag assets, Unicode UDHR text samples, and other sources retain their respective attribution and terms. This repository does not claim a blanket license over third-party material.
+
+Dependency caches, temporary Anki-import files, and superseded exported decks are excluded; the current offline guide, current deck, editable sources, source snapshots, and generated website are included.
