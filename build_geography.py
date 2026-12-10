@@ -393,6 +393,7 @@ def export_html(rows):
     rows=annotate(rows)
     template=(ROOT/'study-guide-template.html').read_text(encoding='utf-8')
     template=template.replace('/*CHALLENGE_DATA*/{}',(ROOT/'challenge-data.json').read_text(encoding='utf-8'))
+    template=template.replace('/*QUIZ_SHAPES*/{}',(ROOT/'quiz-shapes.json').read_text(encoding='utf-8'))
     embedded=[]
     for r in rows:
         v=dict(r)

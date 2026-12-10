@@ -18,6 +18,7 @@ for row in rows:
 page = (ROOT / 'study-guide-template.html').read_text(encoding='utf-8')
 page = page.replace('/*COUNTRY_DATA*/[]', json.dumps(rows, ensure_ascii=False).replace('</', '<\\/'))
 page = page.replace('/*CHALLENGE_DATA*/{}', (ROOT / 'challenge-data.json').read_text(encoding='utf-8'))
+page = page.replace('/*QUIZ_SHAPES*/{}', (ROOT / 'quiz-shapes.json').read_text(encoding='utf-8'))
 links = '<p class="downloads"><a href="../Geography%20Study%20Kit/Geography%20Study%20Guide.html" download>Download offline guide</a> · <a href="../Geography%20Study%20Kit/Polymath%20Geography.apkg" download>Download Anki deck</a></p>'
 # Downloads are placed inside the Pages publishing folder, so links also work at a project URL.
 links = links.replace('../Geography%20Study%20Kit/', 'downloads/')
