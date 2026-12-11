@@ -1,5 +1,6 @@
 import build_geography as b
 import json,math
+from make_focus_bounds import focus_bounds
 from shapely.affinity import affine_transform
 from shapely.ops import unary_union,nearest_points
 from shapely.prepared import prep
@@ -57,7 +58,7 @@ for region,(w,s,e,n) in regions.items():
       if largest.contains(box(candidate.x-width/scale/2,candidate.y-label_height/scale/2,candidate.x+width/scale/2,candidate.y+label_height/scale/2)):
        label={'x':round((candidate.x-w)*scale,3),'y':round((n-candidate.y)*scale,3),'inside':True,'width':width,'fontSize':size,'lines':lines};break
      if label:break
-  features.append(dict(label=label,iso=r['iso'],path=''.join(paths),x=round((pt.x-w)*scale,2),y=round((n-pt.y)*scale,2),tiny=g.area*scale*scale<100,target=region=='World' or region in r.get('continents',[r['continent']])))
+  features.append(dict(focus=focus_bounds(r['iso'],region,w,n,scale),label=label,iso=r['iso'],path=''.join(paths),x=round((pt.x-w)*scale,2),y=round((n-pt.y)*scale,2),tiny=g.area*scale*scale<100,target=region=='World' or region in r.get('continents',[r['continent']])))
  expected={r['iso'] for r in rows if region=='World' or region in r.get('continents',[r['continent']])}
  assert expected=={f['iso'] for f in features if f['target']},(region,expected-{f['iso'] for f in features})
  outside=[f for f in features if f['target'] and f['label'] is None]

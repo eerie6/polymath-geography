@@ -48,13 +48,14 @@ function focusChallengeSelection(){
  if(!$('challenge-auto-center').checked||!$('challenge').open)return;
  const iso=challengeInspected||challengeSelected;if(!iso)return;
  const shape=$('challenge-map').querySelector(`[data-challenge-country="${iso}"] path`);if(!shape)return;
- const bounds=shape.getBBox(),viewport=$('challenge-scroll'),m=CHALLENGE_MAPS[$('challenge-region').value];
+ const viewport=$('challenge-scroll'),m=CHALLENGE_MAPS[$('challenge-region').value];
+ const bounds=m.features.find(f=>f.iso===iso)?.focus||shape.getBBox();
  const unitScale=challengeBaseWidth/m.width,padding=32;
  const fit=Math.min((viewport.clientWidth-padding*2)/Math.max(bounds.width*unitScale,1),(viewport.clientHeight-padding*2)/Math.max(bounds.height*unitScale,1));
  challengeZoom=Math.min(challengePreferredZoom,Math.max(.05,fit));sizeChallengeMap();
- const rect=shape.getBoundingClientRect(),view=viewport.getBoundingClientRect();
- viewport.scrollLeft+=(rect.left+rect.width/2)-(view.left+viewport.clientLeft+viewport.clientWidth/2);
- viewport.scrollTop+=(rect.top+rect.height/2)-(view.top+viewport.clientTop+viewport.clientHeight/2);
+ const center=new DOMPoint(bounds.x+bounds.width/2,bounds.y+bounds.height/2).matrixTransform($('challenge-map').getScreenCTM()),view=viewport.getBoundingClientRect();
+ viewport.scrollLeft+=center.x-(view.left+viewport.clientLeft+viewport.clientWidth/2);
+ viewport.scrollTop+=center.y-(view.top+viewport.clientTop+viewport.clientHeight/2);
  challengeLastFocus=$('challenge-region').value+':'+iso;drawMarineLabels();
 }
 function centerChallengeMap(){const m=CHALLENGE_MAPS[$('challenge-region').value],svg=$('challenge-map'),viewport=$('challenge-scroll');const scale=svg.getBoundingClientRect().width/m.width;viewport.scrollLeft=Math.max(0,(500-m.left)*scale-viewport.clientWidth/2);viewport.scrollTop=Math.max(0,(m.height/2-m.top)*scale-viewport.clientHeight/2)}
