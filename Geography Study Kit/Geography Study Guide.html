@@ -30,7 +30,7 @@ try{document.documentElement.dataset.theme=localStorage.getItem('polymath-theme'
 function themeButton(){const dark=document.documentElement.dataset.theme==='dark';document.getElementById('theme-toggle').textContent=dark?'Light mode':'Dark mode';document.getElementById('theme-toggle').setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode')}
 document.getElementById('theme-toggle').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('polymath-theme',t)}catch(e){}themeButton()};themeButton();
 const continents=['World','Africa','Asia','Europe','North America','South America','Oceania','Antarctica'];
-const $=id=>document.getElementById(id);let region='Africa',items=[],index=0,revealed=false;
+const $=id=>document.getElementById(id);let region='World',items=[],index=0,revealed=false;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const normalizeSearch=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function searchCountries(){const q=normalizeSearch($('search-country').value);const matches=q?DATA.filter(r=>normalizeSearch(r.name).includes(q)).sort((a,b)=>a.name.localeCompare(b.name,'en')):[];$('search-results').innerHTML=matches.map(r=>`<button type="button" data-country="${esc(r.iso)}">${esc(r.name)} <small>· ${esc((r.continents||[r.continent]).join(' / '))}</small></button>`).join('');$('search-status').textContent=q?(matches.length?`${matches.length} ${matches.length===1?'match':'matches'} — select a country to open its profile.`:'No countries found. Try a different spelling.') : '';}
