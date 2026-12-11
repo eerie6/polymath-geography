@@ -9,7 +9,7 @@ from shapely.geometry import box, Point
 from PIL import ImageFont
 font=ImageFont.truetype("C:/Windows/Fonts/segoeui.ttf",12)
 from shapely.ops import transform
-regions={'World':(-180,-60,180,85),'Africa':(-26,-36,64,39),'Asia':(25,-12,180,82),'Europe':(-26,33,70,82),'North America':(-170,5,-45,84),'South America':(-84,-57,-32,14),'Oceania':(110,-50,245,30)}
+regions={'World':(-180,-70,180,85),'Africa':(-26,-36,64,39),'Asia':(25,-12,180,82),'Europe':(-26,33,70,82),'North America':(-170,5,-45,84),'South America':(-84,-57,-32,14),'Oceania':(110,-50,245,30)}
 rows=json.loads((b.OUT/'countries.json').read_text(encoding='utf-8'));out={}
 for region,(w,s,e,n) in regions.items():
  scale=1000/(e-w);height=(n-s)*scale
