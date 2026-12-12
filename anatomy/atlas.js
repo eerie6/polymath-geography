@@ -75,7 +75,7 @@ function profile(r){
  <button id="practice">Practice this system</button></section></div>
  <div class="footlinks"><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/${references[r.name]||chapter}" target="_blank" rel="noopener">Anatomy reference</a>
  <a href="${r.scene==='body'?'https://github.com/authorOd/3d-anatomy-atlas/tree/main/packages/data/releases/1.2.0':'https://humanatlas.io/3d-reference-library'}" target="_blank" rel="noopener">Model source</a>
- <img src="${correctCatIcon}" width="62" height="58" alt=""></div></div>`;
+ <img src="<!--FOOTER_CAT-->" width="112" height="112" alt=""></div></div>`;
  const marked=()=>{$('mark').textContent=learned.has(r.id)?'✓ Studied':'Mark studied';stats()};
  marked();$('mark').onclick=()=>{if(learned.has(r.id))learned.delete(r.id);else learned.add(r.id);save('learned',[...learned]);marked()};
  $('card').querySelectorAll('[data-peer]').forEach(b=>b.onclick=()=>go(all[b.dataset.peer]));
@@ -109,6 +109,7 @@ function mount(r,kind,onPick){
  let scope=kind==='shape'?'Isolated':kind==='find'?'System':female&&r.name==='Skin'&&kind==='profile'?'Full':'Regional',labels=kind==='profile',pan=false;
  const selected=new Set([group(r)]);
  if(female&&group(r)!=='Surface'){selected.add('Bones');selected.add('Organs')}
+ if(group(r)==='Surface')selected.add('Organs');
  if(group(r)!=='Bones'&&r.scene==='body')selected.add('Bones');
  let pose={},hidden=[],hit,w,h,active=[],focus,drag,queued,hover=-1;
  const views=['Regional','Full','Isolated','System'];
@@ -167,8 +168,8 @@ function mount(r,kind,onPick){
   if(kind==='profile'){
    $('layers').innerHTML=`<button id="free-explore" aria-pressed="${free}">${free?'Back to profile':'Free Explore'}</button>`+
    (free?'<button data-fit>Fit body</button>':'')+(free?[]:views).map(v=>`<button data-scope="${v}" aria-pressed="${v===scope}">${v==='Full'&&!female&&r.scene!=='body'?'All in view':v}</button>`).join('')+
-   ((female||r.scene==='body')&&!solo&&scope!=='System'?['Bones','Muscles','Organs','Surface'].filter(v=>!female||v!=='Muscles').map(v=>`<button data-layer="${v}" aria-pressed="${selected.has(v)}">${v}</button>`).join(''):'')+
-   `<button data-label aria-pressed="${labels}">Labels</button>`;
+    `<button data-label aria-pressed="${labels}">Labels</button>`+
+   ((female||r.scene==='body')&&!solo&&scope!=='System'?'<fieldset class="layer-box"><legend>Anatomical layers</legend>'+['Organs','Bones','Muscles','Surface'].filter(v=>!female||v!=='Muscles').map(v=>`<button data-layer="${v}" aria-pressed="${selected.has(v)&&(v==='Surface'||!skin)}">${v==='Bones'?'Skeleton':v}</button>`).join('')+'</fieldset>':'');
    $('layers').onclick=e=>{
     const b=e.target;
     if(b.id==='free-explore'){
@@ -181,11 +182,16 @@ function mount(r,kind,onPick){
     }
     else if(b.hasAttribute('data-fit')){freeFrame=frame(same);reset()}
     else if(b.dataset.scope){part=null;scope=b.dataset.scope;reset()}
-    else if(b.dataset.layer){const k=b.dataset.layer;if(selected.has(k))selected.delete(k);else selected.add(k)}
+    else if(b.dataset.layer){
+     const k=b.dataset.layer;
+     if(k!=='Surface'&&selected.has('Surface')){selected.clear();selected.add(k)}
+     else if(selected.has(k))selected.delete(k);
+     else selected.add(k);
+    }
     else if(b.hasAttribute('data-label'))labels=!labels;else return;
     refresh();
    };
-   $('help').textContent=!active.length?'All layers hidden. Select a layer to show it.':free?'Drag to rotate. Tap a structure to see its name. Choose a profile above to study it.':(solo?'Isolated model. ':!active.includes(r)?`Turn on ${group(r)} to see ${r.name}. `:'Teal overlay shows the selected structure through surrounding tissue. ')+ 'Drag to rotate, tap a structure to open it. Left and right refer to the person shown.';
+   $('help').textContent=!active.length?'All layers hidden. Select a layer to show it.':skin&&!solo&&scope!=='System'?'Choose an internal layer to see inside, or turn off Surface to restore the previous layers.':free?'Drag to rotate. Tap a structure to see its name. Choose a profile above to study it.':(solo?'Isolated model. ':!active.includes(r)?`Turn on ${group(r)} to see ${r.name}. `:'Teal overlay shows the selected structure through surrounding tissue. ')+ 'Drag to rotate, tap a structure to open it. Left and right refer to the person shown.';
   }
   if(kind==='profile'&&!free&&details.length){
    $('subparts').hidden=false;

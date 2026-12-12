@@ -16,9 +16,12 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
    await p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>resolve())));
    assert(await p.evaluate(()=>current.name==='Heart'&&view.hit.includes(current.idx)&&view.hit.some(i=>all[i]?.name==='Skin')&&view.hit.every(i=>i<0||i===current.idx||all[i].name==='Skin')));
   }
+  assert.deepEqual(await p.locator('.layer-box button').allTextContents(),['Organs','Skeleton','Muscles','Surface']);
+  assert(await p.locator('.footlinks img').evaluate(img=>img.naturalWidth===168));
   await p.click('[data-layer=Organs]');
-  assert(await p.evaluate(()=>view.hit.every(i=>i<0||all[i].name==='Skin')));
-  await p.click('[data-layer=Organs]');
+  assert(await p.evaluate(()=>view.hit.includes(current.idx)&&view.hit.every(i=>i<0||all[i].system!=='Integumentary')));
+  await p.click('[data-layer=Muscles]');
+  await p.click('[data-layer=Surface]');
   await p.click('[data-view=front]');
   await p.click('[data-layer=Surface]');
   assert(await p.evaluate(()=>view.hit.includes(current.idx)&&view.hit.some(i=>all[i]?.system==='Muscular')));
@@ -74,6 +77,11 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   assert.equal(await p.locator('#structure option').count(),21);
   assert.equal(await p.innerText('#scene'),'Adult female reference');
   assert(await p.evaluate(()=>view.hit.filter(i=>i===current.idx).length>1000));
+  await p.click('[data-layer=Bones]');
+  assert(await p.evaluate(()=>view.hit.some(i=>i>=0)&&view.hit.every(i=>i<0||all[i].system==='Skeletal')));
+  await p.click('[data-layer=Surface]');
+  await p.click('[data-layer=Organs]');
+  assert(await p.evaluate(()=>view.hit.some(i=>all[i]?.name==='Heart')&&!view.hit.includes(current.idx)));
   await p.fill('#search','uterus');
   await p.click('[data-scope="Full"]');
   assert(await p.evaluate(()=>current.name==='Uterus'&&view.hit.includes(current.idx)));
