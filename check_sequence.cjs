@@ -3,11 +3,11 @@ const assert=require('node:assert/strict');
 (async()=>{
   const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH});
   try{
-    for(const fallback of [false,true]){
-      const p=await b.newPage({viewport:{width:fallback?375:1200,height:850}});
+    for(const mobile of [false,true]){
+      const p=await b.newPage({viewport:{width:mobile?375:1200,height:850}});
       p.setDefaultTimeout(5000);
       p.on('pageerror',e=>console.error(e.message));
-      await p.goto((process.env.SITE_URL||'http://localhost:3000/')+(fallback?'downloads/Geography%20Study%20Guide.html':''));
+      await p.goto((process.env.SITE_URL||'http://localhost:3000/')+(mobile?'downloads/Geography%20Study%20Guide.html':''));
       await p.evaluate(()=>{window.now=0;performance.now=()=>window.now});
       await p.click('#challenge > summary');
       const star=iso=>p.locator('[data-capital-iso="'+iso+'"] path');
@@ -22,31 +22,46 @@ const assert=require('node:assert/strict');
       const guess=(value,time)=>p.evaluate(([value,time])=>{
         window.now=time;$('challenge-answer').value=value;$('challenge-form').requestSubmit();
       },[value,time]);
-      if(fallback)await p.evaluate(()=>window.open=()=>null);
       const open=async()=>{
-        const popup=fallback?p:p.waitForEvent('popup');
         await p.click('#challenge-sequence');
-        return await popup;
+        assert.equal(p.context().pages().length,1);
+        assert(await p.isVisible('#answer-history'));
+        assert(await p.evaluate(()=>{
+          const outer=$('challenge-scroll').parentElement.getBoundingClientRect();
+          const inner=$('answer-history').getBoundingClientRect();
+          return ['top','left','height','width'].every(k=>Math.abs(outer[k]-inner[k])<1)&&$('challenge-scroll').inert;
+        }));
+        return p;
       };
+      await p.click('#challenge-zoom-in');
+      const mapState=()=>p.evaluate(()=>[challengeZoom,$('challenge-scroll').scrollLeft,$('challenge-scroll').scrollTop]);
+      const before=await mapState();
       let view=await open();
       assert(await view.isVisible('.sequence-empty'));
-      if(fallback)await view.click('#answer-history button');
+      await view.click('#answer-history button');
+      assert.deepEqual(await mapState(),before);
       await choose('JPN',0);
       assert.equal(await star('JPN').getAttribute('fill'),'black');
       assert.equal(await star('FRA').getAttribute('fill'),'black');
-      await guess('wrong',1000);
-      await p.evaluate(()=>{window.now=2000;$('challenge-skip').click()});
-      await choose('FRA',2000);
-      await guess('France',3000);
-      await choose('JPN',3000);
+      await p.evaluate(()=>window.now=500);
+      await open();
+      await p.evaluate(()=>window.now=10500);
+      await p.keyboard.press('Escape');
+      assert(!await p.isVisible('#answer-history'));
+      assert.equal(await p.evaluate(()=>challengeSelected),'JPN');
+      await guess('wrong',11000);
+      await p.evaluate(()=>{window.now=12000;$('challenge-skip').click()});
+      await choose('FRA',12000);
+      await guess('France',13000);
+      await choose('JPN',13000);
       assert.equal(await star('FRA').getAttribute('fill'),'black');
 
-      await guess('Jappan',4500);
-      await p.evaluate(()=>window.now=5000);
+      await guess('Jappan',14500);
+      await p.evaluate(()=>window.now=15000);
       await p.click('#accept-country-spelling');
-      await choose('CAN',5000);
+      await choose('CAN',15000);
       await p.click('#challenge-reveal');
-      if(fallback)view=await open();
+      view=await open();
       const cards=view.locator('#answer-history li');
       assert.equal(await cards.count(),3);
       assert.match(await cards.nth(2).innerText(),/Canada\s+Revealed/);
@@ -60,21 +75,27 @@ const assert=require('node:assert/strict');
       await view.click('#answer-history button');
       view=await open();
       assert.equal(await view.locator('#answer-history li').count(),3);
-      if(fallback)await view.click('#answer-history button');
+      await view.click('#answer-history button');
       await p.click('#challenge-reset');
-      if(fallback)view=await open();
+      view=await open();
       assert(await view.isVisible('.sequence-empty'));
-      if(fallback)await view.click('#answer-history button');
+      await view.click('#answer-history button');
       p.once('dialog',dialog=>dialog.accept());
       await p.click('#challenge-reveal-all');
-      if(fallback)view=await open();
+      view=await open();
       assert.equal(await view.locator('#answer-history li .revealed').count(),397);
+      assert(await p.evaluate(()=>{
+        const root=$('answer-history');
+        root.scrollTop=root.scrollHeight;
+        const close=root.querySelector('button').getBoundingClientRect();
+        return root.scrollTop>0&&close.top>=root.getBoundingClientRect().top&&close.bottom<=root.getBoundingClientRect().bottom;
+      }));
       assert.match(await view.locator('#answer-history dl').innerText(),/0 \/ 197/);
-      if(fallback)await view.click('#answer-history button');
+      await view.click('#answer-history button');
       await p.click('#challenge-reset');
-      if(fallback)view=await open();
+      view=await open();
       assert.equal(await view.locator('#answer-history li').count(),0);
-      console.log(fallback?'Mobile dialog passed':'Live popup passed');
+      console.log(mobile?'Mobile overlay passed':'Desktop overlay passed');
       await p.close();
     }
   }finally{await b.close()}

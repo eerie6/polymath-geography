@@ -189,5 +189,26 @@ const waterAnswers=(()=>{
   };
   panel.addEventListener('toggle',()=>{focusTarget();draw()});
   new ResizeObserver(draw).observe(scroll);
+  const key='polymath-water-progress-v1';
+  const saved=readProgress(key);
+  const restored=Array.isArray(saved?.solved)&&Object.hasOwn(WATER_TARGETS,saved.region);
+  if(restored){
+    region.value=saved.region;
+    kind.value=saved.kind;
+    const names=new Set(world.map(r=>r.name));
+    for(const [name,value] of saved.solved)if(names.has(name))solved.set(name,value);
+    if(solved.has(saved.last))last=saved.last;
+    sequence.restoreHistory(saved.history,names);
+  }
   load();
+  if(restored){
+    selected=rows.find(r=>r.name===saved.selected&&!solved.has(r.name))||selected;
+    undo=saved.undo?rows.filter(r=>saved.undo.includes(r.name)):null;
+    preferredZoom=saved.preferredZoom;
+    update('Progress restored.');
+  }
+  progressSaver(panel,el('sequence'),key,()=>({
+    region:region.value,kind:kind.value,solved:[...solved],last,preferredZoom,
+    selected:selected?.name,undo:undo?.map(r=>r.name),history:sequence.saveHistory()
+  }));
 })();

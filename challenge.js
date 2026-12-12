@@ -1,8 +1,56 @@
+function readProgress(key){
+  try{return JSON.parse(localStorage.getItem(key))}catch{return null}
+}
+function progressSaver(panel,anchor,key,snapshot){
+  const button=document.createElement('button');
+  button.type='button';
+  button.id=panel.id+'-save';
+  button.title='Automatically saved in this browser. Click to save now.';
+  button.textContent='Save progress';
+  anchor.after(button);
+  const status=document.createElement('small');
+  status.setAttribute('role','status');
+  button.after(status);
+  let touched=false,queued=false;
+  function save(manual=false){
+    try{
+      const state=snapshot();
+      if(!state)return;
+      localStorage.setItem(key,JSON.stringify(state));
+      if(manual||status.dataset.error){
+        status.textContent='Saved on this device';
+        delete status.dataset.error;
+      }
+    }catch{
+      status.dataset.error='1';
+      status.textContent='Could not save. Check browser storage.';
+    }
+  }
+  button.onclick=()=>save(true);
+  function changed(){
+    touched=true;
+    if(queued)return;
+    queued=true;
+    queueMicrotask(()=>{queued=false;save()});
+  }
+  for(const event of ['click','change','submit']){
+    panel.addEventListener(event,e=>{if(e.target!==button)changed()});
+  }
+  panel.addEventListener('keydown',e=>{
+    if((e.key==='Enter'||e.key===' ')&&e.target.closest('svg'))changed();
+  });
+  panel.addEventListener('pointerup',e=>{if(e.target.matches('canvas'))changed()});
+  panel.addEventListener('toggle',()=>{if(touched||panel.open)changed()});
+  document.addEventListener('visibilitychange',()=>{if(touched&&document.hidden)save()});
+  window.addEventListener('pagehide',()=>{if(touched)save()});
+  return changed;
+}
 const MARINE_LABELS=/*MARINE_LABELS*/{};
 const challengeCapitalCoords={"AFG":[[34.52813,69.17233]],"AGO":[[-8.83682,13.23432]],"ALB":[[41.32744,19.81866]],"AND":[[42.50779,1.52109]],"ARE":[[24.45118,54.39696]],"ARG":[[-34.61315,-58.37723]],"ARM":[[40.17765,44.5126]],"ATG":[[17.12096,-61.84329]],"AUS":[[-35.28346,149.12807]],"AUT":[[48.20849,16.37208]],"AZE":[[40.37767,49.89201]],"BDI":[[-3.42708,29.92463]],"BEL":[[50.85045,4.34878]],"BEN":[[6.49646,2.60359]],"BFA":[[12.36566,-1.53388]],"BGD":[[23.7104,90.40744]],"BGR":[[42.69751,23.32415]],"BHR":[[26.22787,50.58565]],"BHS":[[25.05823,-77.34306]],"BIH":[[43.84864,18.35644]],"BLR":[[53.90019,27.56653]],"BLZ":[[17.25376,-88.76401]],"BOL":[[-19.03332,-65.26274]],"BRA":[[-15.77972,-47.92972]],"BRB":[[13.10732,-59.62021]],"BRN":[[4.89035,114.94006]],"BTN":[[27.46609,89.64191]],"BWA":[[-24.65451,25.90859]],"CAF":[[4.36122,18.55496]],"CAN":[[45.41117,-75.69812]],"CHE":[[46.94809,7.44744]],"CHL":[[-33.45694,-70.64827]],"CHN":[[39.9075,116.39723]],"CIV":[[6.82055,-5.27674]],"CMR":[[3.86667,11.51667]],"COD":[[-4.32758,15.31357]],"COG":[[-4.26613,15.28318]],"COL":[[4.60971,-74.08175]],"COM":[[-11.70216,43.25506]],"CPV":[[14.93152,-23.51254]],"CRI":[[9.93388,-84.08489]],"CUB":[[23.13302,-82.38304]],"CYP":[[35.17284,33.35397]],"CZE":[[50.08804,14.42076]],"DEU":[[52.52437,13.41053]],"DJI":[[11.58901,43.14503]],"DMA":[[15.30174,-61.38808]],"DNK":[[55.67594,12.56553]],"DOM":[[18.47186,-69.89232]],"DZA":[[36.73225,3.08746]],"ECU":[[-0.22985,-78.52495]],"EGY":[[30.06263,31.24967]],"ERI":[[15.33805,38.93184]],"ESP":[[40.4165,-3.70256]],"EST":[[59.43696,24.75353]],"ETH":[[9.02497,38.74689]],"FIN":[[60.16952,24.93545]],"FJI":[[-18.1416,178.4419]],"FRA":[[48.85341,2.3488]],"FSM":[[6.92477,158.16109]],"GAB":[[0.39241,9.45356]],"GBR":[[51.50853,-0.12574]],"GEO":[[41.69143,44.83412]],"GHA":[[5.55602,-0.1969]],"GIN":[[9.53795,-13.67729]],"GMB":[[13.45274,-16.57803]],"GNB":[[11.86357,-15.59767]],"GNQ":[[1.5925,10.82361]],"GRC":[[37.98376,23.72784]],"GRD":[[12.05288,-61.75226]],"GTM":[[14.64072,-90.51327]],"GUY":[[6.80448,-58.15527]],"HND":[[14.0818,-87.20681]],"HRV":[[45.81444,15.97798]],"HTI":[[18.54349,-72.33881]],"HUN":[[47.49835,19.04045]],"IDN":[[-6.21462,106.84513]],"IND":[[28.62137,77.2148]],"IRL":[[53.33306,-6.24889]],"IRN":[[35.69439,51.42151]],"IRQ":[[33.34058,44.40088]],"ISL":[[64.13548,-21.89541]],"ISR":[[31.76904,35.21633]],"ITA":[[41.89193,12.51133]],"JAM":[[17.99702,-76.79358]],"JOR":[[31.95522,35.94503]],"JPN":[[35.6895,139.69171]],"KAZ":[[51.1801,71.44598]],"KEN":[[-1.28333,36.81667]],"KGZ":[[42.87,74.59]],"KHM":[[11.56245,104.91601]],"KIR":[[1.357611,173.050444]],"KNA":[[17.2955,-62.72499]],"KOR":[[37.566,126.9784]],"KOS":[[42.67272,21.16688]],"KWT":[[29.367,47.97429]],"LAO":[[17.96667,102.6]],"LBN":[[33.89332,35.50157]],"LBR":[[6.30054,-10.7969]],"LBY":[[32.88743,13.18733]],"LCA":[[13.9957,-61.00614]],"LIE":[[47.14151,9.52154]],"LKA":[[6.88297,79.90708]],"LSO":[[-29.31667,27.48333]],"LTU":[[54.68916,25.2798]],"LUX":[[49.60982,6.13268]],"LVA":[[56.946,24.10589]],"MAR":[[34.01325,-6.83255]],"MCO":[[43.73718,7.42145]],"MDA":[[47.00902,28.85938]],"MDG":[[-18.91368,47.53613]],"MDV":[[4.17521,73.50916]],"MEX":[[19.42847,-99.12766]],"MHL":[[7.08971,171.38027]],"MKD":[[41.99646,21.43141]],"MLI":[[12.60915,-7.97522]],"MLT":[[35.89968,14.5148]],"MMR":[[19.745,96.12972]],"MNE":[[42.44124,19.26309]],"MNG":[[47.90771,106.88324]],"MOZ":[[-25.96553,32.58322]],"MRT":[[18.08581,-15.9785]],"MUS":[[-20.16194,57.49889]],"MWI":[[-13.96692,33.78725]],"MYS":[[3.1412,101.68653]],"NAM":[[-22.55941,17.08323]],"NER":[[13.51366,2.1098]],"NGA":[[9.05785,7.49508]],"NIC":[[12.13282,-86.2504]],"NLD":[[52.37403,4.88969]],"NOR":[[59.91273,10.74609]],"NPL":[[27.70169,85.3206]],"NRU":[[-0.54722,166.91667]],"NZL":[[-41.28664,174.77557]],"OMN":[[23.58413,58.40778]],"PAK":[[33.72148,73.04329]],"PAN":[[8.9936,-79.51973]],"PER":[[-12.04318,-77.02824]],"PHL":[[14.6042,120.9822]],"PLW":[[7.50077,134.6238]],"PNG":[[-9.47723,147.15089]],"POL":[[52.22977,21.01178]],"PRK":[[39.03385,125.75432]],"PRT":[[38.72509,-9.1498]],"PRY":[[-25.28646,-57.647]],"PSE":[[31.78336,35.23388]],"QAT":[[25.28545,51.53096]],"ROU":[[44.43225,26.10626]],"RUS":[[55.75204,37.61781]],"RWA":[[-1.94995,30.05885]],"SAU":[[24.68773,46.72185]],"SDN":[[15.55177,32.53241]],"SEN":[[14.6937,-17.44406]],"SGP":[[1.28967,103.85007]],"SLB":[[-9.43333,159.95]],"SLE":[[8.48714,-13.2356]],"SLV":[[13.68935,-89.18718]],"SMR":[[43.93667,12.44639]],"SOM":[[2.03711,45.34375]],"SRB":[[44.80401,20.46513]],"SSD":[[4.85165,31.58247]],"STP":[[0.33756,6.7299]],"SUR":[[5.86638,-55.16682]],"SVK":[[48.14816,17.10674]],"SVN":[[46.05108,14.50513]],"SWE":[[59.32938,18.06871]],"SWZ":[[-26.31667,31.13333],[-26.44639,31.20167]],"SYC":[[-4.62001,55.45501]],"SYR":[[33.5102,36.29128]],"TCD":[[12.10672,15.0444]],"TGO":[[6.12874,1.22154]],"THA":[[13.75398,100.50144]],"TJK":[[38.53575,68.77905]],"TKM":[[37.95,58.38333]],"TLS":[[-8.55861,125.57361]],"TON":[[-21.13683,-175.20114]],"TTO":[[10.66668,-61.51889]],"TUN":[[36.81897,10.16579]],"TUR":[[39.91987,32.85427]],"TUV":[[-8.52425,179.19417]],"TWN":[[25.05306,121.52639]],"TZA":[[-6.17221,35.73947]],"UGA":[[0.31628,32.58219]],"UKR":[[50.45466,30.5238]],"URY":[[-34.90328,-56.18816]],"USA":[[38.89511,-77.03637]],"UZB":[[41.26465,69.21627]],"VAT":[[41.90268,12.45414]],"VCT":[[13.15778,-61.225]],"VEN":[[10.48801,-66.87919]],"VNM":[[21.0245,105.84117]],"VUT":[[-17.73648,168.31366]],"WSM":[[-13.83333,-171.76666]],"YEM":[[15.35452,44.20646]],"ZAF":[[-25.74486,28.18783],[-29.12107,26.214],[-33.92584,18.42322]],"ZMB":[[-15.40669,28.28713]],"ZWE":[[-17.82772,31.05337]]};
 const capitalViews={"World": [-180, -70, 180, 85], "Africa": [-26, -36, 64, 39], "Asia": [25, -12, 180, 82], "Europe": [-26, 33, 70, 82], "North America": [-170, 5, -45, 84], "South America": [-84, -57, -32, 14], "Oceania": [110, -50, 245, 30]};
 const starPath='M0-10 2.6-3.6 9.51-3.09 4.2 1.36 5.88 8.09 0 4.42 -5.88 8.09 -4.2 1.36 -9.51-3.09 -2.6-3.6Z';
 const includeCapitals=()=>$('challenge-capitals').checked;
+const capitalsActive=()=>includeCapitals()&&!$('challenge-hide-capitals').checked;
 const isCapital=id=>!!id?.includes(':');
 const countryOf=id=>id?.split(':')[0];
 const capitalIndex=id=>Number(id.split(':')[1]);
@@ -19,7 +67,7 @@ function capitalTargets(iso,region=$('challenge-region').value){
     return [{id:iso+':'+i,x:(lng-west)*scale,y:(north-lat)*scale}];
   });
 }
-function challengeIds(withCapitals=includeCapitals()){
+function challengeIds(withCapitals=capitalsActive()){
   return challengeFeatures().flatMap(({iso})=>withCapitals?[iso,...capitalTargets(iso).map(t=>t.id)]:[iso]);
 }
 function mapStar(state,iso){
@@ -38,7 +86,7 @@ function sequenceCapital(id){
 }
 function drawCapitalLayer(svg){
   svg.querySelector('.challenge-capitals')?.remove();
-  if(!includeCapitals())return;
+  if(!capitalsActive())return;
   const m=CHALLENGE_MAPS[$('challenge-region').value];
   const zoom=svg.getBoundingClientRect().width/m.width;
   if(!zoom)return;
@@ -63,7 +111,7 @@ function updateChallengeProgress(){
   }
   const capital=isCapital(challengeSelected);
   const owner=countryOf(challengeInspected||challengeSelected);
-  const choices=owner&&includeCapitals()?[owner,...capitalTargets(owner).map(t=>t.id)]:[];
+  const choices=owner&&capitalsActive()?[owner,...capitalTargets(owner).map(t=>t.id)]:[];
   const pos=choices.indexOf(challengeInspected||challengeSelected);
   const alternate=choices.slice(pos+1).concat(choices.slice(0,pos)).find(id=>!challengeSolved.has(id));
   switchTarget.hidden=!alternate;
@@ -73,8 +121,8 @@ function updateChallengeProgress(){
   document.querySelector('label[for="challenge-answer"]').textContent=capital?'Capital name':'Country name';
   if(capital)$('challenge-answer').placeholder='Name the white star';
   $('challenge-reveal').textContent=capital?'Reveal this capital':'Reveal this country';
-  $('challenge-reveal-all').textContent=includeCapitals()?'Reveal all':'Reveal all countries';
-  $('challenge-score').textContent=(includeCapitals()?'Countries · '+count(ids.filter(k=>!isCapital(k)))+' | Capitals · '+count(ids.filter(isCapital)):count(ids))+(done.length===ids.length?' — Challenge complete!':'');
+  $('challenge-reveal-all').textContent=capitalsActive()?'Reveal all':'Reveal all countries';
+  $('challenge-score').textContent=(includeCapitals()?'Countries · '+count(ids.filter(k=>!isCapital(k)))+' | Capitals · '+count(challengeIds(true).filter(isCapital)):count(ids))+(done.length===ids.length?(includeCapitals()&&!capitalsActive()?' — Countries complete!':' — Challenge complete!'):'');
   $('challenge-found').innerHTML=done.map(id=>`<li>${isCapital(id)?'★ ':''}${esc(targetName(id))}${isCapital(id)?'':challengeDots(id)}${challengeSolved.get(id)==='revealed'?' (revealed)':''}</li>`).join('');
 }
 function drawMarineLabels(){
@@ -119,7 +167,24 @@ const capitalsToggle=document.createElement('label');
 capitalsToggle.className='water-toggle';
 capitalsToggle.innerHTML='<input type="checkbox" id="challenge-capitals"> Include capitals';
 $('challenge-auto-center').closest('label').after(capitalsToggle);
+const hideCapitals=document.createElement('label');
+hideCapitals.className='water-toggle';
+hideCapitals.id='hide-capitals-control';
+hideCapitals.hidden=true;
+hideCapitals.innerHTML='<input type="checkbox" id="challenge-hide-capitals"> Temporarily hide capitals';
+capitalsToggle.after(hideCapitals);
+$('challenge-hide-capitals').onchange=()=>{
+  cancelTap();
+  challengeInspected=null;
+  const iso=countryOf(challengeSelected);
+  if(!capitalsActive()&&isCapital(challengeSelected)&&!challengeSolved.has(iso))selectTarget(iso);
+  else if(!challengeSelected||isCapital(challengeSelected))nextChallenge();
+  else drawChallenge();
+  $('challenge-feedback').textContent=capitalsActive()?'Capitals included.':'Capitals hidden. Country questions only.';
+};
 $('challenge-capitals').onchange=()=>{
+  hideCapitals.hidden=!includeCapitals();
+  $('challenge-hide-capitals').checked=false;
   cancelTap();
   challengeInspected=null;
   if(!challengeSelected||isCapital(challengeSelected))nextChallenge();
@@ -169,6 +234,7 @@ $('challenge-scroll').addEventListener('scroll',scheduleLastFlag);
 window.addEventListener('resize',scheduleLastFlag);
 $('challenge').addEventListener('toggle',scheduleLastFlag);
 function pinLastFlag(iso){
+  lastFlag.dataset.iso=iso||'';
   const country=DATA.find(row=>row.iso===iso);
   const img=lastFlag.querySelector('img');
   if(country)img.src=country.flag;
@@ -225,6 +291,8 @@ function createAnswerSequence({panel,button,title,total:totalTargets,current,ids
   }
   function clearRegionSequence(){
     activeVisit=null;
+    // A reset can replace a cached card with another attempt at the same target.
+    sequenceDialog?.querySelector('.sequence-list')?.replaceChildren();
     const regionIds=new Set(ids());
     for(const iso of regionIds)attempts.delete(iso);
     for(let i=answerSequence.length-1;i>=0;i--){
@@ -308,7 +376,12 @@ function createAnswerSequence({panel,button,title,total:totalTargets,current,ids
         if(sequenceWindow.document.getElementById('answer-history')){sequenceWindow.focus();return}
       }catch{}
     }
-    sequenceWindow=window.open('','_blank','popup,width=760,height=720,resizable=yes,scrollbars=yes');
+    const inMap=panel.id==='challenge';
+    if(inMap&&sequenceDialog?.open){
+      sequenceDialog.querySelector('button').focus();
+      return;
+    }
+    if(!inMap)sequenceWindow=window.open('','_blank','popup,width=760,height=720,resizable=yes,scrollbars=yes');
     let root;
     if(sequenceWindow){
       const doc=sequenceWindow.document;
@@ -325,18 +398,19 @@ function createAnswerSequence({panel,button,title,total:totalTargets,current,ids
       if(!sequenceDialog){
         sequenceDialog=document.createElement('dialog');
         sequenceDialog.addEventListener('close',syncVisit);
-        document.body.append(sequenceDialog);
+        (inMap?mapFrame:document.body).append(sequenceDialog);
       }
       root=sequenceDialog;
-      root.showModal();
-      syncVisit();
+
     }
     root.id=sequenceWindow?'answer-history':button.id+'-history';
     if(!sequenceWindow&&button.id==='challenge-sequence')root.id='answer-history';
     root.className='sequence-history';
-    root.innerHTML=`<style>
+    if(!root.childElementCount)root.innerHTML=`<style>
       .sequence-history{box-sizing:border-box;width:100%;max-width:940px;margin:auto;padding:18px;background:#181b1e;color:#f5f6f8;font:14px/1.45 system-ui;font-variant-numeric:tabular-nums}
       dialog.sequence-history{max-width:min(94vw,900px);max-height:90vh;overflow:auto}
+      dialog#answer-history.sequence-history{position:absolute;inset:0;z-index:20;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0 14px 14px;overflow:auto;overscroll-behavior:contain}
+      #answer-history.sequence-history header{position:sticky;top:0;z-index:1;background:#181b1e;padding:8px 0;border-bottom:1px solid #394148}
       .sequence-history header{display:flex;align-items:center;justify-content:space-between;gap:8px}
       .sequence-history h1,.sequence-history h2{font:700 21px system-ui;margin:10px 0}
       .sequence-history button{padding:8px 14px;border:1px solid #566168;border-radius:7px;color:inherit;background:#262d32;cursor:pointer}
@@ -355,18 +429,58 @@ function createAnswerSequence({panel,button,title,total:totalTargets,current,ids
     <ol class="sequence-list"></ol>
     <h2>Statistics</h2><dl></dl>
     <p>All regions combined. Times and accuracy cover correct answers. Incorrect attempts include every wrong guess, even on skipped or revealed answers.</p>`;
-    root.querySelector('button').onclick=()=>root===sequenceDialog?root.close():sequenceWindow.close();
+    const close=root.querySelector('button');
+    if(inMap){
+      cancelTap();
+      const behind=[$('challenge-scroll'),lastFlag,$('challenge-form'),button.closest('.challenge-tools')];
+      const setOpen=open=>{
+        for(const el of behind)el.inert=open;
+        button.setAttribute('aria-expanded',String(open));
+        syncVisit();
+      };
+      root.setAttribute('aria-label','Answer sequence');
+      close.onclick=()=>{
+        root.close();
+        setOpen(false);
+        button.focus({preventScroll:true});
+      };
+      root.onkeydown=e=>{
+        if(e.key==='Escape'){e.preventDefault();close.click()}
+      };
+      root.show();
+      setOpen(true);
+    }else if(root===sequenceDialog){
+      close.onclick=()=>root.close();
+      root.showModal();
+      syncVisit();
+    }else close.onclick=()=>sequenceWindow.close();
     renderSequence();
+    if(inMap){
+      root.scrollTop=0;
+      close.focus({preventScroll:true});
+      mapFrame.scrollIntoView({block:'nearest'});
+    }
   }
   button.onclick=openSequence;
-  return {syncVisit,recordGuess,recordReveals,clearRegionSequence,renderSequence};
+  function saveHistory(){
+    const records=[...attempts.values()].map(r=>({...r,ms:r.ms+(activeVisit?.record===r?performance.now()-activeVisit.start:0)}));
+    return {records,entries:answerSequence};
+  }
+  function restoreHistory(history,valid){
+    activeVisit=null;
+    attempts.clear();
+    for(const r of history?.records||[])if(valid.has(r.iso))attempts.set(r.iso,r);
+    for(const r of history?.entries||[])if(valid.has(r.iso))answerSequence.push(r);
+    syncVisit();
+  }
+  return {syncVisit,recordGuess,recordReveals,clearRegionSequence,renderSequence,saveHistory,restoreHistory};
 }
 const sequenceButton=document.createElement('button');
 sequenceButton.type='button';
 sequenceButton.id='challenge-sequence';
 sequenceButton.textContent='Sequence';
 $('challenge-reset').after(sequenceButton);
-const {syncVisit,recordGuess,recordReveals,clearRegionSequence,renderSequence}=createAnswerSequence({
+const {syncVisit,recordGuess,recordReveals,clearRegionSequence,renderSequence,saveHistory,restoreHistory}=createAnswerSequence({
   panel:$('challenge'),button:sequenceButton,title:'Blank-map challenge',
   total:CHALLENGE_MAPS.World.features.filter(f=>f.target).length,
   current:()=>!challengeInspected&&!challengeSolved.has(challengeSelected)?challengeSelected:null,
@@ -398,6 +512,7 @@ function resetChallenge(){
 function switchChallengeRegion(){$('challenge-reset').textContent=$('challenge-region').value==='World'?'Restart world':'Restart this region';challengeSelected=null;challengeZoom=1;$('challenge-feedback').textContent='';nextChallenge();requestAnimationFrame(fitChallengeMap)}
 $('challenge-region').innerHTML=Object.keys(CHALLENGE_MAPS).map(ct=>`<option>${ct}</option>`).join('');$('challenge-region').value='World';$('challenge-region').onchange=switchChallengeRegion;$('challenge-reset').onclick=resetChallenge;
 function selectTarget(id){
+  saveMap?.();
   if(challengeSolved.has(id)){
     challengeInspected=id;
     drawChallenge();
@@ -441,7 +556,7 @@ $('challenge-map').onclick=e=>{
   const iso=countryOf(id);
   const twice=pendingTap?.iso===iso||(!tapped&&e.detail===2&&!isCapital(id));
   cancelTap();
-  if(!e.detail||!includeCapitals())return selectTarget(id);
+  if(!e.detail||!capitalsActive())return selectTarget(id);
   const current=challengeInspected||challengeSelected;
   if(twice){
     const cycle=[iso,...capitalTargets(iso).map(t=>t.id)];
@@ -523,7 +638,7 @@ switchChallengeRegion();
 
 $('challenge-reveal-all').onclick=()=>{
   const remaining=challengeIds().filter(id=>!challengeSolved.has(id));
-  const noun=includeCapitals()?'targets':'countries';
+  const noun=capitalsActive()?'targets':'countries';
   if(!remaining.length){$('challenge-feedback').textContent='All '+noun+' in this region are already identified.';return}
   if(!confirm(`Reveal all ${remaining.length} unanswered ${noun} in ${$('challenge-region').value}? These count as revealed.`))return;
   recordReveals(remaining);
@@ -541,3 +656,22 @@ drawMarineLabels();
 
 try{$('challenge-auto-center').checked=localStorage.getItem('polymath-auto-center')==='true';const saved=Number(localStorage.getItem('polymath-map-zoom'));if(saved>=.5&&saved<=8)challengePreferredZoom=saved}catch(e){}
 $('challenge-auto-center').onchange=()=>{try{localStorage.setItem('polymath-auto-center',String($('challenge-auto-center').checked))}catch(e){}challengeLastFocus=null;if($('challenge-auto-center').checked)focusChallengeSelection();else{challengeZoom=challengePreferredZoom;sizeChallengeMap(true)}};
+let saveMap;
+const mapKey='polymath-map-progress-v1';
+const mapSave=readProgress(mapKey);
+if(Array.isArray(mapSave?.solved)&&Object.hasOwn(CHALLENGE_MAPS,mapSave.region)){
+  $('challenge-region').value=mapSave.region;
+  $('challenge-capitals').checked=!!mapSave.capitals;
+  hideCapitals.hidden=!mapSave.capitals;
+  $('challenge-hide-capitals').checked=!!mapSave.hidden;
+  const valid=new Set(CHALLENGE_MAPS.World.features.filter(f=>f.target).flatMap(f=>[f.iso,...capitalTargets(f.iso,'World').map(t=>t.id)]));
+  for(const [id,value] of mapSave.solved)if(valid.has(id)&&['correct','revealed'].includes(value))challengeSolved.set(id,value);
+  restoreHistory(mapSave.history,valid);
+  if(challengeSolved.has(mapSave.last))pinLastFlag(mapSave.last);
+  switchChallengeRegion();
+  if(challengeIds().includes(mapSave.selected)&&!challengeSolved.has(mapSave.selected))selectTarget(mapSave.selected);
+}
+saveMap=progressSaver($('challenge'),sequenceButton,mapKey,()=>({
+  region:$('challenge-region').value,capitals:includeCapitals(),hidden:$('challenge-hide-capitals').checked,
+  selected:challengeSelected,solved:[...challengeSolved],last:lastFlag.dataset.iso,history:saveHistory()
+}));
