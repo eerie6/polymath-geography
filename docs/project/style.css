@@ -1,0 +1,30 @@
+@import url("literata.css");
+:root{color-scheme:dark;--bg:#181818;--panel:#242424;--ink:#f4f1ec;--muted:#c7c4bd;--rule:#555;--accent:#8eddd6}
+:root[data-theme=light]{color-scheme:light;--bg:#f6f5f1;--panel:#fff;--ink:#242424;--muted:#575652;--rule:#cfccc5;--accent:#006562}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Literata,Georgia,serif}
+header,footer{background:var(--panel);border-block:1px solid var(--rule)}
+.wrap{max-width:1100px;margin:auto;padding:20px 5%}
+.top,nav,footer .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px}
+.top{justify-content:space-between}
+.brand{font-size:14px;letter-spacing:.12em;font-weight:700}
+nav{margin-top:15px;font-size:14px}
+a{color:var(--accent);text-underline-offset:4px;overflow-wrap:anywhere}
+nav a,footer a{color:inherit}
+nav [aria-current]{color:var(--accent);font-weight:bold;text-decoration-thickness:2px}
+main{max-width:760px;width:90%;margin:clamp(28px,5vw,65px) auto;overflow-wrap:anywhere}
+h1,h2{line-height:1.25;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,46px);margin:0 0 26px}
+h2{font-size:24px;margin:38px 0 12px}
+p{margin:0 0 18px}
+button,.download{font:inherit;font-size:14px;background:var(--panel);border:1px solid var(--rule);border-radius:7px;color:inherit;padding:9px 14px;cursor:pointer;display:inline-block}
+button:hover,.download:hover{border-color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+table{width:100%;font-size:15px;border-collapse:collapse}
+td,th{padding:12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+th,pre,blockquote{background:var(--panel)}
+pre,blockquote{margin:18px 0;padding:18px;border-left:3px solid var(--accent);white-space:pre-wrap}
+small,footer{color:var(--muted);font-size:14px}
+#result{margin-left:10px}
+@media(max-width:550px){body{font-size:16px}nav{gap:8px 14px}td,th{padding:8px}button,.download{min-height:44px}}
+@media print{header,footer,button,.download{display:none}main{width:100%}}

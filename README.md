@@ -34,6 +34,8 @@ Rebuild the hosted site after changing the guide or media:
 python build_site.py
 ```
 
+The hosted headers link to the project pages in `docs/project/`. Edit `METHODOLOGY.md`, `VALIDATION.md`, `CITATION.cff`, `docs/endorse/privacy.html` or the page text in `project_pages.py`, then rebuild. The project pages share the study guide’s Literata font and theme preference.
+
 This build uses Python's standard library. The web version loads images separately to avoid a 55 MB initial HTML download. Download links provide the self-contained offline guide and current Anki package.
 
 The main editable Geography UI is `study-guide-template.html`; `Geography Study Kit/countries.json` contains the enriched profiles. `challenge-data.json` stores generated challenge geometry and label placements. Supporting JavaScript files preserve the development modules; the template is the assembled runtime source.

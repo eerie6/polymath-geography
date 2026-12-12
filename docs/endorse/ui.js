@@ -2,7 +2,7 @@ import {endpoint,sitekey} from './config.js';
 const header=document.querySelector('header');
 const box=document.createElement('aside');
 box.className='endorse';
-box.innerHTML='<span>Verified Endorsements</span><strong aria-live="polite">—</strong><button type="button" hidden>Found this tool useful? Endorse it</button><a href="endorse/privacy.html">Privacy & withdrawal</a>';
+box.innerHTML='<span>Verified Endorsements</span><strong aria-live="polite">—</strong><button type="button" hidden>Found this tool useful? Endorse it</button><a href="project/privacy.html">Privacy & withdrawal</a>';
 header.insertBefore(box,header.querySelector('p'));
 const count=box.querySelector('strong'),open=box.querySelector('button');
 const configured=endpoint.startsWith('https://')&&sitekey;
@@ -18,7 +18,7 @@ function setup(){
  dialog.setAttribute('aria-labelledby','endorse-title');
  dialog.innerHTML=`<form method="post">
  <h2 id="endorse-title">Verified Endorsements</h2>
- <small>One endorsement covers Geography and Anatomy. Studying is free either way. <a href="endorse/privacy.html" target="_blank" rel="noopener">Privacy notice</a></small>
+ <small>One endorsement covers Geography and Anatomy. Studying is free either way. <a href="project/privacy.html" target="_blank" rel="noopener">Privacy notice</a></small>
  <label>Request<select name="purpose"><option value="endorse">Endorse Polymath</option><option value="withdraw">Withdraw and delete my endorsement</option></select></label>
  <label>Personal or academic email<input required type="email" name="email" autocomplete="email" maxlength="254"></label>
  <div id="bot-check"></div>

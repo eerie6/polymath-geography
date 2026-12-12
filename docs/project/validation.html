@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Validation report · Polymath</title>
+<link rel="stylesheet" href="style.css"><script src="theme.js"></script></head>
+<body><header><div class="wrap"><div class="top"><span class="brand">Polymath by eerie6</span>
+<button type="button" id="theme">Light mode</button></div><nav aria-label="Project information" class="project-links"><a href="about.html">About</a> <a href="methodology.html">Methodology</a> <a href="validation.html" aria-current="page">Validation report</a> <a href="sources.html">Sources &amp; licences</a> <a href="privacy.html">Privacy</a> <a href="cite.html">Cite Polymath</a> <a href="https://github.com/eerie6/polymath-geography">GitHub</a></nav></div></header>
+<main><h1>Validation report</h1><p><strong>Scope</strong> · Development snapshot based on commit 27a00a6. The following results cover the checked-in educational data. They do not certify scientific accuracy.</p>
+<h2>Reproduce the checks</h2>
+<p>Run from the repository root with Python 3.11 or newer. No credentials, external services or additional packages are required for the catalog check.</p>
+<pre><code>python validate_catalog.py</code></pre>
+<p>The <a href="https://github.com/eerie6/polymath-geography/blob/main/validate_catalog.py">validator</a> exits with an error on mismatches. The following results were observed locally on the development branch.</p>
+<table>
+<tr><th scope="col">Check</th><th scope="col">Observed result</th></tr>
+<tr><td>Country IDs, quiz silhouettes and world targets</td><td>197 matching IDs</td></tr>
+<tr><td>Regional targets</td><td>Africa 54, Asia 51, Europe 49, North America 23, South America 12, Oceania 15</td></tr>
+<tr><td>World water challenge</td><td>173 distinct target names</td></tr>
+<tr><td>Core anatomy library</td><td>336 profiles, 407 meshes including support and detail meshes</td></tr>
+<tr><td>Adult female reference</td><td>97 selectable structures and groups, 97 meshes</td></tr>
+</table>
+<p>The six regional counts sum to 204. The seven extra memberships follow the overlapping region rules. The validator compares each target set with the profile memberships and checks the presence of flag, map and locator files. Name uniqueness alone does not validate water boundaries.</p>
+<p>For each mesh, the validator reads the vertex and face counts, checks triangle indices, recomputes the six bounds from packed coordinates and rejects trailing bytes. Coordinates use 16,000 units per meter. Rounding to the nearest unit introduces up to 0.00003125 m per coordinate. Five-decimal metadata introduces up to 0.000005 m more. The absolute check tolerance is 0.00004 m. This is a storage consistency tolerance, not anatomical precision.</p>
+<h2>Application checks and limits</h2>
+<p>The <a href="https://github.com/eerie6/polymath-geography/blob/main/.github/workflows/endorsements.yml">CI workflow</a> defines the build and selected browser checks for anatomy, water challenges, Gauntlet, language exercises and optional endorsements. Local Chromium emulation covers selected desktop and mobile layouts. The <a href="https://github.com/eerie6/polymath-geography/blob/main/endorsements/README.md">operator runbook</a> distinguishes simulated service tests from live integration requirements.</p>
+<p>Independent review remains open for anatomical placement, muscle contours, geopolitical conventions, writing samples and learning effectiveness. For each external review record the version, reviewer qualifications and consent to attribution, references, specific findings, corrections and follow-up verification. Publish only findings that can be substantiated.</p>
+<h2>Citation and release status</h2>
+<p>Use <a href="CITATION.cff">CITATION.cff</a> for project authorship and record the exact Git commit used. Cite underlying datasets independently. Release tags, formal peer review and a Zenodo DOI must be verified before being claimed.</p><a class="download" href="VALIDATION.md" download>Download report (Markdown)</a></main>
+<footer><div class="wrap">Return to <a href="../index.html">Geography</a>
+<a href="../anatomy.html">Anatomy</a></div></footer></body></html>

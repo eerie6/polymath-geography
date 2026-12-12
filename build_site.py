@@ -30,6 +30,8 @@ links = links.replace('../Geography%20Study%20Kit/', 'downloads/')
 page = page.replace('</header>', links + '</header>', 1)
 page = page.replace('</head>', '<style>header .downloads a{color:#fff;text-decoration:underline}</style></head>', 1)
 from endorsement_header import hosted
+from project_pages import build as build_project_pages
+build_project_pages()
 page = hosted(page)
 (DEST / 'index.html').write_text(page, encoding='utf-8')
 (DEST / '.nojekyll').write_text('', encoding='utf-8')
