@@ -26,7 +26,7 @@ For each mesh, the validator reads the vertex and face counts, checks triangle i
 
 ## Application checks and limits
 
-The [CI workflow](.github/workflows/endorsements.yml) defines the build and selected browser checks for anatomy, water challenges, Gauntlet, language exercises and optional endorsements. Local Chromium emulation covers selected desktop and mobile layouts. The [operator runbook](endorsements/README.md) distinguishes simulated service tests from live integration requirements.
+The [CI workflow template](endorsements/validation.workflow.yml) defines the build and selected browser checks for anatomy, water challenges, Gauntlet, language exercises and optional endorsements. Local Chromium emulation covers selected desktop and mobile layouts. The [operator runbook](endorsements/README.md) distinguishes simulated service tests from live integration requirements.
 
 Independent review remains open for anatomical placement, muscle contours, geopolitical conventions, writing samples and learning effectiveness. For each external review record the version, reviewer qualifications and consent to attribution, references, specific findings, corrections and follow-up verification. Publish only findings that can be substantiated.
 
