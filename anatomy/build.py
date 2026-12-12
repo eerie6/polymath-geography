@@ -21,7 +21,7 @@ def build():
  board=take('<div class="quiz-layout">','<article id="card">')
  footer_cat='data:image/gif;base64,'+base64.b64encode((a/'footer-cat.gif').read_bytes()).decode()
  quiz_cat='data:image/png;base64,'+base64.b64encode((a/'quiz-cat.png').read_bytes()).decode()
- content=read('page.html').replace('<!--QUIZ_CAT-->',quiz_cat).replace('<!--BOARD-->',board).replace('<!--CREDITS-->',html.escape(read('hra.txt')+'\n\n'+read('ATTRIBUTION.md')+'\n'+read('LICENSES.md')))
+ content=read('page.html').replace('<!--GOLD_PAW-->',gold).replace('<!--QUIZ_CAT-->',quiz_cat).replace('<!--BOARD-->',board).replace('<!--CREDITS-->',html.escape(read('hra.txt')+'\n\n'+read('ATTRIBUTION.md')+'\n'+read('LICENSES.md')))
  shared=take('try{document.documentElement.dataset.theme','const continents=')+take('const earthBlastSprite=', 'function prepareQuizAttempt')+take('function formatPoints(', 'function closeQuizAttempt')+take('function speedPercent(', 'function startQuizCountdown')
  data=base64.b64encode((a/'geometry.bin').read_bytes()+(a/'adult-female.bin').read_bytes()).decode()
  js="""document.getElementById('polymath-topic').onchange=function(){

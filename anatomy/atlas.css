@@ -55,7 +55,10 @@ button:disabled{opacity:.48}button:hover:not(:disabled){border-color:var(--aqua)
 #blank-history{background:var(--panel);color:var(--ink);padding:24px;max-width:94vw;width:610px}
 #blank-history::backdrop{background:#0009}
 .filters select,#browse select{appearance:auto}#mode::picker(select){appearance:auto}
-#mode{appearance:auto}
+@supports (appearance:base-select){
+ .filters #mode,#mode::picker(select){appearance:base-select}
+ .filters #mode selectedcontent{display:flex;align-items:center;gap:6px}
+}
 #notice:not(:empty){padding:16px 0}
 @media(max-width:650px){.layer-box button{flex:1 1 40%}main{padding:12px}.sheet{padding:13px}.facts{grid-template-columns:1fr;gap:15px}.atlas canvas{height:400px}.atlas button{font-size:12px;padding:5px 8px}.filters{gap:8px}#systems{gap:6px}#systems button{font-size:12px;padding:6px 8px}#browse #random{width:100%}.sheet h2{font-size:22px}.quiz-start{padding-bottom:80px}.atlas .stamp{font-size:10px}.quiz-layout:has(#quiz-scoreboard:not([hidden])) .sheet{padding:9px}.quiz-layout:has(#quiz-scoreboard:not([hidden])) .atlas canvas{height:300px}.quiz-layout:has(#quiz-scoreboard:not([hidden])) .atlas button{font-size:11px}.topic-bar{margin-top:6px}}
 
