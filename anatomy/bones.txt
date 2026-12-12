@@ -1,0 +1,47 @@
+# Source key | role | distinguishing feature
+frontal_bone|Forms the forehead and roof of the orbits.|Look above the eye sockets.
+parietal_bone|Protects the upper sides of the brain.|Paired curved plates meet along the sagittal suture.
+occipital_bone|Supports the back and base of the skull.|The foramen magnum connects the cranial cavity with the vertebral canal.
+temporal_bone|Houses hearing and balance structures.|Find the opening of the ear canal below the parietal bone.
+sphenoid_bone|Connects the cranial base to the facial skeleton.|Winglike projections spread behind the orbits.
+ethmoid_bone|Forms parts of the nasal roof and medial orbital walls.|The perforated cribriform plate transmits olfactory nerve fibers.
+nasal_bone|Supports the bridge of the nose.|A small paired plate above nasal cartilage.
+lacrimal_bone|Forms part of the medial orbital wall.|Look for the tiny bone near the tear drainage pathway.
+zygomatic_bone|Shapes the cheek and lateral orbit.|Its arch extends toward the temporal bone.
+palatine_bone|Forms the back of the hard palate.|An L-shaped bone behind the maxilla.
+vomer|Forms the lower posterior nasal septum.|A thin midline plate between the nasal passages.
+inferior_nasal_concha_bone|Increases the area of nasal mucosa exposed to air.|A curled shelf in the lower nasal cavity.
+maxilla|Supports the upper teeth and forms much of the hard palate.|The two halves meet beneath the nose.
+mandible|Moves the lower teeth during chewing.|The condyles meet the temporal bones.
+hyoid_bone|Anchors muscles of the tongue and throat.|Suspended in the neck without a joint to another bone.
+malleus|Carries vibration from the eardrum to the incus.|The handle contacts the tympanic membrane.
+incus|Relays vibration between the malleus and stapes.|The middle link of the auditory chain resembles an anvil.
+stapes|Transmits vibration to the oval window.|A stirrup-shaped ossicle with a thin footplate.
+sternum|Anchors the clavicles and costal cartilages at the front of the chest.|Manubrium above, body in the middle, xiphoid process below.
+sacrum|Transfers weight from the spine to the pelvis.|A triangular wedge between the hip bones formed from fused vertebrae.
+coccyx|Anchors pelvic floor structures at the end of the spine.|The small tapering tailbone sits below the sacrum.
+clavicle|Braces the shoulder away from the trunk.|An S-shaped strut between sternum and scapula.
+scapula|Provides the socket for the shoulder joint.|A flat triangle with a prominent spine on its back.
+humerus|Provides the bony lever of the upper arm.|Its round head meets the scapula and its lower end meets the radius and ulna.
+radius|Transmits load from the wrist and rotates around the ulna.|On the thumb side in anatomical position, broad at the wrist.
+ulna|Forms the main hinge with the humerus.|The olecranon makes the point of the elbow on the little-finger side.
+scaphoid_bone|Links the two rows of wrist bones.|Boat-shaped, proximal row on the thumb side.
+lunate_bone|Transfers wrist load to the radius.|Crescent-shaped, between the scaphoid and triquetrum.
+triquetrum_bone|Supports the little-finger side of the proximal wrist.|The pisiform rests on its palm-facing surface.
+pisiform_bone|Provides leverage for flexor carpi ulnaris.|Pea-shaped bone on the palmar side of the triquetrum.
+trapezium_bone|Enables thumb opposition at the saddle joint.|Directly beneath the first metacarpal.
+trapezoid_bone|Stabilizes the base of the index metacarpal.|A wedge between trapezium and capitate.
+capitate_bone|Supports the central column of the hand.|The largest carpal lies under the middle metacarpal.
+hamate_bone|Supports the ring and little metacarpals.|A hook projects toward the palm.
+hip_bone|Transfers load between the sacrum and femur.|Ilium, ischium and pubis meet at the acetabulum.
+femur|Carries weight from the hip to the knee.|A rounded head, angled neck and two broad distal condyles.
+patella|Improves the leverage of the quadriceps tendon.|Triangular kneecap in front of the distal femur.
+tibia|Carries most of the load between knee and ankle.|The larger medial shin bone forms the inner ankle prominence.
+fibula|Stabilizes the outer ankle and provides muscle attachments.|The slender lateral bone ends at the lateral malleolus.
+talus|Transfers weight from the leg into the foot.|A rounded dome fits between the ankle prominences.
+calcaneus|Supports the heel and receives the Achilles tendon.|The largest tarsal sits below the talus.
+navicular_bone|Helps support the medial longitudinal arch.|Between the talus and the three cuneiforms.
+cuboid_bone|Supports the outer column of the foot.|Between the heel and the fourth and fifth metatarsals.
+medial_cuneiform_bone|Supports the first metatarsal.|The innermost wedge behind the big toe.
+intermediate_cuneiform_bone|Stabilizes the base of the second metatarsal.|The small central wedge in the cuneiform row.
+lateral_cuneiform_bone|Supports the third metatarsal.|The outer wedge beside the cuboid.

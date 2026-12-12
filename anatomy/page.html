@@ -1,0 +1,36 @@
+<section class="atlas-tools">
+<div class="section-head"><h2>Human anatomy</h2><span id="learned"></span></div>
+<div id="systems" aria-label="Body system"></div>
+<div class="filters">
+<label>Body region<select id="region"></select></label>
+<label>Search structures<input type="search" id="search" autocomplete="off" placeholder="Heart, femur, C1…"></label>
+<label>Quiz mode<select id="mode">
+<option value="study">Full structure profile</option>
+<option value="mixed">Quiz: Gauntlet</option>
+<option value="label">Quiz: diagram → name</option>
+<option value="shape">Quiz: isolated shape</option>
+<option value="role">Quiz: function → structure</option>
+<option value="function">Quiz: structure → function</option>
+<option value="system">Quiz: body system</option>
+<option value="neighbor">Quiz: nearby structures</option>
+<option value="action">Quiz: muscle action</option>
+<option value="attachment">Quiz: muscle attachments</option>
+<option value="nerve">Quiz: motor nerve</option>
+<option value="find">Quiz: locate on body</option>
+<option value="blank">Blank anatomy challenge</option>
+</select></label>
+</div>
+<div id="browse"><button id="prev" aria-label="Previous structure">←</button><select id="structure" aria-label="Structure"></select><button id="next" aria-label="Next structure">→</button><button id="random">Random</button></div>
+<p id="count" role="status"></p>
+</section>
+<div id="notice" role="status"></div>
+<!--BOARD--><article id="card"></article></div>
+<section id="shortcuts" class="bookend"><h3>Blank anatomy challenges</h3>
+<div class="actions"><button data-quick="Full body">Full body</button><button data-quick="Skeletal">Skeleton</button><button data-quick="Muscular">Muscles</button><button data-quick="Cardiovascular">Cardiovascular</button><button data-quick="Nervous">Nervous</button></div></section>
+<section class="bookend"><h3>About this atlas</h3>
+<p>Study edition · Adult reference anatomy. The main model is male. The female pelvic and intestinal views use separate reference models. Paired muscles are grouped. Small branches, individual anatomical variations and some structures are omitted. The models have not had an independent anatomical review. For learning only.</p>
+<details><summary>Sources, credits and model limits</summary>
+<p>Geometry adapted from <a href="https://github.com/authorOd/3d-anatomy-atlas/tree/main/packages/data/releases/1.2.0">Svitylo 3D Anatomy Atlas 1.2.0</a> and Z-Anatomy, based on BodyParts3D, © The Database Center for Life Science. Selected surfaces have been grouped, simplified and recolored. See the individual credits below. Adapted Z-Anatomy data available under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+<p>Additional models from the <a href="https://humanatlas.io/3d-reference-library">Human Reference Atlas</a>. These retain their original reference frames. Each rendering represents an anatomical example. Overlay mode intentionally shows a selected structure through tissue. The study notes summarize major actions and attachments.</p>
+<p>Reading reference · <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body">OpenStax Anatomy and Physiology 2e</a> · <a href="https://fipat.library.dal.ca/">FIPAT terminology</a></p><pre><!--CREDITS--></pre></details></section>
+</main>

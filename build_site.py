@@ -39,3 +39,6 @@ for name in ['START HERE.txt', 'ODbL-LICENSE.txt']:
     shutil.copy2(KIT / name, DEST / name)
 assert '/*COUNTRY_DATA*/' not in page and '/*CHALLENGE_DATA*/' not in page
 print(f'Built {DEST}: {len(rows)} countries; flags embedded, maps loaded individually.')
+
+from anatomy.build import build as build_anatomy
+build_anatomy()

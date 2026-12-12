@@ -1,0 +1,71 @@
+# Muscle | action | origin | insertion | motor supply
+masseter|Elevates the jaw to close the mouth.|Zygomatic arch|Mandibular ramus and angle|Masseteric branch of V3
+temporalis|Elevates and retracts the jaw.|Temporal fossa and fascia|Coronoid process of mandible|Deep temporal nerves (V3)
+orbicularis_oculi|Closes the eyelids.|Medial orbital margin and palpebral ligament|Eyelids and skin around orbit|Facial nerve
+orbicularis_oris|Closes and protrudes the lips.|Perioral muscles and adjacent maxilla and mandible|Skin and mucosa of lips|Facial nerve
+zygomaticus_major|Raises the corner of the mouth during smiling.|Zygomatic bone|Angle of mouth|Facial nerve
+sternocleidomastoid|Turns the face toward the opposite side and tilts the head to its own side.|Sternum and medial clavicle|Mastoid process and superior nuchal line|Accessory nerve
+trapezius|Elevates, retracts and depresses the scapula through different fibers.|Occiput, nuchal ligament and C7–T12 spines|Lateral clavicle, acromion and scapular spine|Accessory nerve
+levator_scapulae|Raises the medial border of the scapula.|C1–C4 transverse processes|Superior medial scapula|Dorsal scapular nerve and cervical branches
+rhomboid_major|Retracts the scapula and rotates its socket downward.|T2–T5 spinous processes|Medial scapular border below spine|Dorsal scapular nerve
+rhomboid_minor|Draws the scapula toward the spine near the root of its ridge.|Nuchal ligament and C7–T1 spines|Root of scapular spine|Dorsal scapular nerve
+latissimus_dorsi|Extends, adducts and internally rotates the arm during pulling.|Lower thoracic spines, thoracolumbar fascia, iliac crest and lower ribs|Floor of intertubercular groove of humerus|Thoracodorsal nerve
+pectoralis_major|Adducts and internally rotates the arm across the chest.|Medial clavicle, sternum, costal cartilages and abdominal aponeurosis|Lateral lip of intertubercular groove|Medial and lateral pectoral nerves
+pectoralis_minor|Draws the scapula forward and down from beneath the larger chest muscle.|Ribs 3–5|Coracoid process|Medial pectoral nerve
+serratus_anterior|Protracts the scapula and holds it against the rib cage.|Upper eight or nine ribs|Anterior surface of medial scapular border|Long thoracic nerve
+diaphragm|Descends during inspiration to increase thoracic volume.|Xiphoid, lower ribs and lumbar crura|Central tendon|Phrenic nerves
+rectus_abdominis|Flexes the trunk and compresses the abdomen.|Pubic crest and symphysis|Xiphoid and costal cartilages 5–7|Thoracoabdominal and subcostal nerves
+external_abdominal_oblique|Rotates the trunk to the opposite side.|Lower eight ribs|Linea alba, pubis and anterior iliac crest|Thoracoabdominal and subcostal nerves
+internal_abdominal_oblique|Rotates the trunk toward the same side.|Thoracolumbar fascia, iliac crest and inguinal ligament|Lower ribs, linea alba and pubis|Lower thoracic nerves and L1 branches
+transversus_abdominis|Compresses the abdomen with horizontal fibers.|Lower costal cartilages, thoracolumbar fascia, iliac crest and inguinal ligament|Linea alba and pubis|Lower thoracic nerves and L1 branches
+quadratus_lumborum|Side-bends the trunk and stabilizes the twelfth rib.|Iliac crest and iliolumbar ligament|Twelfth rib and lumbar transverse processes|T12–L4 anterior rami
+deltoid|Raises the arm out to the side, especially through the middle range.|Lateral clavicle, acromion and scapular spine|Deltoid tuberosity|Axillary nerve
+supraspinatus|Helps initiate arm abduction and stabilizes the shoulder.|Supraspinous fossa|Superior facet of greater tubercle|Suprascapular nerve
+infraspinatus|Externally rotates the arm from below the scapular spine.|Infraspinous fossa|Middle facet of greater tubercle|Suprascapular nerve
+teres_minor|Externally rotates the arm from the lateral scapular border.|Lateral scapular border|Inferior facet of greater tubercle|Axillary nerve
+teres_major|Adducts and internally rotates the arm from the inferior scapula.|Inferior angle of scapula|Medial lip of intertubercular groove|Lower subscapular nerve
+subscapularis|Internally rotates the arm as part of the rotator cuff.|Subscapular fossa|Lesser tubercle of humerus|Upper and lower subscapular nerves
+biceps_brachii|Bends the elbow and turns the palm up against resistance.|Coracoid process and supraglenoid tubercle|Radial tuberosity and bicipital aponeurosis|Musculocutaneous nerve
+brachialis|Flexes the elbow regardless of forearm rotation.|Anterior distal humerus|Ulnar tuberosity and coronoid process|Mainly musculocutaneous nerve
+triceps_brachii|Straightens the elbow with three converging heads.|Infraglenoid tubercle and posterior humerus|Olecranon|Radial nerve
+coracobrachialis|Flexes and adducts the arm from the coracoid process.|Coracoid process|Middle medial humerus|Musculocutaneous nerve
+brachioradialis|Flexes the elbow most effectively in a thumb-up position.|Lateral supracondylar ridge|Distal radius near styloid|Radial nerve
+pronator_teres|Turns the palm down using a diagonal pull across the forearm.|Medial epicondyle and coronoid process|Lateral mid-radius|Median nerve
+supinator|Turns the palm upward around the proximal radius.|Lateral epicondyle, adjacent ligaments and ulna|Proximal radius|Deep branch of radial nerve
+flexor_carpi_radialis|Flexes the wrist toward the thumb.|Medial epicondyle|Bases of second and often third metacarpals|Median nerve
+flexor_carpi_ulnaris|Flexes the wrist toward the little finger.|Medial epicondyle, olecranon and posterior ulna|Pisiform, hamate and fifth metacarpal|Ulnar nerve
+extensor_digitorum|Straightens digits two through five of the hand.|Lateral epicondyle|Extensor expansions of fingers 2–5|Posterior interosseous nerve
+extensor_carpi_ulnaris|Extends the wrist toward the little finger.|Lateral epicondyle and posterior ulna|Base of fifth metacarpal|Posterior interosseous nerve
+psoas_major|Flexes the hip from the lumbar spine.|Lower thoracic and lumbar vertebrae|Lesser trochanter|Upper lumbar anterior rami
+iliacus|Flexes the hip from the inner surface of the pelvis.|Iliac fossa|Lesser trochanter via iliopsoas|Femoral nerve
+gluteus_maximus|Extends the hip powerfully when climbing or rising.|Posterior ilium, sacrum and coccyx|Iliotibial tract and gluteal tuberosity|Inferior gluteal nerve
+gluteus_medius|Abducts the hip and keeps the pelvis level during single-leg stance.|Outer ilium between anterior and posterior gluteal lines|Lateral greater trochanter|Superior gluteal nerve
+gluteus_minimus|Assists hip abduction and internal rotation deep to gluteus medius.|Outer ilium between anterior and inferior gluteal lines|Anterior greater trochanter|Superior gluteal nerve
+tensor_fasciae_latae|Tenses the iliotibial tract and assists hip flexion.|Anterior iliac crest and anterior superior iliac spine|Iliotibial tract|Superior gluteal nerve
+piriformis|Externally rotates an extended hip from the sacrum.|Anterior sacrum|Superior greater trochanter|Nerve to piriformis
+adductor_longus|Draws the thigh inward from the body of the pubis.|Body of pubis|Middle linea aspera|Obturator nerve
+adductor_brevis|Adducts the thigh from a short, deep medial position.|Body and inferior ramus of pubis|Pectineal line and proximal linea aspera|Obturator nerve
+adductor_magnus|Adducts the thigh and extends the hip with its hamstring fibers.|Ischiopubic ramus and ischial tuberosity|Linea aspera, medial supracondylar line and adductor tubercle|Obturator nerve and tibial division of sciatic nerve
+gracilis|Adducts the thigh and flexes the knee from the medial side.|Body and inferior ramus of pubis|Proximal medial tibia|Obturator nerve
+sartorius|Flexes, abducts and externally rotates the hip while bending the knee.|Anterior superior iliac spine|Proximal medial tibia|Femoral nerve
+rectus_femoris|Extends the knee and flexes the hip as the two-joint quadriceps muscle.|Anterior inferior iliac spine and superior acetabular margin|Patella and tibial tuberosity via patellar ligament|Femoral nerve
+vastus_lateralis|Extends the knee from the outer thigh.|Greater trochanter and lateral linea aspera|Patella and tibial tuberosity via patellar ligament|Femoral nerve
+vastus_medialis|Extends the knee and helps guide the patella medially.|Intertrochanteric line and medial linea aspera|Patella and tibial tuberosity via patellar ligament|Femoral nerve
+vastus_intermedius|Extends the knee from beneath rectus femoris.|Anterior and lateral femoral shaft|Patella and tibial tuberosity via patellar ligament|Femoral nerve
+biceps_femoris|Flexes the knee and rotates the bent leg outward.|Ischial tuberosity and posterior femur|Head of fibula|Tibial and common fibular divisions of sciatic nerve
+semitendinosus|Flexes the knee and extends the hip through a long distal tendon.|Ischial tuberosity|Proximal medial tibia|Tibial division of sciatic nerve
+semimembranosus|Extends the hip and flexes the knee with a broad proximal tendon.|Ischial tuberosity|Posterior medial tibial condyle|Tibial division of sciatic nerve
+tibialis_anterior|Lifts the front of the foot and turns the sole inward.|Lateral tibia and interosseous membrane|Medial cuneiform and first metatarsal|Deep fibular nerve
+tibialis_posterior|Supports the medial arch and inverts the foot from behind the ankle.|Posterior tibia, fibula and interosseous membrane|Navicular and adjacent midfoot bones|Tibial nerve
+fibularis_longus|Everts the foot and supports the transverse arch.|Upper lateral fibula|First metatarsal and medial cuneiform|Superficial fibular nerve
+fibularis_brevis|Everts the foot through a tendon ending on the fifth metatarsal.|Lower lateral fibula|Fifth metatarsal tuberosity|Superficial fibular nerve
+gastrocnemius|Points the foot downward and bends the knee.|Femur above both condyles|Calcaneus via Achilles tendon|Tibial nerve
+soleus|Points the foot downward even with the knee bent.|Posterior tibia and proximal fibula|Calcaneus via Achilles tendon|Tibial nerve
+extensor_digitorum_longus|Lifts the four smaller toes and assists ankle dorsiflexion.|Lateral tibial condyle, fibula and interosseous membrane|Middle and distal phalanges of toes 2–5|Deep fibular nerve
+flexor_digitorum_longus|Curls the four smaller toes at their distal joints.|Posterior tibia|Distal phalanges of toes 2–5|Tibial nerve
+flexor_digitorum_superficialis|Flexes the middle joints of fingers two through five.|Medial epicondyle, coronoid process and anterior radius|Middle phalanges of fingers 2–5|Median nerve
+flexor_digitorum_profundus|Flexes the fingertip joints of fingers two through five.|Anterior and medial ulna and interosseous membrane|Distal phalanges of fingers 2–5|Anterior interosseous and ulnar nerves
+abductor_pollicis_brevis|Moves the thumb away from the plane of the palm.|Scaphoid, trapezium and flexor retinaculum|Lateral base of proximal thumb phalanx|Recurrent branch of median nerve
+opponens_pollicis|Turns the first metacarpal across the palm for thumb opposition.|Trapezium and flexor retinaculum|Lateral first metacarpal|Recurrent branch of median nerve
+abductor_hallucis|Pulls the big toe away from the second toe.|Medial calcaneal tubercle and plantar aponeurosis|Medial proximal phalanx of big toe|Medial plantar nerve
+flexor_digitorum_brevis|Bends the middle joints of the four smaller toes.|Medial calcaneal tubercle and plantar aponeurosis|Middle phalanges of toes 2–5|Medial plantar nerve

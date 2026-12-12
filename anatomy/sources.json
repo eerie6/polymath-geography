@@ -1,0 +1,38 @@
+{
+  "manifest.json": {
+    "url": "https://raw.githubusercontent.com/authorOd/3d-anatomy-atlas/4704dc61f7f9929e119ec19a57d4c497e093ddb4/packages/data/releases/1.2.0/manifest.json",
+    "sha256": "48a14b0ab07263bd92b4cea6b4a65accbcdd7c48833637702a04d724fce30f94"
+  },
+  "decoder.cjs": {
+    "url": "https://cdn.jsdelivr.net/npm/meshoptimizer@0.23.0/meshopt_decoder.js",
+    "sha256": "ec77738520a1e528d046d0da5b6e54dd404e92b3baccfc8fd48dea3486dffd20"
+  },
+  "uterus-female.glb": {
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/uterus-female/v1.2/raw/3d-vh-f-uterus.glb",
+    "sha256": "41014d2b222c2dbbe8d1cc38206b0099ce76d79659a9fdea9f28b8c7d669b864"
+  },
+  "ovary-female-left.glb": {
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/ovary-female-left/v1.3/raw/3d-vh-f-ovary-l.glb",
+    "sha256": "defd5cdc4b053b4e92193c5864bab2abae1807864ffde8bde7a7cb57f4736609"
+  },
+  "ovary-female-right.glb": {
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/ovary-female-right/v1.3/raw/3d-vh-f-ovary-r.glb",
+    "sha256": "381df741bf3d2511716e68db3ff70d94c0eda770d28a503af2d9fcb7b65113f8"
+  },
+  "fallopian-tube-female-left.glb": {
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/fallopian-tube-female-left/v1.2/raw/3d-vh-f-fallopian-tube-l.glb",
+    "sha256": "34817c498e038b599b338f8a35e6c1b3cbda576255c4f2ecca6d9efdebac6c15"
+  },
+  "fallopian-tube-female-right.glb": {
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/fallopian-tube-female-right/v1.2/raw/3d-vh-f-fallopian-tube-r.glb",
+    "sha256": "eec911de07307d1a27cfe27c939e3f3562590e5c419e27decaf3b1d7b13ab038"
+  },
+  "large-intestine-male.glb": {
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/large-intestine-male/v1.3/raw/3d-sbu-m-large-intestine.glb",
+    "sha256": "908a5c38bf14574a673f2d2619502281f7f9e47c46c4eba837aae2e80e38c489"
+  },
+  "small-intestine-male.glb": {
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/small-intestine-male/v1.2/raw/3d-vh-m-small-intestine.glb",
+    "sha256": "5d51b9b102e762f9b64fd1e7d9fbd1f1a23ed9cfdb536a9e756cca3206fbc5bb"
+  }
+}

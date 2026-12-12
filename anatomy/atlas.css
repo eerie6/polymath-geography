@@ -1,0 +1,64 @@
+[hidden]{display:none!important}
+html{--aqua:#056676;--panel:#fff;--soft:#eee;--muted:#565656}
+html[data-theme=dark]{--aqua:#82ded7;--panel:#242424;--soft:#303030;--muted:#c0c0c0}
+main{max-width:1148px;margin:auto;padding:24px}
+h2,h3,p{overflow-wrap:anywhere}
+button,select,input{min-width:0;max-width:100%;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:7px;padding:9px 13px;font:inherit;font-size:15px;min-height:44px}
+button:disabled{opacity:.48}button:hover:not(:disabled){border-color:var(--aqua)}button[aria-pressed=true],button.accent{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.section-head,.actions,#systems,#browse,.bar,.filters,.keyline{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.section-head{justify-content:space-between;margin:0 0 15px}
+.section-head h2{margin:0;font-size:26px}
+#systems button{font-size:14px;min-height:39px;padding:6px 11px}
+#systems button small{margin-left:8px;opacity:.76}
+.filters{margin:18px 0 12px;gap:12px}
+.filters label,.field{display:flex;flex:1 1 190px;flex-direction:column;font-size:13px;gap:4px;color:var(--muted)}
+.filters label:last-child{flex:1.3 1 230px}
+#structure{flex:1;min-width:100px}
+#count,#learned,.muted,.bookend,small{font-size:14px;color:var(--muted)}
+#card{background:var(--panel);border:1px solid var(--line);border-radius:12px;min-width:0;overflow:hidden}
+.sheet{padding:24px}
+.sheet h2{font-size:clamp(24px,3vw,36px);margin:4px 0 14px;line-height:1.25}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.13em;color:var(--aqua)}
+.sheet h3,.bookend h3{font-size:14px;letter-spacing:.065em;margin:0 0 8px;color:var(--ink)}
+.paw:before{content:'';display:inline-block;width:21px;height:21px;vertical-align:middle;background:center/145% no-repeat url(/*PAW*/);margin-right:7px}
+.atlas{border-radius:10px;background:#171b1e;color:#eee;overflow:hidden;position:relative}
+.atlas canvas{display:block;width:100%;height:clamp(365px,62vh,660px);touch-action:none;cursor:grab}
+.atlas canvas:active{cursor:grabbing}
+.atlas:fullscreen canvas{height:calc(100dvh - 125px)}
+.atlas .bar{justify-content:center;padding:10px;border-top:1px solid #41474d;gap:6px;background:#202427}
+.atlas button{background:#242a30;border-color:#575e63;font-size:13px;color:white;min-height:36px;padding:6px 10px}
+.atlas button[aria-pressed=true]{color:#172223;background:#8edbd6}
+.atlas .stamp{display:flex;justify-content:space-between;gap:12px;font-size:12px;letter-spacing:.04em;padding:12px 16px 0;color:#b6c2cd}
+.keyline{margin:12px 0;color:var(--muted);font-size:13px;gap:12px}
+.keyline button{font-size:13px;padding:5px 10px;min-height:36px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:22px 36px;margin:26px 0}
+.facts section{min-width:0;border-top:1px solid var(--line);padding-top:16px}
+.facts p{margin:0}
+.footlinks{display:flex;gap:15px;flex-wrap:wrap;font-size:13px;align-items:center}
+.footlinks img{margin-left:auto}
+.bookend{margin-top:24px}.bookend pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 Literata,serif}
+.quiz-start{padding:32px 26px 78px}.quiz-start h2 img{height:50px;vertical-align:middle}
+.quiz-start .field{max-width:340px;margin:16px auto;text-align:left}
+#choices{display:grid;gap:9px;margin:16px 0}
+#choices button{text-align:left;white-space:normal}
+#choices .good{border:2px solid #56bf8c;opacity:1}
+#choices .bad{border:2px solid #ec7979;opacity:1}
+#entry{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}#entry input{flex:1;min-width:115px}
+#feedback{margin:12px 0;overflow-wrap:anywhere}
+#feedback strong{color:var(--aqua)}
+#blank-history{background:var(--panel);color:var(--ink);padding:24px;max-width:94vw;width:610px}
+#blank-history::backdrop{background:#0009}
+.filters select,#browse select{appearance:auto}#mode::picker(select){appearance:auto}
+#mode{appearance:auto}
+#notice:not(:empty){padding:16px 0}
+@media(max-width:650px){main{padding:12px}.sheet{padding:13px}.facts{grid-template-columns:1fr;gap:15px}.atlas canvas{height:400px}.atlas button{font-size:12px;padding:5px 8px}.filters{gap:8px}#systems{gap:6px}#systems button{font-size:12px;padding:6px 8px}#browse #random{width:100%}.sheet h2{font-size:22px}.quiz-start{padding-bottom:80px}.atlas .stamp{font-size:10px}.quiz-layout:has(#quiz-scoreboard:not([hidden])) .sheet{padding:9px}.quiz-layout:has(#quiz-scoreboard:not([hidden])) .atlas canvas{height:300px}.quiz-layout:has(#quiz-scoreboard:not([hidden])) .atlas button{font-size:11px}.topic-bar{margin-top:6px}}
+
+#mix{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:8px;max-width:730px;margin:auto;border:1px solid var(--line);border-radius:10px}
+#mix label,.quiz-start label:has(input[type=checkbox]){display:flex;align-items:center;gap:7px;font-size:14px;text-align:left}
+#mix label{border:1px solid var(--line);border-radius:6px;padding:8px}
+.quiz-start input[type=checkbox]{min-height:18px;height:18px;width:18px;accent-color:#18869b}
+.quiz-start label:has(#rotate){justify-content:center}
+.part-note{width:100%;padding:8px 0;color:var(--ink);font-size:16px}
+#subparts{border-top:1px solid var(--line);padding-top:12px}
+.atlas canvas.large{height:78vh}
+@media(max-width:650px){#mix{grid-template-columns:1fr}.sheet .section-head h2{margin-bottom:0}.sheet .section-head button{font-size:13px}}

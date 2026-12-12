@@ -1,0 +1,72 @@
+# System / source group / region
+@Cardiovascular cardiovascular Chest
+Heart|heart|Pumps blood through the pulmonary and systemic circuits.|Two upper atria receive blood. Two lower ventricles eject it into the pulmonary trunk and aorta.
+Aorta|ascending_aorta aortic_arch thoracic_aorta abdominal_aorta|Carries oxygenated blood from the left ventricle to systemic arteries.|Follow its arch above the heart and its descent along the spine.
+Superior vena cava|superior_vena_cava|Returns venous blood from above the diaphragm to the right atrium.|A short large vein entering the heart from above.
+Inferior vena cava|inferior_vena_cava_thoracic_part inferior_vena_cava_abdominal_part|Returns venous blood from below the diaphragm to the right atrium.|Runs to the right of the abdominal aorta.
+Pulmonary trunk|pulmonary_trunk|Routes blood from the right ventricle toward the lungs.|Divides into right and left pulmonary arteries.
+Common carotid arteries|left_common_carotid_artery right_common_carotid_artery|Carry blood toward the head and neck.|Each divides into internal and external carotid arteries.|Head & neck
+Brachial arteries|brachial_artery*|Supply the upper arms and feed the radial and ulnar arteries.|Trace the vessels along the inner upper arms.|Upper limb
+Femoral arteries|femoral_artery*|Supply the thighs and continue toward the knees.|Each passes under the inguinal ligament into a thigh.|Lower limb
+@Respiratory visceral Chest
+Left lung|left_lung|Exchanges gases in two lobes on the left side of the chest.|The cardiac notch leaves room for the heart.
+Right lung|right_lung|Exchanges gases in three lobes on the right side of the chest.|A horizontal fissure separates the upper and middle lobes.
+Trachea|trachea|Conducts air from the larynx to the main bronchi.|A midline airway with C-shaped cartilage rings.
+Main bronchi|left_main_bronchus right_main_bronchus|Carry air from the tracheal fork to each lung.|The right main bronchus is usually shorter and more vertical.
+Larynx|skeletal.laryngeal_cartilages epiglottis|Supports voice production and protects the lower airway.|The model shows its cartilage framework above the trachea.|Head & neck
+@Digestive visceral Abdomen
+Tongue|tongue|Moves food, senses taste and shapes speech.|A mobile muscular organ in the mouth.|Head & neck
+Parotid glands|parotid_gland*|Deliver watery saliva rich in amylase.|Large salivary glands near the ears.|Head & neck
+Pharynx|pharynx|Routes swallowed material from the mouth toward the esophagus.|A muscular passage behind the nasal and oral cavities.|Head & neck
+Esophagus|oesophagus|Propels swallowed food to the stomach by peristalsis.|Passes behind the trachea and through the diaphragm.|Chest
+Stomach|stomach|Churns food and begins substantial protein digestion with acid and enzymes.|A curved sac below the left side of the diaphragm.
+Liver|liver|Produces bile, processes nutrients and stores glycogen.|The broad right lobe lies under the diaphragm above the right kidney.
+Gallbladder|gallbladder|Stores and concentrates bile between meals.|A small pear-shaped sac beneath the liver.
+Pancreas|pancreas|Sends digestive enzymes to the duodenum and hormones into blood.|Its head rests in the duodenal curve. The tail approaches the spleen.
+Small intestine|hra.small|Absorbs most nutrients after chemical digestion.|Trace the duodenum, jejunum and ileum in sequence.
+Large intestine|hra.large|Absorbs remaining water and compacts waste.|Follow the outer frame from the cecum through the colon to the rectum.
+Appendix|hra.appendix|Contains lymphoid tissue associated with gut immunity.|A narrow blind tube attached to the cecum.
+@Urinary visceral Abdomen
+Left kidney|kidney_l|Filters blood to form urine on the left side of the posterior abdomen.|Usually sits a little higher than its partner.
+Right kidney|kidney_r|Filters blood to form urine beneath the liver.|The liver usually leaves this kidney slightly lower than its partner.
+Ureters|ureter*|Carry urine from the renal pelves to the bladder.|Two long thin tubes descend along the posterior abdomen.
+Urinary bladder|urinary_bladder|Stores urine until voiding.|A muscular reservoir behind the pubic symphysis.|Pelvis
+Urethra|urethra|Conducts urine from the bladder to the exterior.|This model shows the male course through the prostate.|Pelvis
+@Endocrine visceral Head & neck
+Pituitary gland|hypophysis|Releases hormones involved in growth, reproduction and water balance.|Sits beneath the hypothalamus in a hollow of the sphenoid.
+Pineal gland|pineal_gland|Secretes melatonin in relation to the light–dark cycle.|A small midline structure behind the third ventricle.
+Thyroid gland|thyroid_gland|Produces hormones that regulate metabolic activity.|Two lobes joined across the front of the upper trachea.
+Parathyroid glands|parathyroid_glands|Release parathyroid hormone to raise blood calcium.|Small glands usually found against the back of the thyroid.
+Adrenal glands|suprarenal_gland*|Release steroid hormones from the cortex and catecholamines from the medulla.|Each caps the upper part of a kidney.|Abdomen
+@Lymphatic lymphoid Chest
+Thymus|left_lobe_of_thymus right_lobe_of_thymus|Supports maturation of T lymphocytes.|Located behind the sternum above the heart, especially prominent in childhood.
+Spleen|spleen|Filters blood and removes aging red blood cells.|Lies beside the stomach under the left lower ribs.|Abdomen
+Palatine tonsils|palatine_tonsil*|Sample material entering the throat through the mouth.|Paired lymphoid masses on the sides of the oropharynx.|Head & neck
+Axillary lymph nodes|axillary_nodes|Filter lymph from the upper limb and much of the breast.|Clusters in each armpit.|Upper limb
+@Nervous nervous Head & neck
+Brain|brain|Integrates sensory information, movement, thought and automatic functions.|Identify the paired cerebral hemispheres, folded cerebellum and brainstem.
+Spinal cord|spinal_cord|Relays signals between brain and body and coordinates spinal reflexes.|Runs inside the vertebral canal and ends above the bottom of the spine.|Back
+Vagus nerves|vagus_nerve_x*|Carry sensory and parasympathetic signals between brainstem and viscera.|Cranial nerve X travels through the neck into the chest and abdomen.
+Sciatic nerves|sciatic_nerve*|Carry motor and sensory fibers toward the posterior thigh and lower leg.|Large nerves descending beneath the gluteal muscles.|Lower limb
+Median nerves|median_nerve*|Supply many forearm flexors and carry sensation from the thumb side of the palm.|Pass through the carpal tunnel.|Upper limb
+Radial nerves|radial_nerve*|Supply muscles that extend the elbow, wrist and fingers.|Wind around the posterior humerus.|Upper limb
+Ulnar nerves|ulnar_nerve*|Supply many intrinsic hand muscles and sensation from the little finger.|Pass behind the medial epicondyle at the elbow.|Upper limb
+@Sensory nervous Head & neck
+Eyes|sclera* cornea* iris* lens* retina*|Focus light on the retina for visual processing.|The cornea and lens bend light. The retina contains photoreceptors.
+Optic nerves|optic_nerve_ii*|Transmit visual information from the retinas toward the brain.|The paired nerves meet at the optic chiasm.
+Tympanic membranes|tympanic_membrane*|Convert air pressure waves into vibrations of the middle ear bones.|A thin boundary between ear canal and middle ear.
+@Reproductive visceral Pelvis
+Uterus|hra.uterus|Supports implantation and development during pregnancy.|A muscular organ between the uterine tubes and the cervix.
+Ovaries|hra.ovary|Develop and release oocytes and secrete ovarian hormones.|Paired structures near the fringed ends of the uterine tubes.
+Uterine tubes|hra.tube|Transport an oocyte toward the uterus and are the usual site of fertilization.|The infundibulum has fimbriae near the ovary.
+Testes|testis*|Produce sperm and testosterone.|Paired gonads with epididymides along their posterior surfaces.
+Epididymides|epididymis*|Support sperm maturation and storage.|A coiled duct along each testis continues into the ductus deferens.
+Ductus deferentes|ductus_deferens*|Transport sperm from the epididymides toward the ejaculatory ducts.|Paired ducts rise into the pelvis before turning behind the bladder.
+Prostate|prostate|Adds prostatic fluid to semen.|Surrounds the urethra just below the bladder.
+Seminal vesicles|seminal_gland*|Produce a fructose-rich component of semen.|Paired glands behind the bladder and above the prostate.
+Penis|penis|Provides an outlet for urine and semen.|The reference geometry shows the erectile bodies and glans.
+@Integumentary regions Whole body
+Skin|regions|Forms a protective barrier, senses touch and helps control temperature.|The model represents external body regions. Histological layers require a sectional view.
+@Sensory nervous Head & neck
+Left inner ear|cochlea_l semicircular_canals_l vestibule_l|Supports hearing and balance on the left side of the head.|The cochlea curls in front of the vestibule. The model shows the fluid spaces and canals.
+Right inner ear|cochlea_r semicircular_canals_r vestibule_r|Supports hearing and balance on the right side of the head.|The semicircular canals form three curved loops behind the vestibule.

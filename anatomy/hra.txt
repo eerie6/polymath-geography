@@ -1,0 +1,9 @@
+Human Reference Atlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Visible Human Dataset, National Library of Medicine. Surfaces grouped, simplified and recolored.
+uterus-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM627.VTKD.892
+ovary-female-left · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM695.KCXS.294
+ovary-female-right · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM277.TVMB.676
+fallopian-tube-female-left · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM529.KBQT.896
+fallopian-tube-female-right · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM952.XJJV.857
+large-intestine-male · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM487.ZKSN.693
+small-intestine-male · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM789.XTDK.794

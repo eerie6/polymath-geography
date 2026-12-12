@@ -1,0 +1,47 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),path=require('path'),{pathToFileURL}=require('url');
+(async()=>{
+ const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH});
+ try{
+ for(const width of [1280,360]){
+  const p=await b.newPage({viewport:{width,height:820},isMobile:width===360,hasTouch:width===360,deviceScaleFactor:1});
+  const errors=[];p.on('pageerror',e=>errors.push(e.message));p.setDefaultTimeout(7000);
+  await p.goto(process.env.SITE_URL||pathToFileURL(path.resolve('docs/index.html')).href);
+  await p.selectOption('#polymath-topic','anatomy');await p.waitForSelector('#model');
+  await p.evaluate(()=>document.fonts.ready);
+  assert.equal(await p.locator('#structure option').count(),336);
+  await p.click('#mark');await p.reload();await p.waitForSelector('#model');assert.match(await p.innerText('#mark'),/Studied/);
+  await p.click('#subparts button:nth-of-type(2)');assert.match(await p.innerText('#subparts'),/vena/);
+  await p.click('[data-view=back]');await p.waitForFunction(()=>document.querySelector('#direction').textContent==='Posterior');
+  await p.click('[data-view=reset]');
+  await p.click('[data-s=Skeletal]');assert.equal(await p.locator('#structure option').count(),206);
+  await p.fill('#search','femur');assert.equal(await p.locator('#structure option').count(),2);
+  await p.click('[data-s=Muscular]');assert.equal(await p.locator('#structure option').count(),70);
+  await p.selectOption('#mode','action');await p.selectOption('#format','typed');await p.click('#begin');
+  for(let i=0;i<5;i++){
+   const answer=await p.evaluate(()=>session.deck[session.n-1].name);
+   await p.fill('#answer',answer);await p.click('#entry button');await p.click('#advance')
+  }
+  assert.match(await p.innerText('#streak-bonus'),/10%/);assert.equal(await p.innerText('#quiz-points'),'128');
+  for(let i=0;i<3;i++){await p.fill('#answer','incorrect');await p.click('#entry button');if(i<2)await p.click('#advance')}
+  await p.waitForSelector('#again');assert.match(await p.innerText('#card'),/Game over/);
+  await p.click('#study');await p.click('[data-quick=Skeletal]');await p.click('#sequence');
+  let t=await p.innerText('#elapsed');await p.waitForTimeout(300);assert.equal(await p.innerText('#elapsed'),t);await p.click('#close');
+  await p.fill('#answer',await p.evaluate(()=>session.deck[0].name));await p.click('#entry button');await p.click('#skip');
+  await p.click('#reveal');await p.click('#skip');assert.match(await p.innerText('#card'),/2 \/ 206 identified/);
+  await p.click('#leave');await p.click('[data-s="Full body"]');
+  await p.selectOption('#mode','mixed');await p.click('#begin');await p.locator('#choices button').first().click();await p.waitForSelector('#feedback strong');
+  await p.click('#end-quiz');await p.click('#study');
+  for(const k of ['label','shape','role','function','system','neighbor','action','nerve','attachment']){
+   await p.selectOption('#mode',k);await p.click('#begin');
+   assert.equal(await p.locator('#choices button').count(),4,k);
+   await p.click('#show');assert.match(await p.innerText('#feedback'),/Revealed/);
+   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),k+' overflows');
+   await p.click('#show');
+  }
+  await p.selectOption('#mode','find');await p.click('#begin');
+  const xy=await p.evaluate(()=>{const c=view.canvas,k=view.hit.indexOf(session.deck[0].idx);return {x:(k%c.width+.5)*c.clientWidth/c.width,y:(Math.floor(k/c.width)+.5)*c.clientHeight/c.height}});
+  await p.locator('#model').click({position:xy});await p.waitForSelector('#feedback strong');
+  assert.deepEqual(errors,[]);console.log(width,'passed');await p.close();
+ }
+ }finally{await b.close()}
+})()

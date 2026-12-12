@@ -1,0 +1,33 @@
+# Parent | system prefix | source id | display | function
+Heart|cardiovascular|right_atrium|Right atrium|Receives venous blood from the body through the venae cavae and coronary sinus.
+Heart|cardiovascular|right_ventricle|Right ventricle|Pumps blood through the pulmonary valve into the pulmonary trunk.
+Heart|cardiovascular|left_atrium|Left atrium|Receives oxygenated blood from the pulmonary veins.
+Heart|cardiovascular|left_ventricle|Left ventricle|Pumps blood into the aorta through the aortic valve.
+Brain|nervous|cerebrum|Cerebrum|The cerebral hemispheres support perception, language, planning and voluntary movement.
+Brain|nervous|cerebellum|Cerebellum|Coordinates movement, balance and motor learning.
+Brain|nervous|brainstem|Brainstem|Relays signals and contains centers involved in breathing and circulation.
+Right lung|visceral|superior_lobe_of_right_lung|Right upper lobe|The uppermost lobe sits above the horizontal fissure.
+Right lung|visceral|middle_lobe_of_right_lung|Right middle lobe|The small anterior lobe lies between the two fissures.
+Right lung|visceral|inferior_lobe_of_right_lung|Right lower lobe|The broad base rests on the diaphragm.
+Left lung|visceral|superior_lobe_of_left_lung|Left upper lobe|Includes the lingula beside the cardiac notch.
+Left lung|visceral|inferior_lobe_of_left_lung|Left lower lobe|Lies below the oblique fissure and extends behind the upper lobe.
+Pituitary gland|visceral|adenohypophysis|Anterior pituitary|Produces hormones including growth hormone and prolactin.
+Pituitary gland|visceral|neurohypophysis|Posterior pituitary|Releases oxytocin and vasopressin made in the hypothalamus.
+Eyes|nervous|cornea|Cornea|The transparent front surface provides much of the eye’s focusing power.
+Eyes|nervous|lens|Lens|Changes shape to help focus on objects at different distances.
+Eyes|nervous|iris|Iris|Controls pupil size and how much light enters.
+Eyes|nervous|retina|Retina|Contains photoreceptors that convert light into neural signals.
+Eyes|nervous|sclera|Sclera|Tough outer coat that helps maintain the globe’s shape.
+Sternum|skeletal|manubrium_of_sternum|Manubrium|Superior part where the clavicles articulate.
+Sternum|skeletal|body_of_sternum|Sternal body|Long central portion of the breastbone.
+Sternum|skeletal|xiphoid_process|Xiphoid process|Small inferior projection of the sternum.
+Aorta|cardiovascular|ascending_aorta|Ascending aorta|Rises from the left ventricle and gives rise to the coronary arteries.
+Aorta|cardiovascular|aortic_arch|Aortic arch|Curves posteriorly and gives off major branches toward the upper limbs and head.
+Aorta|cardiovascular|thoracic_aorta|Descending thoracic aorta|Descends through the thorax toward the diaphragm.
+Aorta|cardiovascular|abdominal_aorta|Abdominal aorta|Supplies the abdomen and divides into the common iliac arteries.
+Left inner ear|nervous|cochlea_l|Cochlea|The modeled spiral spaces conduct sound-related pressure waves.
+Left inner ear|nervous|vestibule_l|Vestibule|Central chamber housing organs that sense gravity and linear acceleration.
+Left inner ear|nervous|semicircular_canals_l|Semicircular canals|Three loops surround ducts that detect head rotation.
+Right inner ear|nervous|cochlea_r|Cochlea|The modeled spiral spaces conduct sound-related pressure waves.
+Right inner ear|nervous|vestibule_r|Vestibule|Central chamber housing organs that sense gravity and linear acceleration.
+Right inner ear|nervous|semicircular_canals_r|Semicircular canals|Three loops surround ducts that detect head rotation.

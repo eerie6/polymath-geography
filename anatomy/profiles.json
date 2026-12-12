@@ -1,0 +1,8601 @@
+[
+ {
+  "name": "Heart",
+  "system": "Cardiovascular",
+  "region": "Chest",
+  "keys": [
+   "cardiovascular.heart"
+  ],
+  "role": "Pumps blood through the pulmonary and systemic circuits.",
+  "tip": "Two upper atria receive blood. Two lower ventricles eject it into the pulmonary trunk and aorta.",
+  "id": "heart",
+  "scene": "body",
+  "bounds": [
+   -0.03687,
+   1.23712,
+   0.0219,
+   0.08223,
+   1.34517,
+   0.13514
+  ]
+ },
+ {
+  "name": "Aorta",
+  "system": "Cardiovascular",
+  "region": "Chest",
+  "keys": [
+   "cardiovascular.ascending_aorta",
+   "cardiovascular.aortic_arch",
+   "cardiovascular.thoracic_aorta",
+   "cardiovascular.abdominal_aorta"
+  ],
+  "role": "Carries oxygenated blood from the left ventricle to systemic arteries.",
+  "tip": "Follow its arch above the heart and its descent along the spine.",
+  "id": "aorta",
+  "scene": "body",
+  "bounds": [
+   -0.00963,
+   1.02902,
+   0.00427,
+   0.03197,
+   1.39726,
+   0.09781
+  ]
+ },
+ {
+  "name": "Superior vena cava",
+  "system": "Cardiovascular",
+  "region": "Chest",
+  "keys": [
+   "cardiovascular.superior_vena_cava"
+  ],
+  "role": "Returns venous blood from above the diaphragm to the right atrium.",
+  "tip": "A short large vein entering the heart from above.",
+  "id": "superior-vena-cava",
+  "scene": "body",
+  "bounds": [
+   -0.02879,
+   1.34039,
+   0.05929,
+   -0.00387,
+   1.37806,
+   0.08632
+  ]
+ },
+ {
+  "name": "Inferior vena cava",
+  "system": "Cardiovascular",
+  "region": "Chest",
+  "keys": [
+   "cardiovascular.inferior_vena_cava_thoracic_part",
+   "cardiovascular.inferior_vena_cava_abdominal_part"
+  ],
+  "role": "Returns venous blood from below the diaphragm to the right atrium.",
+  "tip": "Runs to the right of the abdominal aorta.",
+  "id": "inferior-vena-cava",
+  "scene": "body",
+  "bounds": [
+   -0.02649,
+   1.03105,
+   0.05358,
+   -0.00021,
+   1.26364,
+   0.08827
+  ]
+ },
+ {
+  "name": "Pulmonary trunk",
+  "system": "Cardiovascular",
+  "region": "Chest",
+  "keys": [
+   "cardiovascular.pulmonary_trunk"
+  ],
+  "role": "Routes blood from the right ventricle toward the lungs.",
+  "tip": "Divides into right and left pulmonary arteries.",
+  "id": "pulmonary-trunk",
+  "scene": "body",
+  "bounds": [
+   0.01214,
+   1.32456,
+   0.07909,
+   0.0433,
+   1.35747,
+   0.11689
+  ]
+ },
+ {
+  "name": "Common carotid arteries",
+  "system": "Cardiovascular",
+  "region": "Head & neck",
+  "keys": [
+   "cardiovascular.left_common_carotid_artery",
+   "cardiovascular.right_common_carotid_artery"
+  ],
+  "role": "Carry blood toward the head and neck.",
+  "tip": "Each divides into internal and external carotid arteries.",
+  "id": "common-carotid-arteries",
+  "scene": "body",
+  "bounds": [
+   -0.03519,
+   1.39559,
+   0.04952,
+   0.03519,
+   1.48696,
+   0.07483
+  ]
+ },
+ {
+  "name": "Brachial arteries",
+  "system": "Cardiovascular",
+  "region": "Upper limb",
+  "keys": [
+   "cardiovascular.brachial_artery_l",
+   "cardiovascular.brachial_artery_r"
+  ],
+  "role": "Supply the upper arms and feed the radial and ulnar arteries.",
+  "tip": "Trace the vessels along the inner upper arms.",
+  "id": "brachial-arteries",
+  "scene": "body",
+  "bounds": [
+   -0.22661,
+   1.09007,
+   0.02661,
+   0.22662,
+   1.36645,
+   0.04485
+  ]
+ },
+ {
+  "name": "Femoral arteries",
+  "system": "Cardiovascular",
+  "region": "Lower limb",
+  "keys": [
+   "cardiovascular.femoral_artery_l",
+   "cardiovascular.femoral_artery_r"
+  ],
+  "role": "Supply the thighs and continue toward the knees.",
+  "tip": "Each passes under the inguinal ligament into a thigh.",
+  "id": "femoral-arteries",
+  "scene": "body",
+  "bounds": [
+   -0.07738,
+   0.56007,
+   0.03527,
+   0.07731,
+   0.89847,
+   0.10487
+  ]
+ },
+ {
+  "name": "Left lung",
+  "system": "Respiratory",
+  "region": "Chest",
+  "keys": [
+   "visceral.left_lung"
+  ],
+  "role": "Exchanges gases in two lobes on the left side of the chest.",
+  "tip": "The cardiac notch leaves room for the heart.",
+  "id": "left-lung",
+  "scene": "body",
+  "bounds": [
+   0.00886,
+   1.16736,
+   -0.02905,
+   0.12985,
+   1.43141,
+   0.15521
+  ]
+ },
+ {
+  "name": "Right lung",
+  "system": "Respiratory",
+  "region": "Chest",
+  "keys": [
+   "visceral.right_lung"
+  ],
+  "role": "Exchanges gases in three lobes on the right side of the chest.",
+  "tip": "A horizontal fissure separates the upper and middle lobes.",
+  "id": "right-lung",
+  "scene": "body",
+  "bounds": [
+   -0.13114,
+   1.17028,
+   -0.02954,
+   -0.00274,
+   1.42987,
+   0.15618
+  ]
+ },
+ {
+  "name": "Trachea",
+  "system": "Respiratory",
+  "region": "Chest",
+  "keys": [
+   "visceral.trachea"
+  ],
+  "role": "Conducts air from the larynx to the main bronchi.",
+  "tip": "A midline airway with C-shaped cartilage rings.",
+  "id": "trachea",
+  "scene": "body",
+  "bounds": [
+   -0.01383,
+   1.35558,
+   0.03241,
+   0.01333,
+   1.46095,
+   0.07137
+  ]
+ },
+ {
+  "name": "Main bronchi",
+  "system": "Respiratory",
+  "region": "Chest",
+  "keys": [
+   "visceral.left_main_bronchus",
+   "visceral.right_main_bronchus"
+  ],
+  "role": "Carry air from the tracheal fork to each lung.",
+  "tip": "The right main bronchus is usually shorter and more vertical.",
+  "id": "main-bronchi",
+  "scene": "body",
+  "bounds": [
+   -0.02029,
+   1.31567,
+   0.02563,
+   0.04794,
+   1.37623,
+   0.05065
+  ]
+ },
+ {
+  "name": "Larynx",
+  "system": "Respiratory",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.laryngeal_cartilages",
+   "visceral.epiglottis"
+  ],
+  "role": "Supports voice production and protects the lower airway.",
+  "tip": "The model shows its cartilage framework above the trachea.",
+  "id": "larynx",
+  "scene": "body",
+  "bounds": [
+   -0.02056,
+   1.45726,
+   0.05421,
+   0.02056,
+   1.51084,
+   0.08567
+  ]
+ },
+ {
+  "name": "Tongue",
+  "system": "Digestive",
+  "region": "Head & neck",
+  "keys": [
+   "visceral.tongue"
+  ],
+  "role": "Moves food, senses taste and shapes speech.",
+  "tip": "A mobile muscular organ in the mouth.",
+  "id": "tongue",
+  "scene": "body",
+  "bounds": [
+   -0.01683,
+   1.49731,
+   0.07559,
+   0.01684,
+   1.53995,
+   0.13194
+  ]
+ },
+ {
+  "name": "Parotid glands",
+  "system": "Digestive",
+  "region": "Head & neck",
+  "keys": [
+   "visceral.parotid_gland_l",
+   "visceral.parotid_gland_r"
+  ],
+  "role": "Deliver watery saliva rich in amylase.",
+  "tip": "Large salivary glands near the ears.",
+  "id": "parotid-glands",
+  "scene": "body",
+  "bounds": [
+   -0.06499,
+   1.52927,
+   0.05694,
+   0.06499,
+   1.57691,
+   0.09002
+  ]
+ },
+ {
+  "name": "Pharynx",
+  "system": "Digestive",
+  "region": "Head & neck",
+  "keys": [
+   "visceral.pharynx"
+  ],
+  "role": "Routes swallowed material from the mouth toward the esophagus.",
+  "tip": "A muscular passage behind the nasal and oral cavities.",
+  "id": "pharynx",
+  "scene": "body",
+  "bounds": [
+   -0.03281,
+   1.45935,
+   0.05329,
+   0.03281,
+   1.59161,
+   0.12921
+  ]
+ },
+ {
+  "name": "Esophagus",
+  "system": "Digestive",
+  "region": "Chest",
+  "keys": [
+   "visceral.oesophagus"
+  ],
+  "role": "Propels swallowed food to the stomach by peristalsis.",
+  "tip": "Passes behind the trachea and through the diaphragm.",
+  "id": "esophagus",
+  "scene": "body",
+  "bounds": [
+   -0.009,
+   1.19398,
+   0.02003,
+   0.01407,
+   1.4759,
+   0.07692
+  ]
+ },
+ {
+  "name": "Stomach",
+  "system": "Digestive",
+  "region": "Abdomen",
+  "keys": [
+   "visceral.stomach"
+  ],
+  "role": "Churns food and begins substantial protein digestion with acid and enzymes.",
+  "tip": "A curved sac below the left side of the diaphragm.",
+  "id": "stomach",
+  "scene": "body",
+  "bounds": [
+   -0.02875,
+   1.10414,
+   0.03726,
+   0.10542,
+   1.22941,
+   0.14251
+  ]
+ },
+ {
+  "name": "Liver",
+  "system": "Digestive",
+  "region": "Abdomen",
+  "keys": [
+   "visceral.liver"
+  ],
+  "role": "Produces bile, processes nutrients and stores glycogen.",
+  "tip": "The broad right lobe lies under the diaphragm above the right kidney.",
+  "id": "liver",
+  "scene": "body",
+  "bounds": [
+   -0.11472,
+   1.09178,
+   -2e-05,
+   0.09162,
+   1.25795,
+   0.1531
+  ]
+ },
+ {
+  "name": "Gallbladder",
+  "system": "Digestive",
+  "region": "Abdomen",
+  "keys": [
+   "visceral.gallbladder"
+  ],
+  "role": "Stores and concentrates bile between meals.",
+  "tip": "A small pear-shaped sac beneath the liver.",
+  "id": "gallbladder",
+  "scene": "body",
+  "bounds": [
+   -0.0633,
+   1.11579,
+   0.08584,
+   -0.02705,
+   1.15925,
+   0.1341
+  ]
+ },
+ {
+  "name": "Pancreas",
+  "system": "Digestive",
+  "region": "Abdomen",
+  "keys": [
+   "visceral.pancreas"
+  ],
+  "role": "Sends digestive enzymes to the duodenum and hormones into blood.",
+  "tip": "Its head rests in the duodenal curve. The tail approaches the spleen.",
+  "id": "pancreas",
+  "scene": "body",
+  "bounds": [
+   -0.04547,
+   1.07951,
+   0.04859,
+   0.07268,
+   1.15325,
+   0.10194
+  ]
+ },
+ {
+  "name": "Small intestine",
+  "system": "Digestive",
+  "region": "Abdomen",
+  "keys": [
+   "hra.small"
+  ],
+  "role": "Absorbs most nutrients after chemical digestion.",
+  "tip": "Trace the duodenum, jejunum and ileum in sequence.",
+  "id": "small-intestine",
+  "scene": "bowel",
+  "bounds": [
+   -0.06153,
+   0.09964,
+   0.00197,
+   0.12605,
+   0.3652,
+   0.12454
+  ]
+ },
+ {
+  "name": "Large intestine",
+  "system": "Digestive",
+  "region": "Abdomen",
+  "keys": [
+   "hra.large"
+  ],
+  "role": "Absorbs remaining water and compacts waste.",
+  "tip": "Follow the outer frame from the cecum through the colon to the rectum.",
+  "id": "large-intestine",
+  "scene": "bowel",
+  "bounds": [
+   -0.11625,
+   -0.03862,
+   -0.08606,
+   0.1427,
+   0.41147,
+   0.13898
+  ]
+ },
+ {
+  "name": "Appendix",
+  "system": "Digestive",
+  "region": "Abdomen",
+  "keys": [
+   "hra.appendix"
+  ],
+  "role": "Contains lymphoid tissue associated with gut immunity.",
+  "tip": "A narrow blind tube attached to the cecum.",
+  "id": "appendix",
+  "scene": "bowel",
+  "bounds": [
+   -0.06499999761581421,
+   0.11508999764919281,
+   0.01623000018298626,
+   -0.004480000119656324,
+   0.13695000112056732,
+   0.03596999868750572
+  ]
+ },
+ {
+  "name": "Left kidney",
+  "system": "Urinary",
+  "region": "Abdomen",
+  "keys": [
+   "visceral.kidney_l"
+  ],
+  "role": "Filters blood to form urine on the left side of the posterior abdomen.",
+  "tip": "Usually sits a little higher than its partner.",
+  "id": "left-kidney",
+  "scene": "body",
+  "bounds": [
+   0.03428,
+   1.0752,
+   -0.00769,
+   0.09544,
+   1.16364,
+   0.05729
+  ]
+ },
+ {
+  "name": "Right kidney",
+  "system": "Urinary",
+  "region": "Abdomen",
+  "keys": [
+   "visceral.kidney_r"
+  ],
+  "role": "Filters blood to form urine beneath the liver.",
+  "tip": "The liver usually leaves this kidney slightly lower than its partner.",
+  "id": "right-kidney",
+  "scene": "body",
+  "bounds": [
+   -0.09315,
+   1.05429,
+   -0.00603,
+   -0.03867,
+   1.14713,
+   0.05471
+  ]
+ },
+ {
+  "name": "Ureters",
+  "system": "Urinary",
+  "region": "Abdomen",
+  "keys": [
+   "visceral.ureter_l",
+   "visceral.ureter_r"
+  ],
+  "role": "Carry urine from the renal pelves to the bladder.",
+  "tip": "Two long thin tubes descend along the posterior abdomen.",
+  "id": "ureters",
+  "scene": "body",
+  "bounds": [
+   -0.0526,
+   0.8699,
+   0.018,
+   0.05297,
+   1.11123,
+   0.07514
+  ]
+ },
+ {
+  "name": "Urinary bladder",
+  "system": "Urinary",
+  "region": "Pelvis",
+  "keys": [
+   "visceral.urinary_bladder"
+  ],
+  "role": "Stores urine until voiding.",
+  "tip": "A muscular reservoir behind the pubic symphysis.",
+  "id": "urinary-bladder",
+  "scene": "body",
+  "bounds": [
+   -0.03684,
+   0.8297,
+   0.01222,
+   0.03761,
+   0.88097,
+   0.09544
+  ]
+ },
+ {
+  "name": "Urethra",
+  "system": "Urinary",
+  "region": "Pelvis",
+  "keys": [
+   "visceral.urethra"
+  ],
+  "role": "Conducts urine from the bladder to the exterior.",
+  "tip": "This model shows the male course through the prostate.",
+  "id": "urethra",
+  "scene": "body",
+  "bounds": [
+   -0.0018,
+   0.7453,
+   0.03573,
+   0.0018,
+   0.83114,
+   0.14148
+  ]
+ },
+ {
+  "name": "Pituitary gland",
+  "system": "Endocrine",
+  "region": "Head & neck",
+  "keys": [
+   "visceral.hypophysis"
+  ],
+  "role": "Releases hormones involved in growth, reproduction and water balance.",
+  "tip": "Sits beneath the hypothalamus in a hollow of the sphenoid.",
+  "id": "pituitary-gland",
+  "scene": "body",
+  "bounds": [
+   -0.00596,
+   1.59556,
+   0.066,
+   0.00595,
+   1.60812,
+   0.07516
+  ]
+ },
+ {
+  "name": "Pineal gland",
+  "system": "Endocrine",
+  "region": "Head & neck",
+  "keys": [
+   "visceral.pineal_gland"
+  ],
+  "role": "Secretes melatonin in relation to the light–dark cycle.",
+  "tip": "A small midline structure behind the third ventricle.",
+  "id": "pineal-gland",
+  "scene": "body",
+  "bounds": [
+   -0.00318,
+   1.61266,
+   0.0253,
+   0.00317,
+   1.62009,
+   0.03636
+  ]
+ },
+ {
+  "name": "Thyroid gland",
+  "system": "Endocrine",
+  "region": "Head & neck",
+  "keys": [
+   "visceral.thyroid_gland"
+  ],
+  "role": "Produces hormones that regulate metabolic activity.",
+  "tip": "Two lobes joined across the front of the upper trachea.",
+  "id": "thyroid-gland",
+  "scene": "body",
+  "bounds": [
+   -0.02431,
+   1.45504,
+   0.04917,
+   0.02431,
+   1.48906,
+   0.09068
+  ]
+ },
+ {
+  "name": "Parathyroid glands",
+  "system": "Endocrine",
+  "region": "Head & neck",
+  "keys": [
+   "visceral.parathyroid_glands"
+  ],
+  "role": "Release parathyroid hormone to raise blood calcium.",
+  "tip": "Small glands usually found against the back of the thyroid.",
+  "id": "parathyroid-glands",
+  "scene": "body",
+  "bounds": [
+   -0.01832,
+   1.45922,
+   0.04926,
+   0.01831,
+   1.48204,
+   0.05434
+  ]
+ },
+ {
+  "name": "Adrenal glands",
+  "system": "Endocrine",
+  "region": "Abdomen",
+  "keys": [
+   "visceral.suprarenal_gland_l",
+   "visceral.suprarenal_gland_r"
+  ],
+  "role": "Release steroid hormones from the cortex and catecholamines from the medulla.",
+  "tip": "Each caps the upper part of a kidney.",
+  "id": "adrenal-glands",
+  "scene": "body",
+  "bounds": [
+   -0.06252,
+   1.12073,
+   0.0187,
+   0.07544,
+   1.18337,
+   0.05781
+  ]
+ },
+ {
+  "name": "Thymus",
+  "system": "Lymphatic",
+  "region": "Chest",
+  "keys": [
+   "lymphoid.left_lobe_of_thymus",
+   "lymphoid.right_lobe_of_thymus"
+  ],
+  "role": "Supports maturation of T lymphocytes.",
+  "tip": "Located behind the sternum above the heart, especially prominent in childhood.",
+  "id": "thymus",
+  "scene": "body",
+  "bounds": [
+   -0.00697,
+   1.3109,
+   0.08796,
+   0.04279,
+   1.3725,
+   0.12142
+  ]
+ },
+ {
+  "name": "Spleen",
+  "system": "Lymphatic",
+  "region": "Abdomen",
+  "keys": [
+   "lymphoid.spleen"
+  ],
+  "role": "Filters blood and removes aging red blood cells.",
+  "tip": "Lies beside the stomach under the left lower ribs.",
+  "id": "spleen",
+  "scene": "body",
+  "bounds": [
+   0.05563,
+   1.12677,
+   0.00176,
+   0.11387,
+   1.197,
+   0.09683
+  ]
+ },
+ {
+  "name": "Palatine tonsils",
+  "system": "Lymphatic",
+  "region": "Head & neck",
+  "keys": [
+   "lymphoid.palatine_tonsil_l",
+   "lymphoid.palatine_tonsil_r"
+  ],
+  "role": "Sample material entering the throat through the mouth.",
+  "tip": "Paired lymphoid masses on the sides of the oropharynx.",
+  "id": "palatine-tonsils",
+  "scene": "body",
+  "bounds": [
+   -0.03153,
+   1.55077,
+   0.0784,
+   0.03153,
+   1.56066,
+   0.08811
+  ]
+ },
+ {
+  "name": "Axillary lymph nodes",
+  "system": "Lymphatic",
+  "region": "Upper limb",
+  "keys": [
+   "lymphoid.axillary_nodes"
+  ],
+  "role": "Filter lymph from the upper limb and much of the breast.",
+  "tip": "Clusters in each armpit.",
+  "id": "axillary-lymph-nodes",
+  "scene": "body",
+  "bounds": [
+   -0.17392,
+   1.30377,
+   0.01537,
+   0.17392,
+   1.37465,
+   0.09413
+  ]
+ },
+ {
+  "name": "Brain",
+  "system": "Nervous",
+  "region": "Head & neck",
+  "keys": [
+   "nervous.brain"
+  ],
+  "role": "Integrates sensory information, movement, thought and automatic functions.",
+  "tip": "Identify the paired cerebral hemispheres, folded cerebellum and brainstem.",
+  "id": "brain",
+  "scene": "body",
+  "bounds": [
+   -0.06878,
+   1.53909,
+   -0.04572,
+   0.06878,
+   1.69984,
+   0.13527
+  ]
+ },
+ {
+  "name": "Spinal cord",
+  "system": "Nervous",
+  "region": "Back",
+  "keys": [
+   "nervous.spinal_cord"
+  ],
+  "role": "Relays signals between brain and body and coordinates spinal reflexes.",
+  "tip": "Runs inside the vertebral canal and ends above the bottom of the spine.",
+  "id": "spinal-cord",
+  "scene": "body",
+  "bounds": [
+   -0.00788,
+   1.05512,
+   -0.0237,
+   0.00722,
+   1.56731,
+   0.03622
+  ]
+ },
+ {
+  "name": "Vagus nerves",
+  "system": "Nervous",
+  "region": "Head & neck",
+  "keys": [
+   "nervous.vagus_nerve_x_l",
+   "nervous.vagus_nerve_x_r"
+  ],
+  "role": "Carry sensory and parasympathetic signals between brainstem and viscera.",
+  "tip": "Cranial nerve X travels through the neck into the chest and abdomen.",
+  "id": "vagus-nerves",
+  "scene": "body",
+  "bounds": [
+   -0.02896,
+   1.10531,
+   0.0079,
+   0.06982,
+   1.57622,
+   0.09641
+  ]
+ },
+ {
+  "name": "Sciatic nerves",
+  "system": "Nervous",
+  "region": "Lower limb",
+  "keys": [
+   "nervous.sciatic_nerve_l",
+   "nervous.sciatic_nerve_r"
+  ],
+  "role": "Carry motor and sensory fibers toward the posterior thigh and lower leg.",
+  "tip": "Large nerves descending beneath the gluteal muscles.",
+  "id": "sciatic-nerves",
+  "scene": "body",
+  "bounds": [
+   -0.07979,
+   0.54014,
+   -0.01809,
+   0.07979,
+   0.97853,
+   0.03744
+  ]
+ },
+ {
+  "name": "Median nerves",
+  "system": "Nervous",
+  "region": "Upper limb",
+  "keys": [
+   "nervous.median_nerve_l",
+   "nervous.median_nerve_r"
+  ],
+  "role": "Supply many forearm flexors and carry sensation from the thumb side of the palm.",
+  "tip": "Pass through the carpal tunnel.",
+  "id": "median-nerves",
+  "scene": "body",
+  "bounds": [
+   -0.26397,
+   0.83626,
+   0.02674,
+   0.26397,
+   1.39044,
+   0.0885
+  ]
+ },
+ {
+  "name": "Radial nerves",
+  "system": "Nervous",
+  "region": "Upper limb",
+  "keys": [
+   "nervous.radial_nerve_l",
+   "nervous.radial_nerve_r"
+  ],
+  "role": "Supply muscles that extend the elbow, wrist and fingers.",
+  "tip": "Wind around the posterior humerus.",
+  "id": "radial-nerves",
+  "scene": "body",
+  "bounds": [
+   -0.24423,
+   1.09196,
+   0.00592,
+   0.24418,
+   1.38009,
+   0.03771
+  ]
+ },
+ {
+  "name": "Ulnar nerves",
+  "system": "Nervous",
+  "region": "Upper limb",
+  "keys": [
+   "nervous.ulnar_nerve_l",
+   "nervous.ulnar_nerve_r"
+  ],
+  "role": "Supply many intrinsic hand muscles and sensation from the little finger.",
+  "tip": "Pass behind the medial epicondyle at the elbow.",
+  "id": "ulnar-nerves",
+  "scene": "body",
+  "bounds": [
+   -0.23734,
+   0.88333,
+   0.00897,
+   0.23734,
+   1.40024,
+   0.07309
+  ]
+ },
+ {
+  "name": "Eyes",
+  "system": "Sensory",
+  "region": "Head & neck",
+  "keys": [
+   "nervous.sclera_l",
+   "nervous.sclera_r",
+   "nervous.cornea_l",
+   "nervous.cornea_r",
+   "nervous.iris_l",
+   "nervous.iris_r",
+   "nervous.lens_l",
+   "nervous.lens_r",
+   "nervous.retina_l",
+   "nervous.retina_r"
+  ],
+  "role": "Focus light on the retina for visual processing.",
+  "tip": "The cornea and lens bend light. The retina contains photoreceptors.",
+  "id": "eyes",
+  "scene": "body",
+  "bounds": [
+   -0.0437,
+   1.57793,
+   0.10456,
+   0.04368,
+   1.60427,
+   0.13184
+  ]
+ },
+ {
+  "name": "Optic nerves",
+  "system": "Sensory",
+  "region": "Head & neck",
+  "keys": [
+   "nervous.optic_nerve_ii_l",
+   "nervous.optic_nerve_ii_r"
+  ],
+  "role": "Transmit visual information from the retinas toward the brain.",
+  "tip": "The paired nerves meet at the optic chiasm.",
+  "id": "optic-nerves",
+  "scene": "body",
+  "bounds": [
+   -0.0305,
+   1.59318,
+   0.07261,
+   0.0305,
+   1.60991,
+   0.11511
+  ]
+ },
+ {
+  "name": "Tympanic membranes",
+  "system": "Sensory",
+  "region": "Head & neck",
+  "keys": [
+   "nervous.tympanic_membrane_l",
+   "nervous.tympanic_membrane_r"
+  ],
+  "role": "Convert air pressure waves into vibrations of the middle ear bones.",
+  "tip": "A thin boundary between ear canal and middle ear.",
+  "id": "tympanic-membranes",
+  "scene": "body",
+  "bounds": [
+   -0.05066,
+   1.57352,
+   0.04382,
+   0.05066,
+   1.58371,
+   0.05413
+  ]
+ },
+ {
+  "name": "Uterus",
+  "system": "Reproductive",
+  "region": "Pelvis",
+  "keys": [
+   "hra.uterus"
+  ],
+  "role": "Supports implantation and development during pregnancy.",
+  "tip": "A muscular organ between the uterine tubes and the cervix.",
+  "id": "uterus",
+  "scene": "pelvic",
+  "bounds": [
+   -0.03974,
+   0.00266,
+   -0.09073,
+   0.01271,
+   0.0532,
+   -0.0276
+  ]
+ },
+ {
+  "name": "Ovaries",
+  "system": "Reproductive",
+  "region": "Pelvis",
+  "keys": [
+   "hra.ovary"
+  ],
+  "role": "Develop and release oocytes and secrete ovarian hormones.",
+  "tip": "Paired structures near the fringed ends of the uterine tubes.",
+  "id": "ovaries",
+  "scene": "pelvic",
+  "bounds": [
+   -0.07671999931335449,
+   0.048909999430179596,
+   -0.0508200004696846,
+   0.05048999935388565,
+   0.07292000204324722,
+   -0.04019000008702278
+  ]
+ },
+ {
+  "name": "Uterine tubes",
+  "system": "Reproductive",
+  "region": "Pelvis",
+  "keys": [
+   "hra.tube"
+  ],
+  "role": "Transport an oocyte toward the uterus and are the usual site of fertilization.",
+  "tip": "The infundibulum has fimbriae near the ovary.",
+  "id": "uterine-tubes",
+  "scene": "pelvic",
+  "bounds": [
+   -0.07373,
+   0.03989,
+   -0.05802,
+   0.0507,
+   0.08542,
+   -0.03349
+  ]
+ },
+ {
+  "name": "Testes",
+  "system": "Reproductive",
+  "region": "Pelvis",
+  "keys": [
+   "visceral.testis_l",
+   "visceral.testis_r"
+  ],
+  "role": "Produce sperm and testosterone.",
+  "tip": "Paired gonads with epididymides along their posterior surfaces.",
+  "id": "testes",
+  "scene": "body",
+  "bounds": [
+   -0.03122,
+   0.72704,
+   0.09849,
+   0.03122,
+   0.75647,
+   0.12124
+  ]
+ },
+ {
+  "name": "Epididymides",
+  "system": "Reproductive",
+  "region": "Pelvis",
+  "keys": [
+   "visceral.epididymis_l",
+   "visceral.epididymis_r"
+  ],
+  "role": "Support sperm maturation and storage.",
+  "tip": "A coiled duct along each testis continues into the ductus deferens.",
+  "id": "epididymides",
+  "scene": "body",
+  "bounds": [
+   -0.02585,
+   0.73792,
+   0.09786,
+   0.02585,
+   0.76264,
+   0.11698
+  ]
+ },
+ {
+  "name": "Ductus deferentes",
+  "system": "Reproductive",
+  "region": "Pelvis",
+  "keys": [
+   "visceral.ductus_deferens_l",
+   "visceral.ductus_deferens_r"
+  ],
+  "role": "Transport sperm from the epididymides toward the ejaculatory ducts.",
+  "tip": "Paired ducts rise into the pelvis before turning behind the bladder.",
+  "id": "ductus-deferentes",
+  "scene": "body",
+  "bounds": [
+   -0.05615,
+   0.73348,
+   0.0199,
+   0.05614,
+   0.89246,
+   0.11095
+  ]
+ },
+ {
+  "name": "Prostate",
+  "system": "Reproductive",
+  "region": "Pelvis",
+  "keys": [
+   "visceral.prostate"
+  ],
+  "role": "Adds prostatic fluid to semen.",
+  "tip": "Surrounds the urethra just below the bladder.",
+  "id": "prostate",
+  "scene": "body",
+  "bounds": [
+   -0.01792,
+   0.80939,
+   0.02202,
+   0.0178,
+   0.83281,
+   0.05476
+  ]
+ },
+ {
+  "name": "Seminal vesicles",
+  "system": "Reproductive",
+  "region": "Pelvis",
+  "keys": [
+   "visceral.seminal_gland_l",
+   "visceral.seminal_gland_r"
+  ],
+  "role": "Produce a fructose-rich component of semen.",
+  "tip": "Paired glands behind the bladder and above the prostate.",
+  "id": "seminal-vesicles",
+  "scene": "body",
+  "bounds": [
+   -0.03595,
+   0.82864,
+   0.00918,
+   0.03596,
+   0.85922,
+   0.03015
+  ]
+ },
+ {
+  "name": "Penis",
+  "system": "Reproductive",
+  "region": "Pelvis",
+  "keys": [
+   "visceral.penis"
+  ],
+  "role": "Provides an outlet for urine and semen.",
+  "tip": "The reference geometry shows the erectile bodies and glans.",
+  "id": "penis",
+  "scene": "body",
+  "bounds": [
+   -0.03254,
+   0.74478,
+   0.01922,
+   0.03276,
+   0.8287,
+   0.16014
+  ]
+ },
+ {
+  "name": "Skin",
+  "system": "Integumentary",
+  "region": "Whole body",
+  "keys": [
+   "regions"
+  ],
+  "role": "Forms a protective barrier, senses touch and helps control temperature.",
+  "tip": "The model represents external body regions. Histological layers require a sectional view.",
+  "id": "skin",
+  "scene": "body",
+  "bounds": [
+   -0.34029,
+   0.0,
+   -0.09461,
+   0.34,
+   1.74313,
+   0.19937
+  ]
+ },
+ {
+  "name": "Left inner ear",
+  "system": "Sensory",
+  "region": "Head & neck",
+  "keys": [
+   "nervous.cochlea_l",
+   "nervous.semicircular_canals_l",
+   "nervous.vestibule_l"
+  ],
+  "role": "Supports hearing and balance on the left side of the head.",
+  "tip": "The cochlea curls in front of the vestibule. The model shows the fluid spaces and canals.",
+  "id": "left-inner-ear",
+  "scene": "body",
+  "bounds": [
+   0.03484,
+   1.57575,
+   0.0394,
+   0.0451,
+   1.59021,
+   0.05817
+  ]
+ },
+ {
+  "name": "Right inner ear",
+  "system": "Sensory",
+  "region": "Head & neck",
+  "keys": [
+   "nervous.cochlea_r",
+   "nervous.semicircular_canals_r",
+   "nervous.vestibule_r"
+  ],
+  "role": "Supports hearing and balance on the right side of the head.",
+  "tip": "The semicircular canals form three curved loops behind the vestibule.",
+  "id": "right-inner-ear",
+  "scene": "body",
+  "bounds": [
+   -0.04512,
+   1.57574,
+   0.03943,
+   -0.03487,
+   1.59021,
+   0.05817
+  ]
+ },
+ {
+  "name": "Masseter",
+  "system": "Muscular",
+  "region": "Head & neck",
+  "keys": [
+   "muscular.deep_part_of_masseter_l",
+   "muscular.deep_part_of_masseter_r",
+   "muscular.superficial_part_of_masseter_l",
+   "muscular.superficial_part_of_masseter_r"
+  ],
+  "role": "Elevates the jaw to close the mouth.",
+  "tip": "Zygomatic arch → Mandibular ramus and angle",
+  "origin": "Zygomatic arch",
+  "insertion": "Mandibular ramus and angle",
+  "nerve": "Masseteric branch of V3",
+  "id": "masseter",
+  "scene": "body",
+  "bounds": [
+   -0.0627,
+   1.51258,
+   0.06321,
+   0.0627,
+   1.57927,
+   0.11039
+  ]
+ },
+ {
+  "name": "Temporalis",
+  "system": "Muscular",
+  "region": "Head & neck",
+  "keys": [
+   "muscular.temporalis_muscle_l",
+   "muscular.temporalis_muscle_r"
+  ],
+  "role": "Elevates and retracts the jaw.",
+  "tip": "Temporal fossa and fascia → Coronoid process of mandible",
+  "origin": "Temporal fossa and fascia",
+  "insertion": "Coronoid process of mandible",
+  "nerve": "Deep temporal nerves (V3)",
+  "id": "temporalis",
+  "scene": "body",
+  "bounds": [
+   -0.07684,
+   1.54637,
+   0.00313,
+   0.07678,
+   1.66219,
+   0.11709
+  ]
+ },
+ {
+  "name": "Orbicularis oculi",
+  "system": "Muscular",
+  "region": "Head & neck",
+  "keys": [
+   "muscular.orbital_part_of_orbicularis_oculi_l",
+   "muscular.orbital_part_of_orbicularis_oculi_r",
+   "muscular.palpebral_part_of_orbicularis_oculi_l",
+   "muscular.palpebral_part_of_orbicularis_oculi_r"
+  ],
+  "role": "Closes the eyelids.",
+  "tip": "Medial orbital margin and palpebral ligament → Eyelids and skin around orbit",
+  "origin": "Medial orbital margin and palpebral ligament",
+  "insertion": "Eyelids and skin around orbit",
+  "nerve": "Facial nerve",
+  "id": "orbicularis-oculi",
+  "scene": "body",
+  "bounds": [
+   -0.05337,
+   1.5678,
+   0.10923,
+   0.05337,
+   1.61744,
+   0.14058
+  ]
+ },
+ {
+  "name": "Orbicularis oris",
+  "system": "Muscular",
+  "region": "Head & neck",
+  "keys": [
+   "muscular.orbicularis_oris_muscle_l",
+   "muscular.orbicularis_oris_muscle_r"
+  ],
+  "role": "Closes and protrudes the lips.",
+  "tip": "Perioral muscles and adjacent maxilla and mandible → Skin and mucosa of lips",
+  "origin": "Perioral muscles and adjacent maxilla and mandible",
+  "insertion": "Skin and mucosa of lips",
+  "nerve": "Facial nerve",
+  "id": "orbicularis-oris",
+  "scene": "body",
+  "bounds": [
+   -0.03214,
+   1.50907,
+   0.12123,
+   0.03214,
+   1.55446,
+   0.14883
+  ]
+ },
+ {
+  "name": "Zygomaticus major",
+  "system": "Muscular",
+  "region": "Head & neck",
+  "keys": [
+   "muscular.zygomaticus_major_muscle_l",
+   "muscular.zygomaticus_major_muscle_r"
+  ],
+  "role": "Raises the corner of the mouth during smiling.",
+  "tip": "Zygomatic bone → Angle of mouth",
+  "origin": "Zygomatic bone",
+  "insertion": "Angle of mouth",
+  "nerve": "Facial nerve",
+  "id": "zygomaticus-major",
+  "scene": "body",
+  "bounds": [
+   -0.05541,
+   1.52471,
+   0.10406,
+   0.05541,
+   1.57919,
+   0.12971
+  ]
+ },
+ {
+  "name": "Sternocleidomastoid",
+  "system": "Muscular",
+  "region": "Head & neck",
+  "keys": [
+   "muscular.sternocleidomastoid_muscle_l",
+   "muscular.sternocleidomastoid_muscle_r"
+  ],
+  "role": "Turns the face toward the opposite side and tilts the head to its own side.",
+  "tip": "Sternum and medial clavicle → Mastoid process and superior nuchal line",
+  "origin": "Sternum and medial clavicle",
+  "insertion": "Mastoid process and superior nuchal line",
+  "nerve": "Accessory nerve",
+  "id": "sternocleidomastoid",
+  "scene": "body",
+  "bounds": [
+   -0.06118,
+   1.3821,
+   0.0045,
+   0.06143,
+   1.57534,
+   0.11804
+  ]
+ },
+ {
+  "name": "Trapezius",
+  "system": "Muscular",
+  "region": "Back",
+  "keys": [
+   "muscular.ascending_part_of_trapezius_muscle_l",
+   "muscular.ascending_part_of_trapezius_muscle_r",
+   "muscular.descending_part_of_trapezius_muscle_l",
+   "muscular.descending_part_of_trapezius_muscle_r",
+   "muscular.transverse_part_of_trapezius_muscle_l",
+   "muscular.transverse_part_of_trapezius_muscle_r"
+  ],
+  "role": "Elevates, retracts and depresses the scapula through different fibers.",
+  "tip": "Occiput, nuchal ligament and C7–T12 spines → Lateral clavicle, acromion and scapular spine",
+  "origin": "Occiput, nuchal ligament and C7–T12 spines",
+  "insertion": "Lateral clavicle, acromion and scapular spine",
+  "nerve": "Accessory nerve",
+  "id": "trapezius",
+  "scene": "body",
+  "bounds": [
+   -0.1672,
+   1.12076,
+   -0.07709,
+   0.1672,
+   1.57512,
+   0.05313
+  ]
+ },
+ {
+  "name": "Levator scapulae",
+  "system": "Muscular",
+  "region": "Back",
+  "keys": [
+   "muscular.levator_scapulae_l",
+   "muscular.levator_scapulae_r"
+  ],
+  "role": "Raises the medial border of the scapula.",
+  "tip": "C1–C4 transverse processes → Superior medial scapula",
+  "origin": "C1–C4 transverse processes",
+  "insertion": "Superior medial scapula",
+  "nerve": "Dorsal scapular nerve and cervical branches",
+  "id": "levator-scapulae",
+  "scene": "body",
+  "bounds": [
+   -0.08669,
+   1.38699,
+   -0.04161,
+   0.08669,
+   1.53981,
+   0.04426
+  ]
+ },
+ {
+  "name": "Rhomboid major",
+  "system": "Muscular",
+  "region": "Back",
+  "keys": [
+   "muscular.rhomboid_major_muscle_l",
+   "muscular.rhomboid_major_muscle_r"
+  ],
+  "role": "Retracts the scapula and rotates its socket downward.",
+  "tip": "T2–T5 spinous processes → Medial scapular border below spine",
+  "origin": "T2–T5 spinous processes",
+  "insertion": "Medial scapular border below spine",
+  "nerve": "Dorsal scapular nerve",
+  "id": "rhomboid-major",
+  "scene": "body",
+  "bounds": [
+   -0.08747,
+   1.26,
+   -0.05971,
+   0.08747,
+   1.43969,
+   -0.02871
+  ]
+ },
+ {
+  "name": "Rhomboid minor",
+  "system": "Muscular",
+  "region": "Back",
+  "keys": [
+   "muscular.rhomboid_minor_muscle_l",
+   "muscular.rhomboid_minor_muscle_r"
+  ],
+  "role": "Draws the scapula toward the spine near the root of its ridge.",
+  "tip": "Nuchal ligament and C7–T1 spines → Root of scapular spine",
+  "origin": "Nuchal ligament and C7–T1 spines",
+  "insertion": "Root of scapular spine",
+  "nerve": "Dorsal scapular nerve",
+  "id": "rhomboid-minor",
+  "scene": "body",
+  "bounds": [
+   -0.06426,
+   1.3602,
+   -0.0487,
+   0.06426,
+   1.46111,
+   -0.01405
+  ]
+ },
+ {
+  "name": "Latissimus dorsi",
+  "system": "Muscular",
+  "region": "Back",
+  "keys": [
+   "muscular.latissimus_dorsi_muscle_l",
+   "muscular.latissimus_dorsi_muscle_r"
+  ],
+  "role": "Extends, adducts and internally rotates the arm during pulling.",
+  "tip": "Lower thoracic spines, thoracolumbar fascia, iliac crest and lower ribs → Floor of intertubercular groove of humerus",
+  "origin": "Lower thoracic spines, thoracolumbar fascia, iliac crest and lower ribs",
+  "insertion": "Floor of intertubercular groove of humerus",
+  "nerve": "Thoracodorsal nerve",
+  "id": "latissimus-dorsi",
+  "scene": "body",
+  "bounds": [
+   -0.18494,
+   0.93118,
+   -0.0666,
+   0.18469,
+   1.34276,
+   0.03541
+  ]
+ },
+ {
+  "name": "Pectoralis major",
+  "system": "Muscular",
+  "region": "Chest",
+  "keys": [
+   "muscular.abdominal_part_of_pectoralis_major_muscle_l",
+   "muscular.abdominal_part_of_pectoralis_major_muscle_r",
+   "muscular.clavicular_head_of_pectoralis_major_muscle_l",
+   "muscular.clavicular_head_of_pectoralis_major_muscle_r",
+   "muscular.sternocostal_head_of_pectoralis_major_muscle_l",
+   "muscular.sternocostal_head_of_pectoralis_major_muscle_r"
+  ],
+  "role": "Adducts and internally rotates the arm across the chest.",
+  "tip": "Medial clavicle, sternum, costal cartilages and abdominal aponeurosis → Lateral lip of intertubercular groove",
+  "origin": "Medial clavicle, sternum, costal cartilages and abdominal aponeurosis",
+  "insertion": "Lateral lip of intertubercular groove",
+  "nerve": "Medial and lateral pectoral nerves",
+  "id": "pectoralis-major",
+  "scene": "body",
+  "bounds": [
+   -0.19947,
+   1.17222,
+   0.03692,
+   0.19947,
+   1.40969,
+   0.18001
+  ]
+ },
+ {
+  "name": "Pectoralis minor",
+  "system": "Muscular",
+  "region": "Chest",
+  "keys": [
+   "muscular.pectoralis_minor_muscle_l",
+   "muscular.pectoralis_minor_muscle_r"
+  ],
+  "role": "Draws the scapula forward and down from beneath the larger chest muscle.",
+  "tip": "Ribs 3–5 → Coracoid process",
+  "origin": "Ribs 3–5",
+  "insertion": "Coracoid process",
+  "nerve": "Medial pectoral nerve",
+  "id": "pectoralis-minor",
+  "scene": "body",
+  "bounds": [
+   -0.13533,
+   1.26177,
+   0.03491,
+   0.13533,
+   1.40074,
+   0.13002
+  ]
+ },
+ {
+  "name": "Serratus anterior",
+  "system": "Muscular",
+  "region": "Chest",
+  "keys": [
+   "muscular.serratus_anterior_muscle_l",
+   "muscular.serratus_anterior_muscle_r"
+  ],
+  "role": "Protracts the scapula and holds it against the rib cage.",
+  "tip": "Upper eight or nine ribs → Anterior surface of medial scapular border",
+  "origin": "Upper eight or nine ribs",
+  "insertion": "Anterior surface of medial scapular border",
+  "nerve": "Long thoracic nerve",
+  "id": "serratus-anterior",
+  "scene": "body",
+  "bounds": [
+   -0.14838,
+   1.14851,
+   -0.05649,
+   0.14808,
+   1.42328,
+   0.11542
+  ]
+ },
+ {
+  "name": "Diaphragm",
+  "system": "Muscular",
+  "region": "Chest",
+  "keys": [
+   "muscular.diaphragm"
+  ],
+  "role": "Descends during inspiration to increase thoracic volume.",
+  "tip": "Xiphoid, lower ribs and lumbar crura → Central tendon",
+  "origin": "Xiphoid, lower ribs and lumbar crura",
+  "insertion": "Central tendon",
+  "nerve": "Phrenic nerves",
+  "id": "diaphragm",
+  "scene": "body",
+  "bounds": [
+   -0.12575,
+   1.04264,
+   -0.01338,
+   0.12493,
+   1.26249,
+   0.15465
+  ]
+ },
+ {
+  "name": "Rectus abdominis",
+  "system": "Muscular",
+  "region": "Abdomen",
+  "keys": [
+   "muscular.rectus_abdominis_muscle_l",
+   "muscular.rectus_abdominis_muscle_r"
+  ],
+  "role": "Flexes the trunk and compresses the abdomen.",
+  "tip": "Pubic crest and symphysis → Xiphoid and costal cartilages 5–7",
+  "origin": "Pubic crest and symphysis",
+  "insertion": "Xiphoid and costal cartilages 5–7",
+  "nerve": "Thoracoabdominal and subcostal nerves",
+  "id": "rectus-abdominis",
+  "scene": "body",
+  "bounds": [
+   -0.08175,
+   0.8509,
+   0.09878,
+   0.08142,
+   1.2586,
+   0.17374
+  ]
+ },
+ {
+  "name": "External abdominal oblique",
+  "system": "Muscular",
+  "region": "Abdomen",
+  "keys": [
+   "muscular.external_abdominal_oblique_muscle_l",
+   "muscular.external_abdominal_oblique_muscle_r"
+  ],
+  "role": "Rotates the trunk to the opposite side.",
+  "tip": "Lower eight ribs → Linea alba, pubis and anterior iliac crest",
+  "origin": "Lower eight ribs",
+  "insertion": "Linea alba, pubis and anterior iliac crest",
+  "nerve": "Thoracoabdominal and subcostal nerves",
+  "id": "external-abdominal-oblique",
+  "scene": "body",
+  "bounds": [
+   -0.13818,
+   0.86185,
+   0.00185,
+   0.13317,
+   1.28065,
+   0.17742
+  ]
+ },
+ {
+  "name": "Internal abdominal oblique",
+  "system": "Muscular",
+  "region": "Abdomen",
+  "keys": [
+   "muscular.internal_abdominal_oblique_muscle_l",
+   "muscular.internal_abdominal_oblique_muscle_r"
+  ],
+  "role": "Rotates the trunk toward the same side.",
+  "tip": "Thoracolumbar fascia, iliac crest and inguinal ligament → Lower ribs, linea alba and pubis",
+  "origin": "Thoracolumbar fascia, iliac crest and inguinal ligament",
+  "insertion": "Lower ribs, linea alba and pubis",
+  "nerve": "Lower thoracic nerves and L1 branches",
+  "id": "internal-abdominal-oblique",
+  "scene": "body",
+  "bounds": [
+   -0.12696,
+   0.84993,
+   0.00087,
+   0.12704,
+   1.2418,
+   0.17623
+  ]
+ },
+ {
+  "name": "Transversus abdominis",
+  "system": "Muscular",
+  "region": "Abdomen",
+  "keys": [
+   "muscular.transversus_abdominis_muscle_l",
+   "muscular.transversus_abdominis_muscle_r"
+  ],
+  "role": "Compresses the abdomen with horizontal fibers.",
+  "tip": "Lower costal cartilages, thoracolumbar fascia, iliac crest and inguinal ligament → Linea alba and pubis",
+  "origin": "Lower costal cartilages, thoracolumbar fascia, iliac crest and inguinal ligament",
+  "insertion": "Linea alba and pubis",
+  "nerve": "Lower thoracic nerves and L1 branches",
+  "id": "transversus-abdominis",
+  "scene": "body",
+  "bounds": [
+   -0.13281,
+   0.84145,
+   -0.00936,
+   0.13349,
+   1.26278,
+   0.15768
+  ]
+ },
+ {
+  "name": "Quadratus lumborum",
+  "system": "Muscular",
+  "region": "Back",
+  "keys": [
+   "muscular.quadratus_lumborum_muscle_l",
+   "muscular.quadratus_lumborum_muscle_r"
+  ],
+  "role": "Side-bends the trunk and stabilizes the twelfth rib.",
+  "tip": "Iliac crest and iliolumbar ligament → Twelfth rib and lumbar transverse processes",
+  "origin": "Iliac crest and iliolumbar ligament",
+  "insertion": "Twelfth rib and lumbar transverse processes",
+  "nerve": "T12–L4 anterior rami",
+  "id": "quadratus-lumborum",
+  "scene": "body",
+  "bounds": [
+   -0.06913,
+   0.94079,
+   -0.02017,
+   0.06906,
+   1.14727,
+   0.0251
+  ]
+ },
+ {
+  "name": "Deltoid",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.acromial_part_of_deltoid_muscle_l",
+   "muscular.acromial_part_of_deltoid_muscle_r",
+   "muscular.clavicular_part_of_deltoid_muscle_l",
+   "muscular.clavicular_part_of_deltoid_muscle_r",
+   "muscular.scapular_spinal_part_of_deltoid_muscle_l",
+   "muscular.scapular_spinal_part_of_deltoid_muscle_r"
+  ],
+  "role": "Raises the arm out to the side, especially through the middle range.",
+  "tip": "Lateral clavicle, acromion and scapular spine → Deltoid tuberosity",
+  "origin": "Lateral clavicle, acromion and scapular spine",
+  "insertion": "Deltoid tuberosity",
+  "nerve": "Axillary nerve",
+  "id": "deltoid",
+  "scene": "body",
+  "bounds": [
+   -0.23489,
+   1.25084,
+   -0.04959,
+   0.23492,
+   1.42378,
+   0.07426
+  ]
+ },
+ {
+  "name": "Supraspinatus",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.supraspinatus_muscle_l",
+   "muscular.supraspinatus_muscle_r"
+  ],
+  "role": "Helps initiate arm abduction and stabilizes the shoulder.",
+  "tip": "Supraspinous fossa → Superior facet of greater tubercle",
+  "origin": "Supraspinous fossa",
+  "insertion": "Superior facet of greater tubercle",
+  "nerve": "Suprascapular nerve",
+  "id": "supraspinatus",
+  "scene": "body",
+  "bounds": [
+   -0.19479,
+   1.3789,
+   -0.04214,
+   0.19479,
+   1.41167,
+   0.04261
+  ]
+ },
+ {
+  "name": "Infraspinatus",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.infraspinatus_muscle_l",
+   "muscular.infraspinatus_muscle_r"
+  ],
+  "role": "Externally rotates the arm from below the scapular spine.",
+  "tip": "Infraspinous fossa → Middle facet of greater tubercle",
+  "origin": "Infraspinous fossa",
+  "insertion": "Middle facet of greater tubercle",
+  "nerve": "Suprascapular nerve",
+  "id": "infraspinatus",
+  "scene": "body",
+  "bounds": [
+   -0.19555,
+   1.28622,
+   -0.06342,
+   0.19557,
+   1.39987,
+   0.02846
+  ]
+ },
+ {
+  "name": "Teres minor",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.teres_minor_muscle_l",
+   "muscular.teres_minor_muscle_r"
+  ],
+  "role": "Externally rotates the arm from the lateral scapular border.",
+  "tip": "Lateral scapular border → Inferior facet of greater tubercle",
+  "origin": "Lateral scapular border",
+  "insertion": "Inferior facet of greater tubercle",
+  "nerve": "Axillary nerve",
+  "id": "teres-minor",
+  "scene": "body",
+  "bounds": [
+   -0.19722,
+   1.2951,
+   -0.04354,
+   0.19722,
+   1.3846,
+   0.03231
+  ]
+ },
+ {
+  "name": "Teres major",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.teres_major_muscle_l",
+   "muscular.teres_major_muscle_r"
+  ],
+  "role": "Adducts and internally rotates the arm from the inferior scapula.",
+  "tip": "Inferior angle of scapula → Medial lip of intertubercular groove",
+  "origin": "Inferior angle of scapula",
+  "insertion": "Medial lip of intertubercular groove",
+  "nerve": "Lower subscapular nerve",
+  "id": "teres-major",
+  "scene": "body",
+  "bounds": [
+   -0.18447,
+   1.25603,
+   -0.04632,
+   0.18447,
+   1.34209,
+   0.0364
+  ]
+ },
+ {
+  "name": "Subscapularis",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.subscapularis_muscle_l",
+   "muscular.subscapularis_muscle_r"
+  ],
+  "role": "Internally rotates the arm as part of the rotator cuff.",
+  "tip": "Subscapular fossa → Lesser tubercle of humerus",
+  "origin": "Subscapular fossa",
+  "insertion": "Lesser tubercle of humerus",
+  "nerve": "Upper and lower subscapular nerves",
+  "id": "subscapularis",
+  "scene": "body",
+  "bounds": [
+   -0.17015,
+   1.2779,
+   -0.05261,
+   0.17015,
+   1.39247,
+   0.05228
+  ]
+ },
+ {
+  "name": "Biceps brachii",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.long_head_of_biceps_brachii_l",
+   "muscular.long_head_of_biceps_brachii_r",
+   "muscular.short_head_of_biceps_brachii_l",
+   "muscular.short_head_of_biceps_brachii_r"
+  ],
+  "role": "Bends the elbow and turns the palm up against resistance.",
+  "tip": "Coracoid process and supraglenoid tubercle → Radial tuberosity and bicipital aponeurosis",
+  "origin": "Coracoid process and supraglenoid tubercle",
+  "insertion": "Radial tuberosity and bicipital aponeurosis",
+  "nerve": "Musculocutaneous nerve",
+  "id": "biceps-brachii",
+  "scene": "body",
+  "bounds": [
+   -0.23748,
+   1.05096,
+   0.01249,
+   0.23748,
+   1.40813,
+   0.06228
+  ]
+ },
+ {
+  "name": "Brachialis",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.brachialis_muscle_l",
+   "muscular.brachialis_muscle_r"
+  ],
+  "role": "Flexes the elbow regardless of forearm rotation.",
+  "tip": "Anterior distal humerus → Ulnar tuberosity and coronoid process",
+  "origin": "Anterior distal humerus",
+  "insertion": "Ulnar tuberosity and coronoid process",
+  "nerve": "Mainly musculocutaneous nerve",
+  "id": "brachialis",
+  "scene": "body",
+  "bounds": [
+   -0.24293,
+   1.05257,
+   0.01152,
+   0.24293,
+   1.28488,
+   0.03864
+  ]
+ },
+ {
+  "name": "Triceps brachii",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.lateral_head_of_triceps_brachii_l",
+   "muscular.lateral_head_of_triceps_brachii_r",
+   "muscular.long_head_of_triceps_brachii_l",
+   "muscular.long_head_of_triceps_brachii_r",
+   "muscular.medial_head_of_triceps_brachii_l",
+   "muscular.medial_head_of_triceps_brachii_r"
+  ],
+  "role": "Straightens the elbow with three converging heads.",
+  "tip": "Infraglenoid tubercle and posterior humerus → Olecranon",
+  "origin": "Infraglenoid tubercle and posterior humerus",
+  "insertion": "Olecranon",
+  "nerve": "Radial nerve",
+  "id": "triceps-brachii",
+  "scene": "body",
+  "bounds": [
+   -0.23626,
+   1.08773,
+   -0.03198,
+   0.23635,
+   1.36538,
+   0.02316
+  ]
+ },
+ {
+  "name": "Coracobrachialis",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.coracobrachialis_muscle_l",
+   "muscular.coracobrachialis_muscle_r"
+  ],
+  "role": "Flexes and adducts the arm from the coracoid process.",
+  "tip": "Coracoid process → Middle medial humerus",
+  "origin": "Coracoid process",
+  "insertion": "Middle medial humerus",
+  "nerve": "Musculocutaneous nerve",
+  "id": "coracobrachialis",
+  "scene": "body",
+  "bounds": [
+   -0.19567,
+   1.23348,
+   0.01779,
+   0.19567,
+   1.39173,
+   0.05281
+  ]
+ },
+ {
+  "name": "Brachioradialis",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.brachioradialis_muscle_l",
+   "muscular.brachioradialis_muscle_r"
+  ],
+  "role": "Flexes the elbow most effectively in a thumb-up position.",
+  "tip": "Lateral supracondylar ridge → Distal radius near styloid",
+  "origin": "Lateral supracondylar ridge",
+  "insertion": "Distal radius near styloid",
+  "nerve": "Radial nerve",
+  "id": "brachioradialis",
+  "scene": "body",
+  "bounds": [
+   -0.28981,
+   0.86083,
+   0.00648,
+   0.28966,
+   1.20986,
+   0.07574
+  ]
+ },
+ {
+  "name": "Pronator teres",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.deep_head_of_pronator_teres_l",
+   "muscular.deep_head_of_pronator_teres_r",
+   "muscular.superficial_head_of_pronator_teres_l",
+   "muscular.superficial_head_of_pronator_teres_r"
+  ],
+  "role": "Turns the palm down using a diagonal pull across the forearm.",
+  "tip": "Medial epicondyle and coronoid process → Lateral mid-radius",
+  "origin": "Medial epicondyle and coronoid process",
+  "insertion": "Lateral mid-radius",
+  "nerve": "Median nerve",
+  "id": "pronator-teres",
+  "scene": "body",
+  "bounds": [
+   -0.26581,
+   0.97432,
+   0.0187,
+   0.26581,
+   1.12493,
+   0.05476
+  ]
+ },
+ {
+  "name": "Supinator",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.supinator_l",
+   "muscular.supinator_r"
+  ],
+  "role": "Turns the palm upward around the proximal radius.",
+  "tip": "Lateral epicondyle, adjacent ligaments and ulna → Proximal radius",
+  "origin": "Lateral epicondyle, adjacent ligaments and ulna",
+  "insertion": "Proximal radius",
+  "nerve": "Deep branch of radial nerve",
+  "id": "supinator",
+  "scene": "body",
+  "bounds": [
+   -0.26246,
+   0.98771,
+   0.00672,
+   0.26246,
+   1.11567,
+   0.04234
+  ]
+ },
+ {
+  "name": "Flexor carpi radialis",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.flexor_carpi_radialis_l",
+   "muscular.flexor_carpi_radialis_r"
+  ],
+  "role": "Flexes the wrist toward the thumb.",
+  "tip": "Medial epicondyle → Bases of second and often third metacarpals",
+  "origin": "Medial epicondyle",
+  "insertion": "Bases of second and often third metacarpals",
+  "nerve": "Median nerve",
+  "id": "flexor-carpi-radialis",
+  "scene": "body",
+  "bounds": [
+   -0.28104,
+   0.83103,
+   0.02216,
+   0.28104,
+   1.11669,
+   0.08978
+  ]
+ },
+ {
+  "name": "Flexor carpi ulnaris",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.humeral_head_of_flexor_carpi_ulnaris_l",
+   "muscular.humeral_head_of_flexor_carpi_ulnaris_r",
+   "muscular.ulnar_head_of_flexor_carpi_ulnaris_l",
+   "muscular.ulnar_head_of_flexor_carpi_ulnaris_r"
+  ],
+  "role": "Flexes the wrist toward the little finger.",
+  "tip": "Medial epicondyle, olecranon and posterior ulna → Pisiform, hamate and fifth metacarpal",
+  "origin": "Medial epicondyle, olecranon and posterior ulna",
+  "insertion": "Pisiform, hamate and fifth metacarpal",
+  "nerve": "Ulnar nerve",
+  "id": "flexor-carpi-ulnaris",
+  "scene": "body",
+  "bounds": [
+   -0.25456,
+   0.83207,
+   -0.00216,
+   0.25457,
+   1.10738,
+   0.08991
+  ]
+ },
+ {
+  "name": "Extensor digitorum",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.extensor_digitorum_l",
+   "muscular.extensor_digitorum_r"
+  ],
+  "role": "Straightens digits two through five of the hand.",
+  "tip": "Lateral epicondyle → Extensor expansions of fingers 2–5",
+  "origin": "Lateral epicondyle",
+  "insertion": "Extensor expansions of fingers 2–5",
+  "nerve": "Posterior interosseous nerve",
+  "id": "extensor-digitorum",
+  "scene": "body",
+  "bounds": [
+   -0.31498,
+   0.72513,
+   -0.00458,
+   0.31499,
+   1.11942,
+   0.11647
+  ]
+ },
+ {
+  "name": "Extensor carpi ulnaris",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.humeral_head_of_extensor_carpi_ulnaris_l",
+   "muscular.humeral_head_of_extensor_carpi_ulnaris_r",
+   "muscular.ulnar_head_of_extensor_carpi_ulnaris_l",
+   "muscular.ulnar_head_of_extensor_carpi_ulnaris_r"
+  ],
+  "role": "Extends the wrist toward the little finger.",
+  "tip": "Lateral epicondyle and posterior ulna → Base of fifth metacarpal",
+  "origin": "Lateral epicondyle and posterior ulna",
+  "insertion": "Base of fifth metacarpal",
+  "nerve": "Posterior interosseous nerve",
+  "id": "extensor-carpi-ulnaris",
+  "scene": "body",
+  "bounds": [
+   -0.24496,
+   0.82971,
+   -0.00587,
+   0.24496,
+   1.13082,
+   0.07849
+  ]
+ },
+ {
+  "name": "Psoas major",
+  "system": "Muscular",
+  "region": "Abdomen",
+  "keys": [
+   "muscular.psoas_major_l",
+   "muscular.psoas_major_r"
+  ],
+  "role": "Flexes the hip from the lumbar spine.",
+  "tip": "Lower thoracic and lumbar vertebrae → Lesser trochanter",
+  "origin": "Lower thoracic and lumbar vertebrae",
+  "insertion": "Lesser trochanter",
+  "nerve": "Upper lumbar anterior rami",
+  "id": "psoas-major",
+  "scene": "body",
+  "bounds": [
+   -0.10816,
+   0.77603,
+   0.01266,
+   0.10816,
+   1.15588,
+   0.09082
+  ]
+ },
+ {
+  "name": "Iliacus",
+  "system": "Muscular",
+  "region": "Abdomen",
+  "keys": [
+   "muscular.iliacus_muscle_l",
+   "muscular.iliacus_muscle_r"
+  ],
+  "role": "Flexes the hip from the inner surface of the pelvis.",
+  "tip": "Iliac fossa → Lesser trochanter via iliopsoas",
+  "origin": "Iliac fossa",
+  "insertion": "Lesser trochanter via iliopsoas",
+  "nerve": "Femoral nerve",
+  "id": "iliacus",
+  "scene": "body",
+  "bounds": [
+   -0.11874,
+   0.77326,
+   0.01627,
+   0.11857,
+   1.00409,
+   0.10245
+  ]
+ },
+ {
+  "name": "Gluteus maximus",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.gluteus_maximus_muscle_l",
+   "muscular.gluteus_maximus_muscle_r"
+  ],
+  "role": "Extends the hip powerfully when climbing or rising.",
+  "tip": "Posterior ilium, sacrum and coccyx → Iliotibial tract and gluteal tuberosity",
+  "origin": "Posterior ilium, sacrum and coccyx",
+  "insertion": "Iliotibial tract and gluteal tuberosity",
+  "nerve": "Inferior gluteal nerve",
+  "id": "gluteus-maximus",
+  "scene": "body",
+  "bounds": [
+   -0.14689,
+   0.70988,
+   -0.05837,
+   0.14649,
+   0.97966,
+   0.03871
+  ]
+ },
+ {
+  "name": "Gluteus medius",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.gluteus_medius_muscle_l",
+   "muscular.gluteus_medius_muscle_r"
+  ],
+  "role": "Abducts the hip and keeps the pelvis level during single-leg stance.",
+  "tip": "Outer ilium between anterior and posterior gluteal lines → Lateral greater trochanter",
+  "origin": "Outer ilium between anterior and posterior gluteal lines",
+  "insertion": "Lateral greater trochanter",
+  "nerve": "Superior gluteal nerve",
+  "id": "gluteus-medius",
+  "scene": "body",
+  "bounds": [
+   -0.14981,
+   0.83011,
+   -0.01598,
+   0.14981,
+   0.99763,
+   0.07579
+  ]
+ },
+ {
+  "name": "Gluteus minimus",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.gluteus_minimus_muscle_l",
+   "muscular.gluteus_minimus_muscle_r"
+  ],
+  "role": "Assists hip abduction and internal rotation deep to gluteus medius.",
+  "tip": "Outer ilium between anterior and inferior gluteal lines → Anterior greater trochanter",
+  "origin": "Outer ilium between anterior and inferior gluteal lines",
+  "insertion": "Anterior greater trochanter",
+  "nerve": "Superior gluteal nerve",
+  "id": "gluteus-minimus",
+  "scene": "body",
+  "bounds": [
+   -0.15034,
+   0.834,
+   0.01419,
+   0.15033,
+   0.96857,
+   0.07497
+  ]
+ },
+ {
+  "name": "Tensor fasciae latae",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.tensor_fasciae_latae_l",
+   "muscular.tensor_fasciae_latae_r"
+  ],
+  "role": "Tenses the iliotibial tract and assists hip flexion.",
+  "tip": "Anterior iliac crest and anterior superior iliac spine → Iliotibial tract",
+  "origin": "Anterior iliac crest and anterior superior iliac spine",
+  "insertion": "Iliotibial tract",
+  "nerve": "Superior gluteal nerve",
+  "id": "tensor-fasciae-latae",
+  "scene": "body",
+  "bounds": [
+   -0.15211,
+   0.80346,
+   0.06657,
+   0.15209,
+   0.96498,
+   0.10173
+  ]
+ },
+ {
+  "name": "Piriformis",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.piriformis_muscle_l",
+   "muscular.piriformis_muscle_r"
+  ],
+  "role": "Externally rotates an extended hip from the sacrum.",
+  "tip": "Anterior sacrum → Superior greater trochanter",
+  "origin": "Anterior sacrum",
+  "insertion": "Superior greater trochanter",
+  "nerve": "Nerve to piriformis",
+  "id": "piriformis",
+  "scene": "body",
+  "bounds": [
+   -0.13372,
+   0.85657,
+   -0.02034,
+   0.13372,
+   0.91963,
+   0.03895
+  ]
+ },
+ {
+  "name": "Adductor longus",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.adductor_longus_l",
+   "muscular.adductor_longus_r"
+  ],
+  "role": "Draws the thigh inward from the body of the pubis.",
+  "tip": "Body of pubis → Middle linea aspera",
+  "origin": "Body of pubis",
+  "insertion": "Middle linea aspera",
+  "nerve": "Obturator nerve",
+  "id": "adductor-longus",
+  "scene": "body",
+  "bounds": [
+   -0.09495,
+   0.57711,
+   0.04684,
+   0.09495,
+   0.84201,
+   0.10647
+  ]
+ },
+ {
+  "name": "Adductor brevis",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.adductor_brevis_l",
+   "muscular.adductor_brevis_r"
+  ],
+  "role": "Adducts the thigh from a short, deep medial position.",
+  "tip": "Body and inferior ramus of pubis → Pectineal line and proximal linea aspera",
+  "origin": "Body and inferior ramus of pubis",
+  "insertion": "Pectineal line and proximal linea aspera",
+  "nerve": "Obturator nerve",
+  "id": "adductor-brevis",
+  "scene": "body",
+  "bounds": [
+   -0.09853,
+   0.6659,
+   0.04495,
+   0.09853,
+   0.84218,
+   0.09271
+  ]
+ },
+ {
+  "name": "Adductor magnus",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.adductor_magnus_l",
+   "muscular.adductor_magnus_r"
+  ],
+  "role": "Adducts the thigh and extends the hip with its hamstring fibers.",
+  "tip": "Ischiopubic ramus and ischial tuberosity → Linea aspera, medial supracondylar line and adductor tubercle",
+  "origin": "Ischiopubic ramus and ischial tuberosity",
+  "insertion": "Linea aspera, medial supracondylar line and adductor tubercle",
+  "nerve": "Obturator nerve and tibial division of sciatic nerve",
+  "id": "adductor-magnus",
+  "scene": "body",
+  "bounds": [
+   -0.11038,
+   0.46321,
+   0.01806,
+   0.11038,
+   0.82042,
+   0.0705
+  ]
+ },
+ {
+  "name": "Gracilis",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.gracilis_muscle_l",
+   "muscular.gracilis_muscle_r"
+  ],
+  "role": "Adducts the thigh and flexes the knee from the medial side.",
+  "tip": "Body and inferior ramus of pubis → Proximal medial tibia",
+  "origin": "Body and inferior ramus of pubis",
+  "insertion": "Proximal medial tibia",
+  "nerve": "Obturator nerve",
+  "id": "gracilis",
+  "scene": "body",
+  "bounds": [
+   -0.06244,
+   0.34478,
+   0.00547,
+   0.06244,
+   0.83745,
+   0.0963
+  ]
+ },
+ {
+  "name": "Sartorius",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.sartorius_muscle_l",
+   "muscular.sartorius_muscle_r"
+  ],
+  "role": "Flexes, abducts and externally rotates the hip while bending the knee.",
+  "tip": "Anterior superior iliac spine → Proximal medial tibia",
+  "origin": "Anterior superior iliac spine",
+  "insertion": "Proximal medial tibia",
+  "nerve": "Femoral nerve",
+  "id": "sartorius",
+  "scene": "body",
+  "bounds": [
+   -0.12445,
+   0.34926,
+   0.02129,
+   0.12436,
+   0.94827,
+   0.11128
+  ]
+ },
+ {
+  "name": "Rectus femoris",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.rectus_femoris_muscle_l",
+   "muscular.rectus_femoris_muscle_r"
+  ],
+  "role": "Extends the knee and flexes the hip as the two-joint quadriceps muscle.",
+  "tip": "Anterior inferior iliac spine and superior acetabular margin → Patella and tibial tuberosity via patellar ligament",
+  "origin": "Anterior inferior iliac spine and superior acetabular margin",
+  "insertion": "Patella and tibial tuberosity via patellar ligament",
+  "nerve": "Femoral nerve",
+  "id": "rectus-femoris",
+  "scene": "body",
+  "bounds": [
+   -0.14843,
+   0.37086,
+   0.04464,
+   0.14844,
+   0.91623,
+   0.11404
+  ]
+ },
+ {
+  "name": "Vastus lateralis",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.vastus_lateralis_muscle_l",
+   "muscular.vastus_lateralis_muscle_r"
+  ],
+  "role": "Extends the knee from the outer thigh.",
+  "tip": "Greater trochanter and lateral linea aspera → Patella and tibial tuberosity via patellar ligament",
+  "origin": "Greater trochanter and lateral linea aspera",
+  "insertion": "Patella and tibial tuberosity via patellar ligament",
+  "nerve": "Femoral nerve",
+  "id": "vastus-lateralis",
+  "scene": "body",
+  "bounds": [
+   -0.15891,
+   0.38399,
+   0.01787,
+   0.15891,
+   0.84156,
+   0.09728
+  ]
+ },
+ {
+  "name": "Vastus medialis",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.vastus_medialis_muscle_l",
+   "muscular.vastus_medialis_muscle_r"
+  ],
+  "role": "Extends the knee and helps guide the patella medially.",
+  "tip": "Intertrochanteric line and medial linea aspera → Patella and tibial tuberosity via patellar ligament",
+  "origin": "Intertrochanteric line and medial linea aspera",
+  "insertion": "Patella and tibial tuberosity via patellar ligament",
+  "nerve": "Femoral nerve",
+  "id": "vastus-medialis",
+  "scene": "body",
+  "bounds": [
+   -0.10412,
+   0.38539,
+   0.03418,
+   0.10392,
+   0.79235,
+   0.10277
+  ]
+ },
+ {
+  "name": "Vastus intermedius",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.vastus_intermedius_muscle_l",
+   "muscular.vastus_intermedius_muscle_r"
+  ],
+  "role": "Extends the knee from beneath rectus femoris.",
+  "tip": "Anterior and lateral femoral shaft → Patella and tibial tuberosity via patellar ligament",
+  "origin": "Anterior and lateral femoral shaft",
+  "insertion": "Patella and tibial tuberosity via patellar ligament",
+  "nerve": "Femoral nerve",
+  "id": "vastus-intermedius",
+  "scene": "body",
+  "bounds": [
+   -0.13313,
+   0.39926,
+   0.04447,
+   0.13289,
+   0.80723,
+   0.09201
+  ]
+ },
+ {
+  "name": "Biceps femoris",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.long_head_of_biceps_femoris_l",
+   "muscular.long_head_of_biceps_femoris_r",
+   "muscular.short_head_of_biceps_femoris_l",
+   "muscular.short_head_of_biceps_femoris_r"
+  ],
+  "role": "Flexes the knee and rotates the bent leg outward.",
+  "tip": "Ischial tuberosity and posterior femur → Head of fibula",
+  "origin": "Ischial tuberosity and posterior femur",
+  "insertion": "Head of fibula",
+  "nerve": "Tibial and common fibular divisions of sciatic nerve",
+  "id": "biceps-femoris",
+  "scene": "body",
+  "bounds": [
+   -0.12877,
+   0.39579,
+   -0.02297,
+   0.12877,
+   0.82026,
+   0.03941
+  ]
+ },
+ {
+  "name": "Semitendinosus",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.semitendinosus_muscle_l",
+   "muscular.semitendinosus_muscle_r"
+  ],
+  "role": "Flexes the knee and extends the hip through a long distal tendon.",
+  "tip": "Ischial tuberosity → Proximal medial tibia",
+  "origin": "Ischial tuberosity",
+  "insertion": "Proximal medial tibia",
+  "nerve": "Tibial division of sciatic nerve",
+  "id": "semitendinosus",
+  "scene": "body",
+  "bounds": [
+   -0.06875,
+   0.35232,
+   -0.02182,
+   0.06875,
+   0.81178,
+   0.03644
+  ]
+ },
+ {
+  "name": "Semimembranosus",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.semimembranosus_muscle_l",
+   "muscular.semimembranosus_muscle_r"
+  ],
+  "role": "Extends the hip and flexes the knee with a broad proximal tendon.",
+  "tip": "Ischial tuberosity → Posterior medial tibial condyle",
+  "origin": "Ischial tuberosity",
+  "insertion": "Posterior medial tibial condyle",
+  "nerve": "Tibial division of sciatic nerve",
+  "id": "semimembranosus",
+  "scene": "body",
+  "bounds": [
+   -0.07881,
+   0.38556,
+   -0.01553,
+   0.0787,
+   0.80293,
+   0.03988
+  ]
+ },
+ {
+  "name": "Tibialis anterior",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.tibialis_anterior_muscle_l",
+   "muscular.tibialis_anterior_muscle_r"
+  ],
+  "role": "Lifts the front of the foot and turns the sole inward.",
+  "tip": "Lateral tibia and interosseous membrane → Medial cuneiform and first metatarsal",
+  "origin": "Lateral tibia and interosseous membrane",
+  "insertion": "Medial cuneiform and first metatarsal",
+  "nerve": "Deep fibular nerve",
+  "id": "tibialis-anterior",
+  "scene": "body",
+  "bounds": [
+   -0.11749,
+   0.04264,
+   0.01883,
+   0.11739,
+   0.4115,
+   0.09251
+  ]
+ },
+ {
+  "name": "Tibialis posterior",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.tibialis_posterior_muscle_l",
+   "muscular.tibialis_posterior_muscle_r"
+  ],
+  "role": "Supports the medial arch and inverts the foot from behind the ankle.",
+  "tip": "Posterior tibia, fibula and interosseous membrane → Navicular and adjacent midfoot bones",
+  "origin": "Posterior tibia, fibula and interosseous membrane",
+  "insertion": "Navicular and adjacent midfoot bones",
+  "nerve": "Tibial nerve",
+  "id": "tibialis-posterior",
+  "scene": "body",
+  "bounds": [
+   -0.10785,
+   0.03932,
+   -0.00421,
+   0.10785,
+   0.38272,
+   0.07692
+  ]
+ },
+ {
+  "name": "Fibularis longus",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.fibularis_longus_muscle_l",
+   "muscular.fibularis_longus_muscle_r"
+  ],
+  "role": "Everts the foot and supports the transverse arch.",
+  "tip": "Upper lateral fibula → First metatarsal and medial cuneiform",
+  "origin": "Upper lateral fibula",
+  "insertion": "First metatarsal and medial cuneiform",
+  "nerve": "Superficial fibular nerve",
+  "id": "fibularis-longus",
+  "scene": "body",
+  "bounds": [
+   -0.135,
+   0.02924,
+   -0.01004,
+   0.135,
+   0.4082,
+   0.07962
+  ]
+ },
+ {
+  "name": "Fibularis brevis",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.fibularis_brevis_muscle_l",
+   "muscular.fibularis_brevis_muscle_r"
+  ],
+  "role": "Everts the foot through a tendon ending on the fifth metatarsal.",
+  "tip": "Lower lateral fibula → Fifth metatarsal tuberosity",
+  "origin": "Lower lateral fibula",
+  "insertion": "Fifth metatarsal tuberosity",
+  "nerve": "Superficial fibular nerve",
+  "id": "fibularis-brevis",
+  "scene": "body",
+  "bounds": [
+   -0.11938,
+   0.02617,
+   -0.01179,
+   0.11938,
+   0.29509,
+   0.04295
+  ]
+ },
+ {
+  "name": "Gastrocnemius",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.lateral_head_of_gastrocnemius_l",
+   "muscular.lateral_head_of_gastrocnemius_r",
+   "muscular.medial_head_of_gastrocnemius_l",
+   "muscular.medial_head_of_gastrocnemius_r"
+  ],
+  "role": "Points the foot downward and bends the knee.",
+  "tip": "Femur above both condyles → Calcaneus via Achilles tendon",
+  "origin": "Femur above both condyles",
+  "insertion": "Calcaneus via Achilles tendon",
+  "nerve": "Tibial nerve",
+  "id": "gastrocnemius",
+  "scene": "body",
+  "bounds": [
+   -0.13465,
+   0.207,
+   -0.05284,
+   0.13453,
+   0.50606,
+   0.03537
+  ]
+ },
+ {
+  "name": "Soleus",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.soleus_muscle_l",
+   "muscular.soleus_muscle_r"
+  ],
+  "role": "Points the foot downward even with the knee bent.",
+  "tip": "Posterior tibia and proximal fibula → Calcaneus via Achilles tendon",
+  "origin": "Posterior tibia and proximal fibula",
+  "insertion": "Calcaneus via Achilles tendon",
+  "nerve": "Tibial nerve",
+  "id": "soleus",
+  "scene": "body",
+  "bounds": [
+   -0.12885,
+   0.13402,
+   -0.02539,
+   0.1287,
+   0.4099,
+   0.02995
+  ]
+ },
+ {
+  "name": "Extensor digitorum longus",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.extensor_digitorum_longus_l",
+   "muscular.extensor_digitorum_longus_r"
+  ],
+  "role": "Lifts the four smaller toes and assists ankle dorsiflexion.",
+  "tip": "Lateral tibial condyle, fibula and interosseous membrane → Middle and distal phalanges of toes 2–5",
+  "origin": "Lateral tibial condyle, fibula and interosseous membrane",
+  "insertion": "Middle and distal phalanges of toes 2–5",
+  "nerve": "Deep fibular nerve",
+  "id": "extensor-digitorum-longus",
+  "scene": "body",
+  "bounds": [
+   -0.11958,
+   0.09112,
+   0.00843,
+   0.11958,
+   0.41906,
+   0.04145
+  ]
+ },
+ {
+  "name": "Flexor digitorum longus",
+  "system": "Muscular",
+  "region": "Lower limb",
+  "keys": [
+   "muscular.flexor_digitorum_longus_l",
+   "muscular.flexor_digitorum_longus_r"
+  ],
+  "role": "Curls the four smaller toes at their distal joints.",
+  "tip": "Posterior tibia → Distal phalanges of toes 2–5",
+  "origin": "Posterior tibia",
+  "insertion": "Distal phalanges of toes 2–5",
+  "nerve": "Tibial nerve",
+  "id": "flexor-digitorum-longus",
+  "scene": "body",
+  "bounds": [
+   -0.14318,
+   0.00817,
+   -0.01097,
+   0.14305,
+   0.35201,
+   0.18216
+  ]
+ },
+ {
+  "name": "Flexor digitorum superficialis",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.humero_ulnar_head_of_flexor_digitorum_superficialis_l",
+   "muscular.humero_ulnar_head_of_flexor_digitorum_superficialis_r",
+   "muscular.radial_head_of_flexor_digitorum_superficialis_l",
+   "muscular.radial_head_of_flexor_digitorum_superficialis_r"
+  ],
+  "role": "Flexes the middle joints of fingers two through five.",
+  "tip": "Medial epicondyle, coronoid process and anterior radius → Middle phalanges of fingers 2–5",
+  "origin": "Medial epicondyle, coronoid process and anterior radius",
+  "insertion": "Middle phalanges of fingers 2–5",
+  "nerve": "Median nerve",
+  "id": "flexor-digitorum-superficialis",
+  "scene": "body",
+  "bounds": [
+   -0.31575,
+   0.72249,
+   0.01891,
+   0.31552,
+   1.11181,
+   0.12214
+  ]
+ },
+ {
+  "name": "Flexor digitorum profundus",
+  "system": "Muscular",
+  "region": "Upper limb",
+  "keys": [
+   "muscular.flexor_digitorum_profundus_l",
+   "muscular.flexor_digitorum_profundus_r"
+  ],
+  "role": "Flexes the fingertip joints of fingers two through five.",
+  "tip": "Anterior and medial ulna and interosseous membrane → Distal phalanges of fingers 2–5",
+  "origin": "Anterior and medial ulna and interosseous membrane",
+  "insertion": "Distal phalanges of fingers 2–5",
+  "nerve": "Anterior interosseous and ulnar nerves",
+  "id": "flexor-digitorum-profundus",
+  "scene": "body",
+  "bounds": [
+   -0.31698,
+   0.71182,
+   0.01948,
+   0.31706,
+   1.07688,
+   0.14187
+  ]
+ },
+ {
+  "name": "Abductor pollicis brevis",
+  "system": "Muscular",
+  "region": "Hand",
+  "keys": [
+   "muscular.abductor_pollicis_brevis_l",
+   "muscular.abductor_pollicis_brevis_r"
+  ],
+  "role": "Moves the thumb away from the plane of the palm.",
+  "tip": "Scaphoid, trapezium and flexor retinaculum → Lateral base of proximal thumb phalanx",
+  "origin": "Scaphoid, trapezium and flexor retinaculum",
+  "insertion": "Lateral base of proximal thumb phalanx",
+  "nerve": "Recurrent branch of median nerve",
+  "id": "abductor-pollicis-brevis",
+  "scene": "body",
+  "bounds": [
+   -0.31267,
+   0.81973,
+   0.07593,
+   0.31267,
+   0.85919,
+   0.10655
+  ]
+ },
+ {
+  "name": "Opponens pollicis",
+  "system": "Muscular",
+  "region": "Hand",
+  "keys": [
+   "muscular.opponens_pollicis_muscle_l",
+   "muscular.opponens_pollicis_muscle_r"
+  ],
+  "role": "Turns the first metacarpal across the palm for thumb opposition.",
+  "tip": "Trapezium and flexor retinaculum → Lateral first metacarpal",
+  "origin": "Trapezium and flexor retinaculum",
+  "insertion": "Lateral first metacarpal",
+  "nerve": "Recurrent branch of median nerve",
+  "id": "opponens-pollicis",
+  "scene": "body",
+  "bounds": [
+   -0.31098,
+   0.81622,
+   0.07831,
+   0.31098,
+   0.84466,
+   0.10699
+  ]
+ },
+ {
+  "name": "Abductor hallucis",
+  "system": "Muscular",
+  "region": "Foot",
+  "keys": [
+   "muscular.abductor_hallucis_l",
+   "muscular.abductor_hallucis_r"
+  ],
+  "role": "Pulls the big toe away from the second toe.",
+  "tip": "Medial calcaneal tubercle and plantar aponeurosis → Medial proximal phalanx of big toe",
+  "origin": "Medial calcaneal tubercle and plantar aponeurosis",
+  "insertion": "Medial proximal phalanx of big toe",
+  "nerve": "Medial plantar nerve",
+  "id": "abductor-hallucis",
+  "scene": "body",
+  "bounds": [
+   -0.07555,
+   0.01482,
+   -0.00679,
+   0.07555,
+   0.04175,
+   0.13799
+  ]
+ },
+ {
+  "name": "Flexor digitorum brevis",
+  "system": "Muscular",
+  "region": "Foot",
+  "keys": [
+   "muscular.flexor_digitorum_brevis_l",
+   "muscular.flexor_digitorum_brevis_r"
+  ],
+  "role": "Bends the middle joints of the four smaller toes.",
+  "tip": "Medial calcaneal tubercle and plantar aponeurosis → Middle phalanges of toes 2–5",
+  "origin": "Medial calcaneal tubercle and plantar aponeurosis",
+  "insertion": "Middle phalanges of toes 2–5",
+  "nerve": "Medial plantar nerve",
+  "id": "flexor-digitorum-brevis",
+  "scene": "body",
+  "bounds": [
+   -0.14361,
+   0.00735,
+   -0.01472,
+   0.14334,
+   0.02736,
+   0.17327
+  ]
+ },
+ {
+  "name": "Frontal bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.frontal_bone"
+  ],
+  "role": "Forms the forehead and roof of the orbits.",
+  "tip": "Look above the eye sockets.",
+  "id": "frontal-bone",
+  "scene": "body",
+  "bounds": [
+   -0.06115,
+   1.59299,
+   0.0716,
+   0.06115,
+   1.69955,
+   0.14095
+  ]
+ },
+ {
+  "name": "Left parietal bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.parietal_bone_l"
+  ],
+  "role": "Protects the upper sides of the brain.",
+  "tip": "Paired curved plates meet along the sagittal suture.",
+  "id": "left-parietal-bone",
+  "scene": "body",
+  "bounds": [
+   -0.00743,
+   1.59008,
+   -0.04685,
+   0.07405,
+   1.70594,
+   0.09641
+  ]
+ },
+ {
+  "name": "Right parietal bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.parietal_bone_r"
+  ],
+  "role": "Protects the upper sides of the brain.",
+  "tip": "Paired curved plates meet along the sagittal suture.",
+  "id": "right-parietal-bone",
+  "scene": "body",
+  "bounds": [
+   -0.07472,
+   1.5902,
+   -0.04645,
+   0.00544,
+   1.70579,
+   0.09277
+  ]
+ },
+ {
+  "name": "Occipital bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.occipital_bone"
+  ],
+  "role": "Supports the back and base of the skull.",
+  "tip": "The foramen magnum connects the cranial cavity with the vertebral canal.",
+  "id": "occipital-bone",
+  "scene": "body",
+  "bounds": [
+   -0.05963,
+   1.55112,
+   -0.04997,
+   0.05963,
+   1.65558,
+   0.06608
+  ]
+ },
+ {
+  "name": "Left temporal bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.temporal_bone_l"
+  ],
+  "role": "Houses hearing and balance structures.",
+  "tip": "Find the opening of the ear canal below the parietal bone.",
+  "id": "left-temporal-bone",
+  "scene": "body",
+  "bounds": [
+   0.01012,
+   1.54905,
+   0.00215,
+   0.07241,
+   1.62353,
+   0.09842
+  ]
+ },
+ {
+  "name": "Right temporal bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.temporal_bone_r"
+  ],
+  "role": "Houses hearing and balance structures.",
+  "tip": "Find the opening of the ear canal below the parietal bone.",
+  "id": "right-temporal-bone",
+  "scene": "body",
+  "bounds": [
+   -0.0724,
+   1.54899,
+   0.00215,
+   -0.0101,
+   1.62333,
+   0.09842
+  ]
+ },
+ {
+  "name": "Sphenoid bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.sphenoid_bone"
+  ],
+  "role": "Connects the cranial base to the facial skeleton.",
+  "tip": "Winglike projections spread behind the orbits.",
+  "id": "sphenoid-bone",
+  "scene": "body",
+  "bounds": [
+   -0.05436,
+   1.55069,
+   0.05596,
+   0.05438,
+   1.62072,
+   0.10917
+  ]
+ },
+ {
+  "name": "Ethmoid bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.ethmoid_bone"
+  ],
+  "role": "Forms parts of the nasal roof and medial orbital walls.",
+  "tip": "The perforated cribriform plate transmits olfactory nerve fibers.",
+  "id": "ethmoid-bone",
+  "scene": "body",
+  "bounds": [
+   -0.01874,
+   1.5664,
+   0.08512,
+   0.01871,
+   1.60569,
+   0.12971
+  ]
+ },
+ {
+  "name": "Left nasal bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.nasal_bone_l"
+  ],
+  "role": "Supports the bridge of the nose.",
+  "tip": "A small paired plate above nasal cartilage.",
+  "id": "left-nasal-bone",
+  "scene": "body",
+  "bounds": [
+   -0.0,
+   1.57409,
+   0.13305,
+   0.0084,
+   1.60546,
+   0.15399
+  ]
+ },
+ {
+  "name": "Right nasal bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.nasal_bone_r"
+  ],
+  "role": "Supports the bridge of the nose.",
+  "tip": "A small paired plate above nasal cartilage.",
+  "id": "right-nasal-bone",
+  "scene": "body",
+  "bounds": [
+   -0.0084,
+   1.57409,
+   0.13305,
+   -0.0,
+   1.60546,
+   0.15399
+  ]
+ },
+ {
+  "name": "Left lacrimal bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.lacrimal_bone_l"
+  ],
+  "role": "Forms part of the medial orbital wall.",
+  "tip": "Look for the tiny bone near the tear drainage pathway.",
+  "id": "left-lacrimal-bone",
+  "scene": "body",
+  "bounds": [
+   0.00647,
+   1.5735,
+   0.11523,
+   0.01712,
+   1.5986,
+   0.12994
+  ]
+ },
+ {
+  "name": "Right lacrimal bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.lacrimal_bone_r"
+  ],
+  "role": "Forms part of the medial orbital wall.",
+  "tip": "Look for the tiny bone near the tear drainage pathway.",
+  "id": "right-lacrimal-bone",
+  "scene": "body",
+  "bounds": [
+   -0.01712,
+   1.5735,
+   0.11523,
+   -0.00647,
+   1.5986,
+   0.12994
+  ]
+ },
+ {
+  "name": "Left zygomatic bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.zygomatic_bone_l"
+  ],
+  "role": "Shapes the cheek and lateral orbit.",
+  "tip": "Its arch extends toward the temporal bone.",
+  "id": "left-zygomatic-bone",
+  "scene": "body",
+  "bounds": [
+   0.03162,
+   1.5541,
+   0.08642,
+   0.06233,
+   1.60885,
+   0.12539
+  ]
+ },
+ {
+  "name": "Right zygomatic bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.zygomatic_bone_r"
+  ],
+  "role": "Shapes the cheek and lateral orbit.",
+  "tip": "Its arch extends toward the temporal bone.",
+  "id": "right-zygomatic-bone",
+  "scene": "body",
+  "bounds": [
+   -0.06233,
+   1.5541,
+   0.08642,
+   -0.03162,
+   1.60885,
+   0.12539
+  ]
+ },
+ {
+  "name": "Left palatine bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.palatine_bone_l"
+  ],
+  "role": "Forms the back of the hard palate.",
+  "tip": "An L-shaped bone behind the maxilla.",
+  "id": "left-palatine-bone",
+  "scene": "body",
+  "bounds": [
+   0.00078,
+   1.54436,
+   0.07849,
+   0.02704,
+   1.58451,
+   0.11367
+  ]
+ },
+ {
+  "name": "Right palatine bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.palatine_bone_r"
+  ],
+  "role": "Forms the back of the hard palate.",
+  "tip": "An L-shaped bone behind the maxilla.",
+  "id": "right-palatine-bone",
+  "scene": "body",
+  "bounds": [
+   -0.02704,
+   1.54436,
+   0.07849,
+   -0.00078,
+   1.58451,
+   0.11367
+  ]
+ },
+ {
+  "name": "Vomer",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.vomer"
+  ],
+  "role": "Forms the lower posterior nasal septum.",
+  "tip": "A thin midline plate between the nasal passages.",
+  "id": "vomer",
+  "scene": "body",
+  "bounds": [
+   -0.00512,
+   1.55779,
+   0.07467,
+   0.00512,
+   1.58066,
+   0.13581
+  ]
+ },
+ {
+  "name": "Left inferior nasal concha bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.inferior_nasal_concha_bone_l"
+  ],
+  "role": "Increases the area of nasal mucosa exposed to air.",
+  "tip": "A curled shelf in the lower nasal cavity.",
+  "id": "left-inferior-nasal-concha-bone",
+  "scene": "body",
+  "bounds": [
+   0.00442,
+   1.55249,
+   0.0945,
+   0.01488,
+   1.575,
+   0.12912
+  ]
+ },
+ {
+  "name": "Right inferior nasal concha bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.inferior_nasal_concha_bone_r"
+  ],
+  "role": "Increases the area of nasal mucosa exposed to air.",
+  "tip": "A curled shelf in the lower nasal cavity.",
+  "id": "right-inferior-nasal-concha-bone",
+  "scene": "body",
+  "bounds": [
+   -0.01488,
+   1.55249,
+   0.0945,
+   -0.00442,
+   1.575,
+   0.12912
+  ]
+ },
+ {
+  "name": "Left maxilla",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.maxilla_l"
+  ],
+  "role": "Supports the upper teeth and forms much of the hard palate.",
+  "tip": "The two halves meet beneath the nose.",
+  "id": "left-maxilla",
+  "scene": "body",
+  "bounds": [
+   -0.00021,
+   1.53776,
+   0.09362,
+   0.04603,
+   1.6056,
+   0.14758
+  ]
+ },
+ {
+  "name": "Right maxilla",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.maxilla_r"
+  ],
+  "role": "Supports the upper teeth and forms much of the hard palate.",
+  "tip": "The two halves meet beneath the nose.",
+  "id": "right-maxilla",
+  "scene": "body",
+  "bounds": [
+   -0.04603,
+   1.53784,
+   0.09362,
+   0.00021,
+   1.6056,
+   0.14758
+  ]
+ },
+ {
+  "name": "Mandible",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.mandible"
+  ],
+  "role": "Moves the lower teeth during chewing.",
+  "tip": "The condyles meet the temporal bones.",
+  "id": "mandible",
+  "scene": "body",
+  "bounds": [
+   -0.05166,
+   1.49684,
+   0.05551,
+   0.05162,
+   1.57908,
+   0.13754
+  ]
+ },
+ {
+  "name": "Hyoid bone",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.hyoid_bone"
+  ],
+  "role": "Anchors muscles of the tongue and throat.",
+  "tip": "Suspended in the neck without a joint to another bone.",
+  "id": "hyoid-bone",
+  "scene": "body",
+  "bounds": [
+   -0.02275,
+   1.4919,
+   0.05684,
+   0.02275,
+   1.51141,
+   0.09265
+  ]
+ },
+ {
+  "name": "Left malleus",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.malleus_l"
+  ],
+  "role": "Carries vibration from the eardrum to the incus.",
+  "tip": "The handle contacts the tympanic membrane.",
+  "id": "left-malleus",
+  "scene": "body",
+  "bounds": [
+   0.04548,
+   1.57853,
+   0.04805,
+   0.04983,
+   1.58645,
+   0.05079
+  ]
+ },
+ {
+  "name": "Right malleus",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.malleus_r"
+  ],
+  "role": "Carries vibration from the eardrum to the incus.",
+  "tip": "The handle contacts the tympanic membrane.",
+  "id": "right-malleus",
+  "scene": "body",
+  "bounds": [
+   -0.04983,
+   1.57851,
+   0.04808,
+   -0.04545,
+   1.58637,
+   0.05079
+  ]
+ },
+ {
+  "name": "Left incus",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.incus_l"
+  ],
+  "role": "Relays vibration between the malleus and stapes.",
+  "tip": "The middle link of the auditory chain resembles an anvil.",
+  "id": "left-incus",
+  "scene": "body",
+  "bounds": [
+   0.0461,
+   1.57954,
+   0.04362,
+   0.04942,
+   1.58633,
+   0.04913
+  ]
+ },
+ {
+  "name": "Right incus",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.incus_r"
+  ],
+  "role": "Relays vibration between the malleus and stapes.",
+  "tip": "The middle link of the auditory chain resembles an anvil.",
+  "id": "right-incus",
+  "scene": "body",
+  "bounds": [
+   -0.04945,
+   1.57949,
+   0.04365,
+   -0.0461,
+   1.58628,
+   0.04913
+  ]
+ },
+ {
+  "name": "Left stapes",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.stapes_l"
+  ],
+  "role": "Transmits vibration to the oval window.",
+  "tip": "A stirrup-shaped ossicle with a thin footplate.",
+  "id": "left-stapes",
+  "scene": "body",
+  "bounds": [
+   0.0417,
+   1.57971,
+   0.04757,
+   0.04608,
+   1.58207,
+   0.05082
+  ]
+ },
+ {
+  "name": "Right stapes",
+  "system": "Skeletal",
+  "region": "Head & neck",
+  "keys": [
+   "skeletal.stapes_r"
+  ],
+  "role": "Transmits vibration to the oval window.",
+  "tip": "A stirrup-shaped ossicle with a thin footplate.",
+  "id": "right-stapes",
+  "scene": "body",
+  "bounds": [
+   -0.04605,
+   1.57969,
+   0.04757,
+   -0.0417,
+   1.58207,
+   0.05082
+  ]
+ },
+ {
+  "name": "Sternum",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.manubrium_of_sternum",
+   "skeletal.body_of_sternum",
+   "skeletal.xiphoid_process"
+  ],
+  "role": "Anchors the clavicles and costal cartilages at the front of the chest.",
+  "tip": "Manubrium above, body in the middle, xiphoid process below.",
+  "id": "sternum",
+  "scene": "body",
+  "bounds": [
+   -0.02866,
+   1.22133,
+   0.08537,
+   0.02866,
+   1.40443,
+   0.16583
+  ]
+ },
+ {
+  "name": "Sacrum",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.sacrum"
+  ],
+  "role": "Transfers weight from the spine to the pelvis.",
+  "tip": "A triangular wedge between the hip bones formed from fused vertebrae.",
+  "id": "sacrum",
+  "scene": "body",
+  "bounds": [
+   -0.0615,
+   0.86613,
+   -0.04154,
+   0.06124,
+   0.98152,
+   0.05002
+  ]
+ },
+ {
+  "name": "Coccyx",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.coccyx"
+  ],
+  "role": "Anchors pelvic floor structures at the end of the spine.",
+  "tip": "The small tapering tailbone sits below the sacrum.",
+  "id": "coccyx",
+  "scene": "body",
+  "bounds": [
+   -0.01674,
+   0.83068,
+   -0.03265,
+   0.01676,
+   0.8615,
+   -0.01293
+  ]
+ },
+ {
+  "name": "Left clavicle",
+  "system": "Skeletal",
+  "region": "Upper limb",
+  "keys": [
+   "skeletal.clavicle_l"
+  ],
+  "role": "Braces the shoulder away from the trunk.",
+  "tip": "An S-shaped strut between sternum and scapula.",
+  "id": "left-clavicle",
+  "scene": "body",
+  "bounds": [
+   0.01127,
+   1.38949,
+   0.00145,
+   0.15433,
+   1.4256,
+   0.10423
+  ]
+ },
+ {
+  "name": "Right clavicle",
+  "system": "Skeletal",
+  "region": "Upper limb",
+  "keys": [
+   "skeletal.clavicle_r"
+  ],
+  "role": "Braces the shoulder away from the trunk.",
+  "tip": "An S-shaped strut between sternum and scapula.",
+  "id": "right-clavicle",
+  "scene": "body",
+  "bounds": [
+   -0.15433,
+   1.38949,
+   0.00145,
+   -0.01127,
+   1.4256,
+   0.10423
+  ]
+ },
+ {
+  "name": "Left scapula",
+  "system": "Skeletal",
+  "region": "Upper limb",
+  "keys": [
+   "skeletal.scapula_l"
+  ],
+  "role": "Provides the socket for the shoulder joint.",
+  "tip": "A flat triangle with a prominent spine on its back.",
+  "id": "left-scapula",
+  "scene": "body",
+  "bounds": [
+   0.06069,
+   1.25471,
+   -0.05902,
+   0.17358,
+   1.41816,
+   0.05497
+  ]
+ },
+ {
+  "name": "Right scapula",
+  "system": "Skeletal",
+  "region": "Upper limb",
+  "keys": [
+   "skeletal.scapula_r"
+  ],
+  "role": "Provides the socket for the shoulder joint.",
+  "tip": "A flat triangle with a prominent spine on its back.",
+  "id": "right-scapula",
+  "scene": "body",
+  "bounds": [
+   -0.17349,
+   1.25475,
+   -0.0591,
+   -0.06059,
+   1.41825,
+   0.05492
+  ]
+ },
+ {
+  "name": "Left humerus",
+  "system": "Skeletal",
+  "region": "Upper limb",
+  "keys": [
+   "skeletal.humerus_l"
+  ],
+  "role": "Provides the bony lever of the upper arm.",
+  "tip": "Its round head meets the scapula and its lower end meets the radius and ulna.",
+  "id": "left-humerus",
+  "scene": "body",
+  "bounds": [
+   0.14461,
+   1.08741,
+   8e-05,
+   0.24868,
+   1.40499,
+   0.05242
+  ]
+ },
+ {
+  "name": "Right humerus",
+  "system": "Skeletal",
+  "region": "Upper limb",
+  "keys": [
+   "skeletal.humerus_r"
+  ],
+  "role": "Provides the bony lever of the upper arm.",
+  "tip": "Its round head meets the scapula and its lower end meets the radius and ulna.",
+  "id": "right-humerus",
+  "scene": "body",
+  "bounds": [
+   -0.24869,
+   1.08741,
+   0.00023,
+   -0.14461,
+   1.40499,
+   0.05245
+  ]
+ },
+ {
+  "name": "Left radius",
+  "system": "Skeletal",
+  "region": "Upper limb",
+  "keys": [
+   "skeletal.radius_l"
+  ],
+  "role": "Transmits load from the wrist and rotates around the ulna.",
+  "tip": "On the thumb side in anatomical position, broad at the wrist.",
+  "id": "left-radius",
+  "scene": "body",
+  "bounds": [
+   0.22688,
+   0.8567,
+   0.01177,
+   0.28866,
+   1.09372,
+   0.08045
+  ]
+ },
+ {
+  "name": "Right radius",
+  "system": "Skeletal",
+  "region": "Upper limb",
+  "keys": [
+   "skeletal.radius_r"
+  ],
+  "role": "Transmits load from the wrist and rotates around the ulna.",
+  "tip": "On the thumb side in anatomical position, broad at the wrist.",
+  "id": "right-radius",
+  "scene": "body",
+  "bounds": [
+   -0.28866,
+   0.8567,
+   0.01177,
+   -0.22688,
+   1.09372,
+   0.08045
+  ]
+ },
+ {
+  "name": "Left ulna",
+  "system": "Skeletal",
+  "region": "Upper limb",
+  "keys": [
+   "skeletal.ulna_l"
+  ],
+  "role": "Forms the main hinge with the humerus.",
+  "tip": "The olecranon makes the point of the elbow on the little-finger side.",
+  "id": "left-ulna",
+  "scene": "body",
+  "bounds": [
+   0.20323,
+   0.85596,
+   -0.00668,
+   0.25563,
+   1.1114,
+   0.07657
+  ]
+ },
+ {
+  "name": "Right ulna",
+  "system": "Skeletal",
+  "region": "Upper limb",
+  "keys": [
+   "skeletal.ulna_r"
+  ],
+  "role": "Forms the main hinge with the humerus.",
+  "tip": "The olecranon makes the point of the elbow on the little-finger side.",
+  "id": "right-ulna",
+  "scene": "body",
+  "bounds": [
+   -0.25563,
+   0.85596,
+   -0.00668,
+   -0.20323,
+   1.1114,
+   0.07657
+  ]
+ },
+ {
+  "name": "Left scaphoid bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.scaphoid_bone_l"
+  ],
+  "role": "Links the two rows of wrist bones.",
+  "tip": "Boat-shaped, proximal row on the thumb side.",
+  "id": "left-scaphoid-bone",
+  "scene": "body",
+  "bounds": [
+   0.25752,
+   0.84688,
+   0.06384,
+   0.28209,
+   0.86309,
+   0.07973
+  ]
+ },
+ {
+  "name": "Right scaphoid bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.scaphoid_bone_r"
+  ],
+  "role": "Links the two rows of wrist bones.",
+  "tip": "Boat-shaped, proximal row on the thumb side.",
+  "id": "right-scaphoid-bone",
+  "scene": "body",
+  "bounds": [
+   -0.28209,
+   0.84688,
+   0.06384,
+   -0.25752,
+   0.86309,
+   0.07973
+  ]
+ },
+ {
+  "name": "Left lunate bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.lunate_bone_l"
+  ],
+  "role": "Transfers wrist load to the radius.",
+  "tip": "Crescent-shaped, between the scaphoid and triquetrum.",
+  "id": "left-lunate-bone",
+  "scene": "body",
+  "bounds": [
+   0.24395,
+   0.84817,
+   0.06322,
+   0.26105,
+   0.86091,
+   0.07983
+  ]
+ },
+ {
+  "name": "Right lunate bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.lunate_bone_r"
+  ],
+  "role": "Transfers wrist load to the radius.",
+  "tip": "Crescent-shaped, between the scaphoid and triquetrum.",
+  "id": "right-lunate-bone",
+  "scene": "body",
+  "bounds": [
+   -0.26105,
+   0.84817,
+   0.06322,
+   -0.24395,
+   0.86091,
+   0.07983
+  ]
+ },
+ {
+  "name": "Left triquetrum bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.triquetrum_bone_l"
+  ],
+  "role": "Supports the little-finger side of the proximal wrist.",
+  "tip": "The pisiform rests on its palm-facing surface.",
+  "id": "left-triquetrum-bone",
+  "scene": "body",
+  "bounds": [
+   0.2397,
+   0.83925,
+   0.06714,
+   0.25079,
+   0.85353,
+   0.08307
+  ]
+ },
+ {
+  "name": "Right triquetrum bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.triquetrum_bone_r"
+  ],
+  "role": "Supports the little-finger side of the proximal wrist.",
+  "tip": "The pisiform rests on its palm-facing surface.",
+  "id": "right-triquetrum-bone",
+  "scene": "body",
+  "bounds": [
+   -0.25079,
+   0.83925,
+   0.06714,
+   -0.2397,
+   0.85353,
+   0.08307
+  ]
+ },
+ {
+  "name": "Left pisiform bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.pisiform_bone_l"
+  ],
+  "role": "Provides leverage for flexor carpi ulnaris.",
+  "tip": "Pea-shaped bone on the palmar side of the triquetrum.",
+  "id": "left-pisiform-bone",
+  "scene": "body",
+  "bounds": [
+   0.23962,
+   0.84016,
+   0.08059,
+   0.24809,
+   0.85225,
+   0.09101
+  ]
+ },
+ {
+  "name": "Right pisiform bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.pisiform_bone_r"
+  ],
+  "role": "Provides leverage for flexor carpi ulnaris.",
+  "tip": "Pea-shaped bone on the palmar side of the triquetrum.",
+  "id": "right-pisiform-bone",
+  "scene": "body",
+  "bounds": [
+   -0.24809,
+   0.84016,
+   0.08059,
+   -0.23962,
+   0.85225,
+   0.09101
+  ]
+ },
+ {
+  "name": "Left trapezium bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.trapezium_bone_l"
+  ],
+  "role": "Enables thumb opposition at the saddle joint.",
+  "tip": "Directly beneath the first metacarpal.",
+  "id": "left-trapezium-bone",
+  "scene": "body",
+  "bounds": [
+   0.27339,
+   0.83606,
+   0.07039,
+   0.29106,
+   0.85686,
+   0.08792
+  ]
+ },
+ {
+  "name": "Right trapezium bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.trapezium_bone_r"
+  ],
+  "role": "Enables thumb opposition at the saddle joint.",
+  "tip": "Directly beneath the first metacarpal.",
+  "id": "right-trapezium-bone",
+  "scene": "body",
+  "bounds": [
+   -0.29106,
+   0.83606,
+   0.07039,
+   -0.27339,
+   0.85686,
+   0.08792
+  ]
+ },
+ {
+  "name": "Left trapezoid bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.trapezoid_bone_l"
+  ],
+  "role": "Stabilizes the base of the index metacarpal.",
+  "tip": "A wedge between trapezium and capitate.",
+  "id": "left-trapezoid-bone",
+  "scene": "body",
+  "bounds": [
+   0.27066,
+   0.83294,
+   0.06599,
+   0.28237,
+   0.84607,
+   0.08153
+  ]
+ },
+ {
+  "name": "Right trapezoid bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.trapezoid_bone_r"
+  ],
+  "role": "Stabilizes the base of the index metacarpal.",
+  "tip": "A wedge between trapezium and capitate.",
+  "id": "right-trapezoid-bone",
+  "scene": "body",
+  "bounds": [
+   -0.28237,
+   0.83294,
+   0.06599,
+   -0.27066,
+   0.84607,
+   0.08153
+  ]
+ },
+ {
+  "name": "Left capitate bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.capitate_bone_l"
+  ],
+  "role": "Supports the central column of the hand.",
+  "tip": "The largest carpal lies under the middle metacarpal.",
+  "id": "left-capitate-bone",
+  "scene": "body",
+  "bounds": [
+   0.25655,
+   0.83226,
+   0.06269,
+   0.27316,
+   0.85567,
+   0.08066
+  ]
+ },
+ {
+  "name": "Right capitate bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.capitate_bone_r"
+  ],
+  "role": "Supports the central column of the hand.",
+  "tip": "The largest carpal lies under the middle metacarpal.",
+  "id": "right-capitate-bone",
+  "scene": "body",
+  "bounds": [
+   -0.27316,
+   0.83226,
+   0.06269,
+   -0.25655,
+   0.85567,
+   0.08066
+  ]
+ },
+ {
+  "name": "Left hamate bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.hamate_bone_l"
+  ],
+  "role": "Supports the ring and little metacarpals.",
+  "tip": "A hook projects toward the palm.",
+  "id": "left-hamate-bone",
+  "scene": "body",
+  "bounds": [
+   0.24423,
+   0.83133,
+   0.06376,
+   0.26033,
+   0.85149,
+   0.08718
+  ]
+ },
+ {
+  "name": "Right hamate bone",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.hamate_bone_r"
+  ],
+  "role": "Supports the ring and little metacarpals.",
+  "tip": "A hook projects toward the palm.",
+  "id": "right-hamate-bone",
+  "scene": "body",
+  "bounds": [
+   -0.26033,
+   0.83133,
+   0.06376,
+   -0.24423,
+   0.85149,
+   0.08718
+  ]
+ },
+ {
+  "name": "Left hip bone",
+  "system": "Skeletal",
+  "region": "Lower limb",
+  "keys": [
+   "skeletal.hip_bone_l"
+  ],
+  "role": "Transfers load between the sacrum and femur.",
+  "tip": "Ilium, ischium and pubis meet at the acetabulum.",
+  "id": "left-hip-bone",
+  "scene": "body",
+  "bounds": [
+   0.00294,
+   0.79773,
+   -0.03306,
+   0.13489,
+   1.01233,
+   0.10977
+  ]
+ },
+ {
+  "name": "Right hip bone",
+  "system": "Skeletal",
+  "region": "Lower limb",
+  "keys": [
+   "skeletal.hip_bone_r"
+  ],
+  "role": "Transfers load between the sacrum and femur.",
+  "tip": "Ilium, ischium and pubis meet at the acetabulum.",
+  "id": "right-hip-bone",
+  "scene": "body",
+  "bounds": [
+   -0.13489,
+   0.79773,
+   -0.03306,
+   -0.00294,
+   1.01233,
+   0.10977
+  ]
+ },
+ {
+  "name": "Left femur",
+  "system": "Skeletal",
+  "region": "Lower limb",
+  "keys": [
+   "skeletal.femur_l"
+  ],
+  "role": "Carries weight from the hip to the knee.",
+  "tip": "A rounded head, angled neck and two broad distal condyles.",
+  "id": "left-femur",
+  "scene": "body",
+  "bounds": [
+   0.03193,
+   0.43026,
+   -0.00563,
+   0.14853,
+   0.88469,
+   0.07247
+  ]
+ },
+ {
+  "name": "Right femur",
+  "system": "Skeletal",
+  "region": "Lower limb",
+  "keys": [
+   "skeletal.femur_r"
+  ],
+  "role": "Carries weight from the hip to the knee.",
+  "tip": "A rounded head, angled neck and two broad distal condyles.",
+  "id": "right-femur",
+  "scene": "body",
+  "bounds": [
+   -0.14853,
+   0.43026,
+   -0.00563,
+   -0.03193,
+   0.88469,
+   0.07247
+  ]
+ },
+ {
+  "name": "Left patella",
+  "system": "Skeletal",
+  "region": "Lower limb",
+  "keys": [
+   "skeletal.patella_l"
+  ],
+  "role": "Improves the leverage of the quadriceps tendon.",
+  "tip": "Triangular kneecap in front of the distal femur.",
+  "id": "left-patella",
+  "scene": "body",
+  "bounds": [
+   0.06285,
+   0.42419,
+   0.04962,
+   0.10604,
+   0.46512,
+   0.07238
+  ]
+ },
+ {
+  "name": "Right patella",
+  "system": "Skeletal",
+  "region": "Lower limb",
+  "keys": [
+   "skeletal.patella_r"
+  ],
+  "role": "Improves the leverage of the quadriceps tendon.",
+  "tip": "Triangular kneecap in front of the distal femur.",
+  "id": "right-patella",
+  "scene": "body",
+  "bounds": [
+   -0.10604,
+   0.42419,
+   0.04962,
+   -0.06285,
+   0.46512,
+   0.07238
+  ]
+ },
+ {
+  "name": "Left tibia",
+  "system": "Skeletal",
+  "region": "Lower limb",
+  "keys": [
+   "skeletal.tibia_l"
+  ],
+  "role": "Carries most of the load between knee and ankle.",
+  "tip": "The larger medial shin bone forms the inner ankle prominence.",
+  "id": "left-tibia",
+  "scene": "body",
+  "bounds": [
+   0.03734,
+   0.07561,
+   -0.00924,
+   0.11578,
+   0.43355,
+   0.05878
+  ]
+ },
+ {
+  "name": "Right tibia",
+  "system": "Skeletal",
+  "region": "Lower limb",
+  "keys": [
+   "skeletal.tibia_r"
+  ],
+  "role": "Carries most of the load between knee and ankle.",
+  "tip": "The larger medial shin bone forms the inner ankle prominence.",
+  "id": "right-tibia",
+  "scene": "body",
+  "bounds": [
+   -0.11578,
+   0.07561,
+   -0.00924,
+   -0.03734,
+   0.43355,
+   0.05878
+  ]
+ },
+ {
+  "name": "Left fibula",
+  "system": "Skeletal",
+  "region": "Lower limb",
+  "keys": [
+   "skeletal.fibula_l"
+  ],
+  "role": "Stabilizes the outer ankle and provides muscle attachments.",
+  "tip": "The slender lateral bone ends at the lateral malleolus.",
+  "id": "left-fibula",
+  "scene": "body",
+  "bounds": [
+   0.08862,
+   0.05559,
+   -0.00597,
+   0.12486,
+   0.41808,
+   0.02695
+  ]
+ },
+ {
+  "name": "Right fibula",
+  "system": "Skeletal",
+  "region": "Lower limb",
+  "keys": [
+   "skeletal.fibula_r"
+  ],
+  "role": "Stabilizes the outer ankle and provides muscle attachments.",
+  "tip": "The slender lateral bone ends at the lateral malleolus.",
+  "id": "right-fibula",
+  "scene": "body",
+  "bounds": [
+   -0.12486,
+   0.05559,
+   -0.00597,
+   -0.08862,
+   0.41808,
+   0.02695
+  ]
+ },
+ {
+  "name": "Left talus",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.talus_l"
+  ],
+  "role": "Transfers weight from the leg into the foot.",
+  "tip": "A rounded dome fits between the ankle prominences.",
+  "id": "left-talus",
+  "scene": "body",
+  "bounds": [
+   0.05366,
+   0.05025,
+   -0.01239,
+   0.09577,
+   0.08586,
+   0.04668
+  ]
+ },
+ {
+  "name": "Right talus",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.talus_r"
+  ],
+  "role": "Transfers weight from the leg into the foot.",
+  "tip": "A rounded dome fits between the ankle prominences.",
+  "id": "right-talus",
+  "scene": "body",
+  "bounds": [
+   -0.09577,
+   0.05025,
+   -0.01239,
+   -0.05366,
+   0.08586,
+   0.04668
+  ]
+ },
+ {
+  "name": "Left calcaneus",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.calcaneus_l"
+  ],
+  "role": "Supports the heel and receives the Achilles tendon.",
+  "tip": "The largest tarsal sits below the talus.",
+  "id": "left-calcaneus",
+  "scene": "body",
+  "bounds": [
+   0.05469,
+   0.01182,
+   -0.03785,
+   0.10224,
+   0.06293,
+   0.03785
+  ]
+ },
+ {
+  "name": "Right calcaneus",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.calcaneus_r"
+  ],
+  "role": "Supports the heel and receives the Achilles tendon.",
+  "tip": "The largest tarsal sits below the talus.",
+  "id": "right-calcaneus",
+  "scene": "body",
+  "bounds": [
+   -0.10224,
+   0.01182,
+   -0.03785,
+   -0.05469,
+   0.06293,
+   0.03785
+  ]
+ },
+ {
+  "name": "Left navicular bone",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.navicular_bone_l"
+  ],
+  "role": "Helps support the medial longitudinal arch.",
+  "tip": "Between the talus and the three cuneiforms.",
+  "id": "left-navicular-bone",
+  "scene": "body",
+  "bounds": [
+   0.0527,
+   0.04883,
+   0.03859,
+   0.09338,
+   0.07636,
+   0.06263
+  ]
+ },
+ {
+  "name": "Right navicular bone",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.navicular_bone_r"
+  ],
+  "role": "Helps support the medial longitudinal arch.",
+  "tip": "Between the talus and the three cuneiforms.",
+  "id": "right-navicular-bone",
+  "scene": "body",
+  "bounds": [
+   -0.09338,
+   0.04883,
+   0.03859,
+   -0.0527,
+   0.07636,
+   0.06263
+  ]
+ },
+ {
+  "name": "Left cuboid bone",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.cuboid_bone_l"
+  ],
+  "role": "Supports the outer column of the foot.",
+  "tip": "Between the heel and the fourth and fifth metatarsals.",
+  "id": "left-cuboid-bone",
+  "scene": "body",
+  "bounds": [
+   0.07952,
+   0.02929,
+   0.03025,
+   0.11174,
+   0.06014,
+   0.06444
+  ]
+ },
+ {
+  "name": "Right cuboid bone",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.cuboid_bone_r"
+  ],
+  "role": "Supports the outer column of the foot.",
+  "tip": "Between the heel and the fourth and fifth metatarsals.",
+  "id": "right-cuboid-bone",
+  "scene": "body",
+  "bounds": [
+   -0.11174,
+   0.02929,
+   0.03025,
+   -0.07952,
+   0.06014,
+   0.06444
+  ]
+ },
+ {
+  "name": "Left medial cuneiform bone",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.medial_cuneiform_bone_l"
+  ],
+  "role": "Supports the first metatarsal.",
+  "tip": "The innermost wedge behind the big toe.",
+  "id": "left-medial-cuneiform-bone",
+  "scene": "body",
+  "bounds": [
+   0.05806,
+   0.03581,
+   0.05272,
+   0.08316,
+   0.06813,
+   0.08568
+  ]
+ },
+ {
+  "name": "Right medial cuneiform bone",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.medial_cuneiform_bone_r"
+  ],
+  "role": "Supports the first metatarsal.",
+  "tip": "The innermost wedge behind the big toe.",
+  "id": "right-medial-cuneiform-bone",
+  "scene": "body",
+  "bounds": [
+   -0.08316,
+   0.03581,
+   0.05272,
+   -0.05806,
+   0.06813,
+   0.08568
+  ]
+ },
+ {
+  "name": "Left intermediate cuneiform bone",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.intermediate_cuneiform_bone_l"
+  ],
+  "role": "Stabilizes the base of the second metatarsal.",
+  "tip": "The small central wedge in the cuneiform row.",
+  "id": "left-intermediate-cuneiform-bone",
+  "scene": "body",
+  "bounds": [
+   0.07385,
+   0.04705,
+   0.05349,
+   0.09338,
+   0.07109,
+   0.07644
+  ]
+ },
+ {
+  "name": "Right intermediate cuneiform bone",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.intermediate_cuneiform_bone_r"
+  ],
+  "role": "Stabilizes the base of the second metatarsal.",
+  "tip": "The small central wedge in the cuneiform row.",
+  "id": "right-intermediate-cuneiform-bone",
+  "scene": "body",
+  "bounds": [
+   -0.09338,
+   0.04705,
+   0.05349,
+   -0.07385,
+   0.07109,
+   0.07644
+  ]
+ },
+ {
+  "name": "Left lateral cuneiform bone",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.lateral_cuneiform_bone_l"
+  ],
+  "role": "Supports the third metatarsal.",
+  "tip": "The outer wedge beside the cuboid.",
+  "id": "left-lateral-cuneiform-bone",
+  "scene": "body",
+  "bounds": [
+   0.0813,
+   0.0406,
+   0.04752,
+   0.10553,
+   0.06748,
+   0.07399
+  ]
+ },
+ {
+  "name": "Right lateral cuneiform bone",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.lateral_cuneiform_bone_r"
+  ],
+  "role": "Supports the third metatarsal.",
+  "tip": "The outer wedge beside the cuboid.",
+  "id": "right-lateral-cuneiform-bone",
+  "scene": "body",
+  "bounds": [
+   -0.10553,
+   0.0406,
+   0.04752,
+   -0.0813,
+   0.06748,
+   0.07399
+  ]
+ },
+ {
+  "name": "Left metatarsal 5",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.fifth_metatarsal_bone_l"
+  ],
+  "role": "Transfers load from the midfoot to a toe.",
+  "tip": "Ray 5. Count from the big toe.",
+  "id": "left-metatarsal-5",
+  "scene": "body",
+  "bounds": [
+   0.10094,
+   0.0104,
+   0.03968,
+   0.13797,
+   0.04144,
+   0.1134
+  ]
+ },
+ {
+  "name": "Right metatarsal 5",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.fifth_metatarsal_bone_r"
+  ],
+  "role": "Transfers load from the midfoot to a toe.",
+  "tip": "Ray 5. Count from the big toe.",
+  "id": "right-metatarsal-5",
+  "scene": "body",
+  "bounds": [
+   -0.13797,
+   0.0104,
+   0.03968,
+   -0.10094,
+   0.04144,
+   0.1134
+  ]
+ },
+ {
+  "name": "Left metatarsal 1",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.first_metatarsal_bone_l"
+  ],
+  "role": "Transfers load from the midfoot to a toe.",
+  "tip": "Ray 1. Count from the big toe.",
+  "id": "left-metatarsal-1",
+  "scene": "body",
+  "bounds": [
+   0.06032,
+   0.01502,
+   0.07462,
+   0.08217,
+   0.05992,
+   0.13811
+  ]
+ },
+ {
+  "name": "Right metatarsal 1",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.first_metatarsal_bone_r"
+  ],
+  "role": "Transfers load from the midfoot to a toe.",
+  "tip": "Ray 1. Count from the big toe.",
+  "id": "right-metatarsal-1",
+  "scene": "body",
+  "bounds": [
+   -0.08217,
+   0.01502,
+   0.07459,
+   -0.06032,
+   0.05992,
+   0.13811
+  ]
+ },
+ {
+  "name": "Left metatarsal 4",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.fourth_metatarsal_bone_l"
+  ],
+  "role": "Transfers load from the midfoot to a toe.",
+  "tip": "Ray 4. Count from the big toe.",
+  "id": "left-metatarsal-4",
+  "scene": "body",
+  "bounds": [
+   0.09435,
+   0.01279,
+   0.05739,
+   0.12423,
+   0.04977,
+   0.12582
+  ]
+ },
+ {
+  "name": "Right metatarsal 4",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.fourth_metatarsal_bone_r"
+  ],
+  "role": "Transfers load from the midfoot to a toe.",
+  "tip": "Ray 4. Count from the big toe.",
+  "id": "right-metatarsal-4",
+  "scene": "body",
+  "bounds": [
+   -0.12423,
+   0.01279,
+   0.05739,
+   -0.09435,
+   0.04977,
+   0.12582
+  ]
+ },
+ {
+  "name": "Left metatarsal 2",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.second_metatarsal_bone_l"
+  ],
+  "role": "Transfers load from the midfoot to a toe.",
+  "tip": "Ray 2. Count from the big toe.",
+  "id": "left-metatarsal-2",
+  "scene": "body",
+  "bounds": [
+   0.08075,
+   0.01392,
+   0.06841,
+   0.09815,
+   0.06382,
+   0.13886
+  ]
+ },
+ {
+  "name": "Right metatarsal 2",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.second_metatarsal_bone_r"
+  ],
+  "role": "Transfers load from the midfoot to a toe.",
+  "tip": "Ray 2. Count from the big toe.",
+  "id": "right-metatarsal-2",
+  "scene": "body",
+  "bounds": [
+   -0.09815,
+   0.01392,
+   0.06841,
+   -0.08075,
+   0.06382,
+   0.13886
+  ]
+ },
+ {
+  "name": "Left metatarsal 3",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.third_metatarsal_bone_l"
+  ],
+  "role": "Transfers load from the midfoot to a toe.",
+  "tip": "Ray 3. Count from the big toe.",
+  "id": "left-metatarsal-3",
+  "scene": "body",
+  "bounds": [
+   0.08915,
+   0.0138,
+   0.06728,
+   0.11222,
+   0.05824,
+   0.13501
+  ]
+ },
+ {
+  "name": "Right metatarsal 3",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.third_metatarsal_bone_r"
+  ],
+  "role": "Transfers load from the midfoot to a toe.",
+  "tip": "Ray 3. Count from the big toe.",
+  "id": "right-metatarsal-3",
+  "scene": "body",
+  "bounds": [
+   -0.11222,
+   0.0138,
+   0.06728,
+   -0.08915,
+   0.05824,
+   0.13501
+  ]
+ },
+ {
+  "name": "Left little toe · distal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.distal_phalanx_of_fifth_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "left-little-toe-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.13852,
+   0.00959,
+   0.13929,
+   0.14642,
+   0.01522,
+   0.15022
+  ]
+ },
+ {
+  "name": "Right little toe · distal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.distal_phalanx_of_fifth_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "right-little-toe-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.14642,
+   0.00959,
+   0.13929,
+   -0.13852,
+   0.01522,
+   0.15022
+  ]
+ },
+ {
+  "name": "Left big toe · distal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.distal_phalanx_of_first_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "left-big-toe-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.06975,
+   0.01033,
+   0.16143,
+   0.09042,
+   0.02181,
+   0.18833
+  ]
+ },
+ {
+  "name": "Right big toe · distal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.distal_phalanx_of_first_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "right-big-toe-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.09042,
+   0.01033,
+   0.16143,
+   -0.06975,
+   0.02181,
+   0.18833
+  ]
+ },
+ {
+  "name": "Left fourth toe · distal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.distal_phalanx_of_fourth_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "left-fourth-toe-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.12779,
+   0.00961,
+   0.15744,
+   0.13657,
+   0.01695,
+   0.16911
+  ]
+ },
+ {
+  "name": "Right fourth toe · distal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.distal_phalanx_of_fourth_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "right-fourth-toe-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.13657,
+   0.00961,
+   0.15744,
+   -0.12779,
+   0.01695,
+   0.16911
+  ]
+ },
+ {
+  "name": "Left second toe · distal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.distal_phalanx_of_second_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "left-second-toe-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.0987,
+   0.00985,
+   0.17736,
+   0.1089,
+   0.01743,
+   0.19103
+  ]
+ },
+ {
+  "name": "Right second toe · distal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.distal_phalanx_of_second_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "right-second-toe-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.1089,
+   0.00985,
+   0.17736,
+   -0.0987,
+   0.01743,
+   0.19103
+  ]
+ },
+ {
+  "name": "Left third toe · distal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.distal_phalanx_of_third_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "left-third-toe-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.11437,
+   0.00985,
+   0.17199,
+   0.12322,
+   0.01603,
+   0.18398
+  ]
+ },
+ {
+  "name": "Right third toe · distal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.distal_phalanx_of_third_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "right-third-toe-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.12322,
+   0.00985,
+   0.17199,
+   -0.11437,
+   0.01603,
+   0.18398
+  ]
+ },
+ {
+  "name": "Left little toe · middle phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.middle_phalanx_of_fifth_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "left-little-toe-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.13684,
+   0.00995,
+   0.13349,
+   0.14543,
+   0.01656,
+   0.14127
+  ]
+ },
+ {
+  "name": "Right little toe · middle phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.middle_phalanx_of_fifth_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "right-little-toe-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.14543,
+   0.00995,
+   0.13349,
+   -0.13684,
+   0.01656,
+   0.14127
+  ]
+ },
+ {
+  "name": "Left fourth toe · middle phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.middle_phalanx_of_fourth_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "left-fourth-toe-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.12433,
+   0.01021,
+   0.14601,
+   0.13547,
+   0.01854,
+   0.16006
+  ]
+ },
+ {
+  "name": "Right fourth toe · middle phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.middle_phalanx_of_fourth_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "right-fourth-toe-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.13547,
+   0.01021,
+   0.14601,
+   -0.12433,
+   0.01854,
+   0.16006
+  ]
+ },
+ {
+  "name": "Left second toe · middle phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.middle_phalanx_of_second_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "left-second-toe-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.09483,
+   0.01223,
+   0.16266,
+   0.10717,
+   0.0213,
+   0.18027
+  ]
+ },
+ {
+  "name": "Right second toe · middle phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.middle_phalanx_of_second_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "right-second-toe-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.10717,
+   0.01223,
+   0.16266,
+   -0.09483,
+   0.0213,
+   0.18027
+  ]
+ },
+ {
+  "name": "Left third toe · middle phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.middle_phalanx_of_third_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "left-third-toe-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.11054,
+   0.01134,
+   0.15712,
+   0.12166,
+   0.01964,
+   0.17454
+  ]
+ },
+ {
+  "name": "Right third toe · middle phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.middle_phalanx_of_third_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "right-third-toe-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.12166,
+   0.01134,
+   0.15712,
+   -0.11054,
+   0.01964,
+   0.17454
+  ]
+ },
+ {
+  "name": "Left little toe · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.proximal_phalanx_of_fifth_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "left-little-toe-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.1263,
+   0.01009,
+   0.10873,
+   0.14464,
+   0.02053,
+   0.13544
+  ]
+ },
+ {
+  "name": "Right little toe · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.proximal_phalanx_of_fifth_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "right-little-toe-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.14464,
+   0.01009,
+   0.10873,
+   -0.1263,
+   0.02053,
+   0.13544
+  ]
+ },
+ {
+  "name": "Left big toe · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.proximal_phalanx_of_first_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "left-big-toe-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.0609,
+   0.01173,
+   0.13364,
+   0.08703,
+   0.02944,
+   0.16814
+  ]
+ },
+ {
+  "name": "Right big toe · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.proximal_phalanx_of_first_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "right-big-toe-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.08703,
+   0.01173,
+   0.13364,
+   -0.0609,
+   0.02944,
+   0.16814
+  ]
+ },
+ {
+  "name": "Left fourth toe · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.proximal_phalanx_of_fourth_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "left-fourth-toe-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.1141,
+   0.01036,
+   0.12216,
+   0.13222,
+   0.02409,
+   0.14817
+  ]
+ },
+ {
+  "name": "Right fourth toe · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.proximal_phalanx_of_fourth_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "right-fourth-toe-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.13222,
+   0.01036,
+   0.12216,
+   -0.1141,
+   0.02409,
+   0.14817
+  ]
+ },
+ {
+  "name": "Left second toe · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.proximal_phalanx_of_second_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "left-second-toe-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.08662,
+   0.01341,
+   0.13617,
+   0.10448,
+   0.02636,
+   0.16554
+  ]
+ },
+ {
+  "name": "Right second toe · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.proximal_phalanx_of_second_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "right-second-toe-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.10448,
+   0.01341,
+   0.13617,
+   -0.08662,
+   0.02636,
+   0.16554
+  ]
+ },
+ {
+  "name": "Left third toe · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.proximal_phalanx_of_third_finger_of_foot_l"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "left-third-toe-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.10241,
+   0.01255,
+   0.12979,
+   0.11879,
+   0.02453,
+   0.16001
+  ]
+ },
+ {
+  "name": "Right third toe · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Foot",
+  "keys": [
+   "skeletal.proximal_phalanx_of_third_finger_of_foot_r"
+  ],
+  "role": "Supports toe motion during push-off.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "right-third-toe-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.11879,
+   0.01255,
+   0.12979,
+   -0.10241,
+   0.02453,
+   0.16001
+  ]
+ },
+ {
+  "name": "Left little finger · distal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.distal_phalanx_of_fifth_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "left-little-finger-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.22608,
+   0.72334,
+   0.12247,
+   0.23466,
+   0.73646,
+   0.13727
+  ]
+ },
+ {
+  "name": "Right little finger · distal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.distal_phalanx_of_fifth_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "right-little-finger-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.23466,
+   0.72334,
+   0.12247,
+   -0.22608,
+   0.73646,
+   0.13727
+  ]
+ },
+ {
+  "name": "Left thumb · distal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.distal_phalanx_of_first_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "left-thumb-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.32062,
+   0.76724,
+   0.11109,
+   0.33463,
+   0.79136,
+   0.12785
+  ]
+ },
+ {
+  "name": "Right thumb · distal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.distal_phalanx_of_first_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "right-thumb-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.33463,
+   0.76724,
+   0.11109,
+   -0.32062,
+   0.79136,
+   0.12785
+  ]
+ },
+ {
+  "name": "Left ring finger · distal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.distal_phalanx_of_fourth_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "left-ring-finger-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.25333,
+   0.71114,
+   0.13338,
+   0.26195,
+   0.72075,
+   0.14956
+  ]
+ },
+ {
+  "name": "Right ring finger · distal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.distal_phalanx_of_fourth_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "right-ring-finger-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.26195,
+   0.71114,
+   0.13338,
+   -0.25333,
+   0.72075,
+   0.14956
+  ]
+ },
+ {
+  "name": "Left index finger · distal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.distal_phalanx_of_second_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "left-index-finger-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.31114,
+   0.70817,
+   0.12399,
+   0.32157,
+   0.72247,
+   0.14164
+  ]
+ },
+ {
+  "name": "Right index finger · distal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.distal_phalanx_of_second_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "right-index-finger-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.32157,
+   0.70817,
+   0.12399,
+   -0.31114,
+   0.72247,
+   0.14164
+  ]
+ },
+ {
+  "name": "Left middle finger · distal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.distal_phalanx_of_third_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "left-middle-finger-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.28025,
+   0.69907,
+   0.13284,
+   0.29011,
+   0.71298,
+   0.15074
+  ]
+ },
+ {
+  "name": "Right middle finger · distal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.distal_phalanx_of_third_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The tip segment beneath the nail.",
+  "id": "right-middle-finger-distal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.29011,
+   0.69907,
+   0.13284,
+   -0.28025,
+   0.71298,
+   0.15074
+  ]
+ },
+ {
+  "name": "Left metacarpal 5",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.fifth_metacarpal_bone_l"
+  ],
+  "role": "Links the wrist to a finger.",
+  "tip": "Ray 5. Count from the thumb.",
+  "id": "left-metacarpal-5",
+  "scene": "body",
+  "bounds": [
+   0.23251,
+   0.78051,
+   0.07265,
+   0.25343,
+   0.83747,
+   0.09816
+  ]
+ },
+ {
+  "name": "Right metacarpal 5",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.fifth_metacarpal_bone_r"
+  ],
+  "role": "Links the wrist to a finger.",
+  "tip": "Ray 5. Count from the thumb.",
+  "id": "right-metacarpal-5",
+  "scene": "body",
+  "bounds": [
+   -0.25343,
+   0.78051,
+   0.07265,
+   -0.23251,
+   0.83747,
+   0.09816
+  ]
+ },
+ {
+  "name": "Left metacarpal 1",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.first_metacarpal_bone_l"
+  ],
+  "role": "Links the wrist to a finger.",
+  "tip": "Ray 1. Count from the thumb.",
+  "id": "left-metacarpal-1",
+  "scene": "body",
+  "bounds": [
+   0.28118,
+   0.80975,
+   0.07628,
+   0.31984,
+   0.84812,
+   0.10775
+  ]
+ },
+ {
+  "name": "Right metacarpal 1",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.first_metacarpal_bone_r"
+  ],
+  "role": "Links the wrist to a finger.",
+  "tip": "Ray 1. Count from the thumb.",
+  "id": "right-metacarpal-1",
+  "scene": "body",
+  "bounds": [
+   -0.31984,
+   0.80975,
+   0.07628,
+   -0.28118,
+   0.84812,
+   0.10775
+  ]
+ },
+ {
+  "name": "Left metacarpal 4",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.fourth_metacarpal_bone_l"
+  ],
+  "role": "Links the wrist to a finger.",
+  "tip": "Ray 4. Count from the thumb.",
+  "id": "left-metacarpal-4",
+  "scene": "body",
+  "bounds": [
+   0.24919,
+   0.7735,
+   0.06845,
+   0.26227,
+   0.83557,
+   0.0956
+  ]
+ },
+ {
+  "name": "Right metacarpal 4",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.fourth_metacarpal_bone_r"
+  ],
+  "role": "Links the wrist to a finger.",
+  "tip": "Ray 4. Count from the thumb.",
+  "id": "right-metacarpal-4",
+  "scene": "body",
+  "bounds": [
+   -0.26227,
+   0.7735,
+   0.06845,
+   -0.24919,
+   0.83557,
+   0.0956
+  ]
+ },
+ {
+  "name": "Left little finger · middle phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.middle_phalanx_of_fifth_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "left-little-finger-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.22607,
+   0.73458,
+   0.10864,
+   0.23812,
+   0.75503,
+   0.12592
+  ]
+ },
+ {
+  "name": "Right little finger · middle phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.middle_phalanx_of_fifth_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "right-little-finger-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.23812,
+   0.73458,
+   0.10864,
+   -0.22607,
+   0.75503,
+   0.12592
+  ]
+ },
+ {
+  "name": "Left ring finger · middle phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.middle_phalanx_of_fourth_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "left-ring-finger-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.25051,
+   0.71624,
+   0.11037,
+   0.26308,
+   0.74109,
+   0.1354
+  ]
+ },
+ {
+  "name": "Right ring finger · middle phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.middle_phalanx_of_fourth_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "right-ring-finger-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.26308,
+   0.71624,
+   0.11037,
+   -0.25051,
+   0.74109,
+   0.1354
+  ]
+ },
+ {
+  "name": "Left index finger · middle phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.middle_phalanx_of_second_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "left-index-finger-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.30404,
+   0.71745,
+   0.10494,
+   0.31917,
+   0.73877,
+   0.12657
+  ]
+ },
+ {
+  "name": "Right index finger · middle phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.middle_phalanx_of_second_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "right-index-finger-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.31917,
+   0.71745,
+   0.10494,
+   -0.30404,
+   0.73877,
+   0.12657
+  ]
+ },
+ {
+  "name": "Left middle finger · middle phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.middle_phalanx_of_third_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "left-middle-finger-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.27526,
+   0.70864,
+   0.11173,
+   0.28947,
+   0.73489,
+   0.13555
+  ]
+ },
+ {
+  "name": "Right middle finger · middle phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.middle_phalanx_of_third_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The central segment, absent in the thumb and big toe.",
+  "id": "right-middle-finger-middle-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.28947,
+   0.70864,
+   0.11173,
+   -0.27526,
+   0.73489,
+   0.13555
+  ]
+ },
+ {
+  "name": "Left little finger · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.proximal_phalanx_of_fifth_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "left-little-finger-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.22938,
+   0.75092,
+   0.09192,
+   0.24422,
+   0.78473,
+   0.11356
+  ]
+ },
+ {
+  "name": "Right little finger · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.proximal_phalanx_of_fifth_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "right-little-finger-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.24422,
+   0.75092,
+   0.09192,
+   -0.22938,
+   0.78473,
+   0.11356
+  ]
+ },
+ {
+  "name": "Left thumb · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.proximal_phalanx_of_first_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "left-thumb-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.30837,
+   0.78432,
+   0.09606,
+   0.32929,
+   0.81686,
+   0.11908
+  ]
+ },
+ {
+  "name": "Right thumb · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.proximal_phalanx_of_first_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "right-thumb-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.32929,
+   0.78432,
+   0.09606,
+   -0.30837,
+   0.81686,
+   0.11908
+  ]
+ },
+ {
+  "name": "Left ring finger · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.proximal_phalanx_of_fourth_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "left-ring-finger-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.24822,
+   0.73707,
+   0.08882,
+   0.26217,
+   0.7775,
+   0.11609
+  ]
+ },
+ {
+  "name": "Right ring finger · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.proximal_phalanx_of_fourth_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "right-ring-finger-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.26217,
+   0.73707,
+   0.08882,
+   -0.24822,
+   0.7775,
+   0.11609
+  ]
+ },
+ {
+  "name": "Left index finger · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.proximal_phalanx_of_second_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "left-index-finger-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.28997,
+   0.73277,
+   0.08718,
+   0.31272,
+   0.77168,
+   0.11089
+  ]
+ },
+ {
+  "name": "Right index finger · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.proximal_phalanx_of_second_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "right-index-finger-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.31272,
+   0.73277,
+   0.08718,
+   -0.28997,
+   0.77168,
+   0.11089
+  ]
+ },
+ {
+  "name": "Left middle finger · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.proximal_phalanx_of_third_finger_of_hand_l"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "left-middle-finger-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   0.26766,
+   0.73123,
+   0.0883,
+   0.28661,
+   0.77338,
+   0.11846
+  ]
+ },
+ {
+  "name": "Right middle finger · proximal phalanx",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.proximal_phalanx_of_third_finger_of_hand_r"
+  ],
+  "role": "Supports fine positioning and grasp.",
+  "tip": "The first segment beyond the palm or midfoot.",
+  "id": "right-middle-finger-proximal-phalanx",
+  "scene": "body",
+  "bounds": [
+   -0.28661,
+   0.73123,
+   0.0883,
+   -0.26766,
+   0.77338,
+   0.11846
+  ]
+ },
+ {
+  "name": "Left metacarpal 2",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.second_metacarpal_bone_l"
+  ],
+  "role": "Links the wrist to a finger.",
+  "tip": "Ray 2. Count from the thumb.",
+  "id": "left-metacarpal-2",
+  "scene": "body",
+  "bounds": [
+   0.27026,
+   0.76693,
+   0.06965,
+   0.30236,
+   0.83746,
+   0.09628
+  ]
+ },
+ {
+  "name": "Right metacarpal 2",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.second_metacarpal_bone_r"
+  ],
+  "role": "Links the wrist to a finger.",
+  "tip": "Ray 2. Count from the thumb.",
+  "id": "right-metacarpal-2",
+  "scene": "body",
+  "bounds": [
+   -0.30236,
+   0.76693,
+   0.06965,
+   -0.27026,
+   0.83746,
+   0.09628
+  ]
+ },
+ {
+  "name": "Left metacarpal 3",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.third_metacarpal_bone_l"
+  ],
+  "role": "Links the wrist to a finger.",
+  "tip": "Ray 3. Count from the thumb.",
+  "id": "left-metacarpal-3",
+  "scene": "body",
+  "bounds": [
+   0.26063,
+   0.76897,
+   0.06472,
+   0.28141,
+   0.83566,
+   0.09643
+  ]
+ },
+ {
+  "name": "Right metacarpal 3",
+  "system": "Skeletal",
+  "region": "Hand",
+  "keys": [
+   "skeletal.third_metacarpal_bone_r"
+  ],
+  "role": "Links the wrist to a finger.",
+  "tip": "Ray 3. Count from the thumb.",
+  "id": "right-metacarpal-3",
+  "scene": "body",
+  "bounds": [
+   -0.28141,
+   0.76897,
+   0.06472,
+   -0.26063,
+   0.83566,
+   0.09643
+  ]
+ },
+ {
+  "name": "Left rib 8",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.eighth_rib_l"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects indirectly to the sternum via the costal margin. Count ribs from the top down.",
+  "id": "left-rib-8",
+  "scene": "body",
+  "bounds": [
+   0.01741,
+   1.13568,
+   -0.04272,
+   0.13528,
+   1.28715,
+   0.12065
+  ]
+ },
+ {
+  "name": "Right rib 8",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.eighth_rib_r"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects indirectly to the sternum via the costal margin. Count ribs from the top down.",
+  "id": "right-rib-8",
+  "scene": "body",
+  "bounds": [
+   -0.1352,
+   1.13574,
+   -0.04261,
+   -0.01741,
+   1.28738,
+   0.12075
+  ]
+ },
+ {
+  "name": "Left rib 11",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.eleventh_rib_l"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Has no anterior connection to the sternum. Count ribs from the top down.",
+  "id": "left-rib-11",
+  "scene": "body",
+  "bounds": [
+   0.0199,
+   1.0596,
+   -0.02451,
+   0.11958,
+   1.19134,
+   0.05659
+  ]
+ },
+ {
+  "name": "Right rib 11",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.eleventh_rib_r"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Has no anterior connection to the sternum. Count ribs from the top down.",
+  "id": "right-rib-11",
+  "scene": "body",
+  "bounds": [
+   -0.11958,
+   1.05934,
+   -0.02451,
+   -0.01991,
+   1.19141,
+   0.05654
+  ]
+ },
+ {
+  "name": "Left rib 12",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.twelfth_rib_l"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Has no anterior connection to the sternum. Count ribs from the top down.",
+  "id": "left-rib-12",
+  "scene": "body",
+  "bounds": [
+   0.01943,
+   1.05693,
+   -0.01438,
+   0.0854,
+   1.15469,
+   0.02997
+  ]
+ },
+ {
+  "name": "Right rib 12",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.twelfth_rib_r"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Has no anterior connection to the sternum. Count ribs from the top down.",
+  "id": "right-rib-12",
+  "scene": "body",
+  "bounds": [
+   -0.08541,
+   1.05693,
+   -0.01438,
+   -0.01943,
+   1.15469,
+   0.02997
+  ]
+ },
+ {
+  "name": "Left rib 9",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.ninth_rib_l"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects indirectly to the sternum via the costal margin. Count ribs from the top down.",
+  "id": "left-rib-9",
+  "scene": "body",
+  "bounds": [
+   0.0183,
+   1.10415,
+   -0.03956,
+   0.13348,
+   1.25935,
+   0.09279
+  ]
+ },
+ {
+  "name": "Right rib 9",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.ninth_rib_r"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects indirectly to the sternum via the costal margin. Count ribs from the top down.",
+  "id": "right-rib-9",
+  "scene": "body",
+  "bounds": [
+   -0.13333,
+   1.10416,
+   -0.03952,
+   -0.01829,
+   1.25935,
+   0.09279
+  ]
+ },
+ {
+  "name": "Left rib 10",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.tenth_rib_l"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects indirectly to the sternum via the costal margin. Count ribs from the top down.",
+  "id": "left-rib-10",
+  "scene": "body",
+  "bounds": [
+   0.01856,
+   1.07276,
+   -0.03152,
+   0.13146,
+   1.22956,
+   0.07781
+  ]
+ },
+ {
+  "name": "Right rib 10",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.tenth_rib_r"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects indirectly to the sternum via the costal margin. Count ribs from the top down.",
+  "id": "right-rib-10",
+  "scene": "body",
+  "bounds": [
+   -0.13146,
+   1.07293,
+   -0.03148,
+   -0.01861,
+   1.22966,
+   0.07787
+  ]
+ },
+ {
+  "name": "Left rib 5",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.fifth_rib_l"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "left-rib-5",
+  "scene": "body",
+  "bounds": [
+   0.01559,
+   1.24172,
+   -0.03352,
+   0.13137,
+   1.36783,
+   0.15582
+  ]
+ },
+ {
+  "name": "Right rib 5",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.fifth_rib_r"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "right-rib-5",
+  "scene": "body",
+  "bounds": [
+   -0.13128,
+   1.24179,
+   -0.03335,
+   -0.01558,
+   1.36765,
+   0.15579
+  ]
+ },
+ {
+  "name": "Left rib 1",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.first_rib_l"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "left-rib-1",
+  "scene": "body",
+  "bounds": [
+   0.0163,
+   1.3876,
+   0.02019,
+   0.07101,
+   1.44683,
+   0.09071
+  ]
+ },
+ {
+  "name": "Right rib 1",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.first_rib_r"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "right-rib-1",
+  "scene": "body",
+  "bounds": [
+   -0.07107,
+   1.38753,
+   0.02019,
+   -0.0163,
+   1.44683,
+   0.09084
+  ]
+ },
+ {
+  "name": "Left rib 4",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.fourth_rib_l"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "left-rib-4",
+  "scene": "body",
+  "bounds": [
+   0.01584,
+   1.27802,
+   -0.02317,
+   0.12542,
+   1.39494,
+   0.14652
+  ]
+ },
+ {
+  "name": "Right rib 4",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.fourth_rib_r"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "right-rib-4",
+  "scene": "body",
+  "bounds": [
+   -0.1251,
+   1.27802,
+   -0.02331,
+   -0.01583,
+   1.39466,
+   0.14649
+  ]
+ },
+ {
+  "name": "Left rib 2",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.second_rib_l"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "left-rib-2",
+  "scene": "body",
+  "bounds": [
+   0.01728,
+   1.34555,
+   0.00835,
+   0.09945,
+   1.43659,
+   0.1204
+  ]
+ },
+ {
+  "name": "Right rib 2",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.second_rib_r"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "right-rib-2",
+  "scene": "body",
+  "bounds": [
+   -0.09944,
+   1.34548,
+   0.00846,
+   -0.01727,
+   1.43665,
+   0.1204
+  ]
+ },
+ {
+  "name": "Left rib 7",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.seventh_rib_l"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "left-rib-7",
+  "scene": "body",
+  "bounds": [
+   0.01631,
+   1.17173,
+   -0.04251,
+   0.14156,
+   1.31621,
+   0.13873
+  ]
+ },
+ {
+  "name": "Right rib 7",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.seventh_rib_r"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "right-rib-7",
+  "scene": "body",
+  "bounds": [
+   -0.14168,
+   1.17188,
+   -0.04283,
+   -0.01613,
+   1.31606,
+   0.13873
+  ]
+ },
+ {
+  "name": "Left rib 6",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.sixth_rib_l"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "left-rib-6",
+  "scene": "body",
+  "bounds": [
+   0.01581,
+   1.2062,
+   -0.04368,
+   0.13873,
+   1.34489,
+   0.15253
+  ]
+ },
+ {
+  "name": "Right rib 6",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.sixth_rib_r"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "right-rib-6",
+  "scene": "body",
+  "bounds": [
+   -0.13866,
+   1.2062,
+   -0.0436,
+   -0.01577,
+   1.34482,
+   0.15242
+  ]
+ },
+ {
+  "name": "Left rib 3",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.third_rib_l"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "left-rib-3",
+  "scene": "body",
+  "bounds": [
+   0.01713,
+   1.31111,
+   -0.00914,
+   0.11242,
+   1.41696,
+   0.12992
+  ]
+ },
+ {
+  "name": "Right rib 3",
+  "system": "Skeletal",
+  "region": "Chest",
+  "keys": [
+   "skeletal.third_rib_r"
+  ],
+  "role": "Supports the chest wall and moves with breathing.",
+  "tip": "Connects to the sternum through its own costal cartilage. Count ribs from the top down.",
+  "id": "right-rib-3",
+  "scene": "body",
+  "bounds": [
+   -0.11234,
+   1.31114,
+   -0.00914,
+   -0.01705,
+   1.41678,
+   0.13037
+  ]
+ },
+ {
+  "name": "C1 · Atlas",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.atlas_c1"
+  ],
+  "role": "Cradles the skull during nodding.",
+  "tip": "A ring without a typical vertebral body.",
+  "id": "c1-atlas",
+  "scene": "body",
+  "bounds": [
+   -0.04302,
+   1.53349,
+   0.00776,
+   0.04303,
+   1.55314,
+   0.05683
+  ]
+ },
+ {
+  "name": "C2 · Axis",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.axis_c2"
+  ],
+  "role": "Provides the pivot for head rotation.",
+  "tip": "The dens points up inside the atlas.",
+  "id": "c2-axis",
+  "scene": "body",
+  "bounds": [
+   -0.02678,
+   1.50891,
+   0.00133,
+   0.02682,
+   1.55177,
+   0.05403
+  ]
+ },
+ {
+  "name": "C3 · Cervical vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_c3"
+  ],
+  "role": "Supports the neck and permits head movement.",
+  "tip": "Look for openings in the transverse processes.",
+  "id": "c3-cervical-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.02826,
+   1.49344,
+   -0.00026,
+   0.02826,
+   1.52009,
+   0.05379
+  ]
+ },
+ {
+  "name": "C4 · Cervical vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_c4"
+  ],
+  "role": "Supports the neck and permits head movement.",
+  "tip": "Look for openings in the transverse processes.",
+  "id": "c4-cervical-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.0289,
+   1.48094,
+   0.00106,
+   0.02905,
+   1.50598,
+   0.05342
+  ]
+ },
+ {
+  "name": "C5 · Cervical vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_c5"
+  ],
+  "role": "Supports the neck and permits head movement.",
+  "tip": "Look for openings in the transverse processes.",
+  "id": "c5-cervical-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.03072,
+   1.46928,
+   -0.00422,
+   0.03072,
+   1.49178,
+   0.05215
+  ]
+ },
+ {
+  "name": "C6 · Cervical vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_c6"
+  ],
+  "role": "Supports the neck and permits head movement.",
+  "tip": "Look for openings in the transverse processes.",
+  "id": "c6-cervical-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.03063,
+   1.45411,
+   -0.01297,
+   0.03063,
+   1.4787,
+   0.05057
+  ]
+ },
+ {
+  "name": "C7 · Cervical vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_c7"
+  ],
+  "role": "Supports the neck and permits head movement.",
+  "tip": "Look for openings in the transverse processes.",
+  "id": "c7-cervical-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.03561,
+   1.43889,
+   -0.02351,
+   0.03561,
+   1.46592,
+   0.04679
+  ]
+ },
+ {
+  "name": "L1 · Lumbar vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_l1"
+  ],
+  "role": "Bears substantial weight in the lower back.",
+  "tip": "Recognize the large vertebral body.",
+  "id": "l1-lumbar-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.0372,
+   1.0747,
+   -0.01706,
+   0.03721,
+   1.13392,
+   0.06601
+  ]
+ },
+ {
+  "name": "L2 · Lumbar vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_l2"
+  ],
+  "role": "Bears substantial weight in the lower back.",
+  "tip": "Recognize the large vertebral body.",
+  "id": "l2-lumbar-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.04191,
+   1.05044,
+   -0.01194,
+   0.04191,
+   1.10017,
+   0.07114
+  ]
+ },
+ {
+  "name": "L3 · Lumbar vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_l3"
+  ],
+  "role": "Bears substantial weight in the lower back.",
+  "tip": "Recognize the large vertebral body.",
+  "id": "l3-lumbar-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.04171,
+   1.0214,
+   -0.01193,
+   0.04173,
+   1.0661,
+   0.07301
+  ]
+ },
+ {
+  "name": "L4 · Lumbar vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_l4"
+  ],
+  "role": "Bears substantial weight in the lower back.",
+  "tip": "Recognize the large vertebral body.",
+  "id": "l4-lumbar-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.04435,
+   0.99399,
+   -0.01234,
+   0.04437,
+   1.0369,
+   0.07193
+  ]
+ },
+ {
+  "name": "L5 · Lumbar vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_l5"
+  ],
+  "role": "Bears substantial weight in the lower back.",
+  "tip": "Recognize the large vertebral body.",
+  "id": "l5-lumbar-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.05286,
+   0.95798,
+   -0.01677,
+   0.05292,
+   1.0084,
+   0.06594
+  ]
+ },
+ {
+  "name": "T1 · Thoracic vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_t1"
+  ],
+  "role": "Supports the rib cage at the back of the chest.",
+  "tip": "Look for facets where ribs articulate.",
+  "id": "t1-thoracic-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.03873,
+   1.42309,
+   -0.02973,
+   0.03873,
+   1.45377,
+   0.04242
+  ]
+ },
+ {
+  "name": "T10 · Thoracic vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_t10"
+  ],
+  "role": "Supports the rib cage at the back of the chest.",
+  "tip": "Look for facets where ribs articulate.",
+  "id": "t10-thoracic-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.03755,
+   1.16823,
+   -0.03832,
+   0.03766,
+   1.22755,
+   0.03939
+  ]
+ },
+ {
+  "name": "T11 · Thoracic vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_t11"
+  ],
+  "role": "Supports the rib cage at the back of the chest.",
+  "tip": "Look for facets where ribs articulate.",
+  "id": "t11-thoracic-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.02903,
+   1.1422,
+   -0.03069,
+   0.02903,
+   1.1972,
+   0.04796
+  ]
+ },
+ {
+  "name": "T12 · Thoracic vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_t12"
+  ],
+  "role": "Supports the rib cage at the back of the chest.",
+  "tip": "Look for facets where ribs articulate.",
+  "id": "t12-thoracic-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.02334,
+   1.11244,
+   -0.02335,
+   0.02334,
+   1.16641,
+   0.05734
+  ]
+ },
+ {
+  "name": "T2 · Thoracic vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_t2"
+  ],
+  "role": "Supports the rib cage at the back of the chest.",
+  "tip": "Look for facets where ribs articulate.",
+  "id": "t2-thoracic-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.03747,
+   1.40293,
+   -0.03554,
+   0.03747,
+   1.43779,
+   0.03743
+  ]
+ },
+ {
+  "name": "T3 · Thoracic vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_t3"
+  ],
+  "role": "Supports the rib cage at the back of the chest.",
+  "tip": "Look for facets where ribs articulate.",
+  "id": "t3-thoracic-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.03442,
+   1.37855,
+   -0.04666,
+   0.03442,
+   1.41982,
+   0.03116
+  ]
+ },
+ {
+  "name": "T4 · Thoracic vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_t4"
+  ],
+  "role": "Supports the rib cage at the back of the chest.",
+  "tip": "Look for facets where ribs articulate.",
+  "id": "t4-thoracic-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.03544,
+   1.35411,
+   -0.04719,
+   0.03544,
+   1.39715,
+   0.02412
+  ]
+ },
+ {
+  "name": "T5 · Thoracic vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_t5"
+  ],
+  "role": "Supports the rib cage at the back of the chest.",
+  "tip": "Look for facets where ribs articulate.",
+  "id": "t5-thoracic-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.03771,
+   1.32096,
+   -0.04563,
+   0.03771,
+   1.37432,
+   0.02092
+  ]
+ },
+ {
+  "name": "T6 · Thoracic vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_t6"
+  ],
+  "role": "Supports the rib cage at the back of the chest.",
+  "tip": "Look for facets where ribs articulate.",
+  "id": "t6-thoracic-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.03797,
+   1.28359,
+   -0.04642,
+   0.03797,
+   1.34566,
+   0.02034
+  ]
+ },
+ {
+  "name": "T7 · Thoracic vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_t7"
+  ],
+  "role": "Supports the rib cage at the back of the chest.",
+  "tip": "Look for facets where ribs articulate.",
+  "id": "t7-thoracic-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.03829,
+   1.25551,
+   -0.04443,
+   0.03829,
+   1.31733,
+   0.02206
+  ]
+ },
+ {
+  "name": "T8 · Thoracic vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_t8"
+  ],
+  "role": "Supports the rib cage at the back of the chest.",
+  "tip": "Look for facets where ribs articulate.",
+  "id": "t8-thoracic-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.0351,
+   1.22609,
+   -0.04655,
+   0.0351,
+   1.28633,
+   0.02714
+  ]
+ },
+ {
+  "name": "T9 · Thoracic vertebra",
+  "system": "Skeletal",
+  "region": "Back",
+  "keys": [
+   "skeletal.vertebra_t9"
+  ],
+  "role": "Supports the rib cage at the back of the chest.",
+  "tip": "Look for facets where ribs articulate.",
+  "id": "t9-thoracic-vertebra",
+  "scene": "body",
+  "bounds": [
+   -0.03614,
+   1.20054,
+   -0.04273,
+   0.03614,
+   1.25718,
+   0.03295
+  ]
+ },
+ {
+  "name": "Costal cartilages",
+  "system": "Support",
+  "region": "Chest",
+  "keys": [
+   "skeletal.costal_cartilages"
+  ],
+  "role": "",
+  "tip": "",
+  "parent": "support",
+  "id": "costal-cartilages",
+  "scene": "body",
+  "bounds": [
+   -0.12753,
+   1.06333,
+   0.06993,
+   0.12753,
+   1.39799,
+   0.16649
+  ]
+ },
+ {
+  "name": "Right atrium",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "cardiovascular.right_atrium"
+  ],
+  "role": "Receives venous blood from the body through the venae cavae and coronary sinus.",
+  "tip": "",
+  "parent": "Heart",
+  "id": "right-atrium",
+  "scene": "body",
+  "bounds": [
+   -0.03667,
+   1.24655,
+   0.04609,
+   0.00787,
+   1.34516,
+   0.11971
+  ]
+ },
+ {
+  "name": "Right ventricle",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "cardiovascular.right_ventricle"
+  ],
+  "role": "Pumps blood through the pulmonary valve into the pulmonary trunk.",
+  "tip": "",
+  "parent": "Heart",
+  "id": "right-ventricle",
+  "scene": "body",
+  "bounds": [
+   -0.02154,
+   1.23941,
+   0.0679,
+   0.06101,
+   1.33161,
+   0.13489
+  ]
+ },
+ {
+  "name": "Left atrium",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "cardiovascular.left_atrium"
+  ],
+  "role": "Receives oxygenated blood from the pulmonary veins.",
+  "tip": "",
+  "parent": "Heart",
+  "id": "left-atrium",
+  "scene": "body",
+  "bounds": [
+   -0.02383,
+   1.2633,
+   0.02205,
+   0.06556,
+   1.33853,
+   0.10838
+  ]
+ },
+ {
+  "name": "Left ventricle",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "cardiovascular.left_ventricle"
+  ],
+  "role": "Pumps blood into the aorta through the aortic valve.",
+  "tip": "",
+  "parent": "Heart",
+  "id": "left-ventricle",
+  "scene": "body",
+  "bounds": [
+   0.00247,
+   1.23715,
+   0.03814,
+   0.08223,
+   1.32673,
+   0.12552
+  ]
+ },
+ {
+  "name": "Cerebrum",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.cerebrum"
+  ],
+  "role": "The cerebral hemispheres support perception, language, planning and voluntary movement.",
+  "tip": "",
+  "parent": "Brain",
+  "id": "cerebrum",
+  "scene": "body",
+  "bounds": [
+   -0.06782,
+   1.58188,
+   -0.04652,
+   0.06782,
+   1.70071,
+   0.1349
+  ]
+ },
+ {
+  "name": "Cerebellum",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.cerebellum"
+  ],
+  "role": "Coordinates movement, balance and motor learning.",
+  "tip": "",
+  "parent": "Brain",
+  "id": "cerebellum",
+  "scene": "body",
+  "bounds": [
+   -0.04918,
+   1.56057,
+   -0.02644,
+   0.04915,
+   1.61344,
+   0.04459
+  ]
+ },
+ {
+  "name": "Brainstem",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.brainstem"
+  ],
+  "role": "Relays signals and contains centers involved in breathing and circulation.",
+  "tip": "",
+  "parent": "Brain",
+  "id": "brainstem",
+  "scene": "body",
+  "bounds": [
+   -0.02059,
+   1.53925,
+   0.01758,
+   0.02058,
+   1.61875,
+   0.06418
+  ]
+ },
+ {
+  "name": "Right upper lobe",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.superior_lobe_of_right_lung"
+  ],
+  "role": "The uppermost lobe sits above the horizontal fissure.",
+  "tip": "",
+  "parent": "Right lung",
+  "id": "right-upper-lobe",
+  "scene": "body",
+  "bounds": [
+   -0.11815,
+   1.2925,
+   -0.01767,
+   -0.00807,
+   1.42987,
+   0.138
+  ]
+ },
+ {
+  "name": "Right middle lobe",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.middle_lobe_of_right_lung"
+  ],
+  "role": "The small anterior lobe lies between the two fissures.",
+  "tip": "",
+  "parent": "Right lung",
+  "id": "right-middle-lobe",
+  "scene": "body",
+  "bounds": [
+   -0.12356,
+   1.21594,
+   0.00629,
+   -0.00585,
+   1.31957,
+   0.15618
+  ]
+ },
+ {
+  "name": "Right lower lobe",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.inferior_lobe_of_right_lung"
+  ],
+  "role": "The broad base rests on the diaphragm.",
+  "tip": "",
+  "parent": "Right lung",
+  "id": "right-lower-lobe",
+  "scene": "body",
+  "bounds": [
+   -0.13114,
+   1.17028,
+   -0.02954,
+   -0.00274,
+   1.35076,
+   0.1463
+  ]
+ },
+ {
+  "name": "Left upper lobe",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.superior_lobe_of_left_lung"
+  ],
+  "role": "Includes the lingula beside the cardiac notch.",
+  "tip": "",
+  "parent": "Left lung",
+  "id": "left-upper-lobe",
+  "scene": "body",
+  "bounds": [
+   0.00886,
+   1.21991,
+   -0.01557,
+   0.12297,
+   1.43141,
+   0.15521
+  ]
+ },
+ {
+  "name": "Left lower lobe",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.inferior_lobe_of_left_lung"
+  ],
+  "role": "Lies below the oblique fissure and extends behind the upper lobe.",
+  "tip": "",
+  "parent": "Left lung",
+  "id": "left-lower-lobe",
+  "scene": "body",
+  "bounds": [
+   0.0184,
+   1.16736,
+   -0.02905,
+   0.12985,
+   1.36084,
+   0.15286
+  ]
+ },
+ {
+  "name": "Anterior pituitary",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.adenohypophysis"
+  ],
+  "role": "Produces hormones including growth hormone and prolactin.",
+  "tip": "",
+  "parent": "Pituitary gland",
+  "id": "anterior-pituitary",
+  "scene": "body",
+  "bounds": [
+   -0.00596,
+   1.59606,
+   0.06705,
+   0.00595,
+   1.60812,
+   0.07516
+  ]
+ },
+ {
+  "name": "Posterior pituitary",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.neurohypophysis"
+  ],
+  "role": "Releases oxytocin and vasopressin made in the hypothalamus.",
+  "tip": "",
+  "parent": "Pituitary gland",
+  "id": "posterior-pituitary",
+  "scene": "body",
+  "bounds": [
+   -0.00586,
+   1.59556,
+   0.066,
+   0.00586,
+   1.60768,
+   0.07184
+  ]
+ },
+ {
+  "name": "Cornea",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.cornea_l",
+   "nervous.cornea_r"
+  ],
+  "role": "The transparent front surface provides much of the eye’s focusing power.",
+  "tip": "",
+  "parent": "Eyes",
+  "id": "cornea",
+  "scene": "body",
+  "bounds": [
+   -0.03827,
+   1.58472,
+   0.12691,
+   0.03827,
+   1.59888,
+   0.13186
+  ]
+ },
+ {
+  "name": "Lens",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.lens_l",
+   "nervous.lens_r"
+  ],
+  "role": "Changes shape to help focus on objects at different distances.",
+  "tip": "",
+  "parent": "Eyes",
+  "id": "lens",
+  "scene": "body",
+  "bounds": [
+   -0.03618,
+   1.58641,
+   0.12265,
+   0.03618,
+   1.59682,
+   0.12744
+  ]
+ },
+ {
+  "name": "Iris",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.iris_l",
+   "nervous.iris_r"
+  ],
+  "role": "Controls pupil size and how much light enters.",
+  "tip": "",
+  "parent": "Eyes",
+  "id": "iris",
+  "scene": "body",
+  "bounds": [
+   -0.03757,
+   1.58517,
+   0.12539,
+   0.03757,
+   1.598,
+   0.12861
+  ]
+ },
+ {
+  "name": "Retina",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.retina_l",
+   "nervous.retina_r"
+  ],
+  "role": "Contains photoreceptors that convert light into neural signals.",
+  "tip": "",
+  "parent": "Eyes",
+  "id": "retina",
+  "scene": "body",
+  "bounds": [
+   -0.04248,
+   1.57915,
+   0.10573,
+   0.0414,
+   1.60302,
+   0.12481
+  ]
+ },
+ {
+  "name": "Sclera",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.sclera_l",
+   "nervous.sclera_r"
+  ],
+  "role": "Tough outer coat that helps maintain the globe’s shape.",
+  "tip": "",
+  "parent": "Eyes",
+  "id": "sclera",
+  "scene": "body",
+  "bounds": [
+   -0.04367,
+   1.57796,
+   0.10454,
+   0.04367,
+   1.6042,
+   0.12949
+  ]
+ },
+ {
+  "name": "Manubrium",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "skeletal.manubrium_of_sternum"
+  ],
+  "role": "Superior part where the clavicles articulate.",
+  "tip": "",
+  "parent": "Sternum",
+  "id": "manubrium",
+  "scene": "body",
+  "bounds": [
+   -0.02866,
+   1.35034,
+   0.08531,
+   0.0284,
+   1.40419,
+   0.13755
+  ]
+ },
+ {
+  "name": "Sternal body",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "skeletal.body_of_sternum"
+  ],
+  "role": "Long central portion of the breastbone.",
+  "tip": "",
+  "parent": "Sternum",
+  "id": "sternal-body",
+  "scene": "body",
+  "bounds": [
+   -0.02466,
+   1.24003,
+   0.12285,
+   0.02465,
+   1.35933,
+   0.16589
+  ]
+ },
+ {
+  "name": "Xiphoid process",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "skeletal.xiphoid_process"
+  ],
+  "role": "Small inferior projection of the sternum.",
+  "tip": "",
+  "parent": "Sternum",
+  "id": "xiphoid-process",
+  "scene": "body",
+  "bounds": [
+   -0.01085,
+   1.22133,
+   0.1496,
+   0.01085,
+   1.24397,
+   0.16492
+  ]
+ },
+ {
+  "name": "Ascending aorta",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "cardiovascular.ascending_aorta"
+  ],
+  "role": "Rises from the left ventricle and gives rise to the coronary arteries.",
+  "tip": "",
+  "parent": "Aorta",
+  "id": "ascending-aorta",
+  "scene": "body",
+  "bounds": [
+   -0.00963,
+   1.3084,
+   0.05804,
+   0.03197,
+   1.36394,
+   0.09781
+  ]
+ },
+ {
+  "name": "Aortic arch",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "cardiovascular.aortic_arch"
+  ],
+  "role": "Curves posteriorly and gives off major branches toward the upper limbs and head.",
+  "tip": "",
+  "parent": "Aorta",
+  "id": "aortic-arch",
+  "scene": "body",
+  "bounds": [
+   -0.00797,
+   1.35571,
+   0.01069,
+   0.03167,
+   1.39726,
+   0.09584
+  ]
+ },
+ {
+  "name": "Descending thoracic aorta",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "cardiovascular.thoracic_aorta"
+  ],
+  "role": "Descends through the thorax toward the diaphragm.",
+  "tip": "",
+  "parent": "Aorta",
+  "id": "descending-thoracic-aorta",
+  "scene": "body",
+  "bounds": [
+   -0.00054,
+   1.20548,
+   0.00427,
+   0.03103,
+   1.36587,
+   0.05265
+  ]
+ },
+ {
+  "name": "Abdominal aorta",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "cardiovascular.abdominal_aorta"
+  ],
+  "role": "Supplies the abdomen and divides into the common iliac arteries.",
+  "tip": "",
+  "parent": "Aorta",
+  "id": "abdominal-aorta",
+  "scene": "body",
+  "bounds": [
+   -0.00372,
+   1.02902,
+   0.03453,
+   0.01911,
+   1.21096,
+   0.09415
+  ]
+ },
+ {
+  "name": "Cochlea",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.cochlea_l"
+  ],
+  "role": "The modeled spiral spaces conduct sound-related pressure waves.",
+  "tip": "",
+  "parent": "Left inner ear",
+  "id": "cochlea",
+  "scene": "body",
+  "bounds": [
+   0.03794,
+   1.57575,
+   0.04838,
+   0.04336,
+   1.58359,
+   0.05817
+  ]
+ },
+ {
+  "name": "Vestibule",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.vestibule_l"
+  ],
+  "role": "Central chamber housing organs that sense gravity and linear acceleration.",
+  "tip": "",
+  "parent": "Left inner ear",
+  "id": "vestibule",
+  "scene": "body",
+  "bounds": [
+   0.03624,
+   1.57747,
+   0.04422,
+   0.04455,
+   1.58663,
+   0.05156
+  ]
+ },
+ {
+  "name": "Semicircular canals",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.semicircular_canals_l"
+  ],
+  "role": "Three loops surround ducts that detect head rotation.",
+  "tip": "",
+  "parent": "Left inner ear",
+  "id": "semicircular-canals",
+  "scene": "body",
+  "bounds": [
+   0.03484,
+   1.57747,
+   0.0394,
+   0.0451,
+   1.59021,
+   0.04892
+  ]
+ },
+ {
+  "name": "Cochlea",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.cochlea_r"
+  ],
+  "role": "The modeled spiral spaces conduct sound-related pressure waves.",
+  "tip": "",
+  "parent": "Right inner ear",
+  "id": "cochlea",
+  "scene": "body",
+  "bounds": [
+   -0.04336,
+   1.57574,
+   0.04839,
+   -0.03794,
+   1.58357,
+   0.05817
+  ]
+ },
+ {
+  "name": "Vestibule",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.vestibule_r"
+  ],
+  "role": "Central chamber housing organs that sense gravity and linear acceleration.",
+  "tip": "",
+  "parent": "Right inner ear",
+  "id": "vestibule",
+  "scene": "body",
+  "bounds": [
+   -0.04457,
+   1.57749,
+   0.04424,
+   -0.03625,
+   1.58662,
+   0.05158
+  ]
+ },
+ {
+  "name": "Semicircular canals",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "nervous.semicircular_canals_r"
+  ],
+  "role": "Three loops surround ducts that detect head rotation.",
+  "tip": "",
+  "parent": "Right inner ear",
+  "id": "semicircular-canals",
+  "scene": "body",
+  "bounds": [
+   -0.04512,
+   1.57749,
+   0.03943,
+   -0.03487,
+   1.59021,
+   0.04895
+  ]
+ },
+ {
+  "name": "Renal cortex",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.renal_cortex_l"
+  ],
+  "role": "Outer region containing renal corpuscles.",
+  "tip": "",
+  "parent": "Left kidney",
+  "id": "renal-cortex",
+  "scene": "body",
+  "bounds": [
+   0.03488,
+   1.07634,
+   -0.00662,
+   0.09462,
+   1.16284,
+   0.0568
+  ]
+ },
+ {
+  "name": "Renal pyramids",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.renal_pyramids_l"
+  ],
+  "role": "Conical medullary structures that direct urine toward the papillae.",
+  "tip": "",
+  "parent": "Left kidney",
+  "id": "renal-pyramids",
+  "scene": "body",
+  "bounds": [
+   0.04077,
+   1.08227,
+   -0.00207,
+   0.08645,
+   1.1567,
+   0.05028
+  ]
+ },
+ {
+  "name": "Renal columns",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.renal_columns_l"
+  ],
+  "role": "Extensions of cortical tissue between pyramids.",
+  "tip": "",
+  "parent": "Left kidney",
+  "id": "renal-columns",
+  "scene": "body",
+  "bounds": [
+   0.0428,
+   1.08489,
+   -0.0,
+   0.08514,
+   1.15555,
+   0.05048
+  ]
+ },
+ {
+  "name": "Renal papillae",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.renal_papillae_l"
+  ],
+  "role": "Tips where urine drains into the minor calyces.",
+  "tip": "",
+  "parent": "Left kidney",
+  "id": "renal-papillae",
+  "scene": "body",
+  "bounds": [
+   0.0551,
+   1.09867,
+   0.01086,
+   0.07508,
+   1.14229,
+   0.04063
+  ]
+ },
+ {
+  "name": "Renal cortex",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.renal_cortex_r"
+  ],
+  "role": "Outer region containing renal corpuscles.",
+  "tip": "",
+  "parent": "Right kidney",
+  "id": "renal-cortex",
+  "scene": "body",
+  "bounds": [
+   -0.09259,
+   1.05461,
+   -0.00568,
+   -0.03912,
+   1.14666,
+   0.05426
+  ]
+ },
+ {
+  "name": "Renal pyramids",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.renal_pyramids_r"
+  ],
+  "role": "Conical medullary structures that direct urine toward the papillae.",
+  "tip": "",
+  "parent": "Right kidney",
+  "id": "renal-pyramids",
+  "scene": "body",
+  "bounds": [
+   -0.08465,
+   1.06117,
+   0.00091,
+   -0.04651,
+   1.14074,
+   0.04803
+  ]
+ },
+ {
+  "name": "Renal columns",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.renal_columns_r"
+  ],
+  "role": "Extensions of cortical tissue between pyramids.",
+  "tip": "",
+  "parent": "Right kidney",
+  "id": "renal-columns",
+  "scene": "body",
+  "bounds": [
+   -0.08458,
+   1.06307,
+   0.00062,
+   -0.04606,
+   1.13845,
+   0.04496
+  ]
+ },
+ {
+  "name": "Renal papillae",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "visceral.renal_papillae_r"
+  ],
+  "role": "Tips where urine drains into the minor calyces.",
+  "tip": "",
+  "parent": "Right kidney",
+  "id": "renal-papillae",
+  "scene": "body",
+  "bounds": [
+   -0.07107,
+   1.07822,
+   0.01117,
+   -0.05867,
+   1.12418,
+   0.04389
+  ]
+ },
+ {
+  "name": "Deep part",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.deep_part_of_masseter_l",
+   "muscular.deep_part_of_masseter_r"
+  ],
+  "role": "Deep part of masseter.",
+  "tip": "",
+  "parent": "Masseter",
+  "id": "deep-part",
+  "scene": "body",
+  "bounds": [
+   -0.06181,
+   1.51379,
+   0.06321,
+   0.06181,
+   1.57927,
+   0.09782
+  ]
+ },
+ {
+  "name": "Superficial part",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.superficial_part_of_masseter_l",
+   "muscular.superficial_part_of_masseter_r"
+  ],
+  "role": "Superficial part of masseter.",
+  "tip": "",
+  "parent": "Masseter",
+  "id": "superficial-part",
+  "scene": "body",
+  "bounds": [
+   -0.0627,
+   1.51258,
+   0.07089,
+   0.0627,
+   1.57471,
+   0.11039
+  ]
+ },
+ {
+  "name": "Orbital part",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.orbital_part_of_orbicularis_oculi_l",
+   "muscular.orbital_part_of_orbicularis_oculi_r"
+  ],
+  "role": "Orbital part of orbicularis oculi.",
+  "tip": "",
+  "parent": "Orbicularis oculi",
+  "id": "orbital-part",
+  "scene": "body",
+  "bounds": [
+   -0.05337,
+   1.5678,
+   0.10923,
+   0.05337,
+   1.61744,
+   0.14058
+  ]
+ },
+ {
+  "name": "Palpebral part",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.palpebral_part_of_orbicularis_oculi_l",
+   "muscular.palpebral_part_of_orbicularis_oculi_r"
+  ],
+  "role": "Palpebral part of orbicularis oculi.",
+  "tip": "",
+  "parent": "Orbicularis oculi",
+  "id": "palpebral-part",
+  "scene": "body",
+  "bounds": [
+   -0.04637,
+   1.57958,
+   0.11737,
+   0.04637,
+   1.60376,
+   0.13462
+  ]
+ },
+ {
+  "name": "Ascending part",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.ascending_part_of_trapezius_muscle_l",
+   "muscular.ascending_part_of_trapezius_muscle_r"
+  ],
+  "role": "Ascending part of trapezius.",
+  "tip": "",
+  "parent": "Trapezius",
+  "id": "ascending-part",
+  "scene": "body",
+  "bounds": [
+   -0.13113,
+   1.41588,
+   -0.038,
+   0.13133,
+   1.57512,
+   0.05409
+  ]
+ },
+ {
+  "name": "Descending part",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.descending_part_of_trapezius_muscle_l",
+   "muscular.descending_part_of_trapezius_muscle_r"
+  ],
+  "role": "Descending part of trapezius.",
+  "tip": "",
+  "parent": "Trapezius",
+  "id": "descending-part",
+  "scene": "body",
+  "bounds": [
+   -0.13729,
+   1.12046,
+   -0.07645,
+   0.1371,
+   1.41485,
+   -0.01502
+  ]
+ },
+ {
+  "name": "Transverse part",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.transverse_part_of_trapezius_muscle_l",
+   "muscular.transverse_part_of_trapezius_muscle_r"
+  ],
+  "role": "Transverse part of trapezius.",
+  "tip": "",
+  "parent": "Trapezius",
+  "id": "transverse-part",
+  "scene": "body",
+  "bounds": [
+   -0.16755,
+   1.37003,
+   -0.05852,
+   0.16755,
+   1.4512,
+   0.02158
+  ]
+ },
+ {
+  "name": "Abdominal part",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.abdominal_part_of_pectoralis_major_muscle_l",
+   "muscular.abdominal_part_of_pectoralis_major_muscle_r"
+  ],
+  "role": "Abdominal part of pectoralis major.",
+  "tip": "",
+  "parent": "Pectoralis major",
+  "id": "abdominal-part",
+  "scene": "body",
+  "bounds": [
+   -0.1862,
+   1.17222,
+   0.03691,
+   0.1862,
+   1.34908,
+   0.1699
+  ]
+ },
+ {
+  "name": "Clavicular head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.clavicular_head_of_pectoralis_major_muscle_l",
+   "muscular.clavicular_head_of_pectoralis_major_muscle_r"
+  ],
+  "role": "Clavicular head of pectoralis major.",
+  "tip": "",
+  "parent": "Pectoralis major",
+  "id": "clavicular-head",
+  "scene": "body",
+  "bounds": [
+   -0.20015,
+   1.30416,
+   0.03746,
+   0.20015,
+   1.40979,
+   0.10263
+  ]
+ },
+ {
+  "name": "Sternocostal head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.sternocostal_head_of_pectoralis_major_muscle_l",
+   "muscular.sternocostal_head_of_pectoralis_major_muscle_r"
+  ],
+  "role": "Sternocostal head of pectoralis major.",
+  "tip": "",
+  "parent": "Pectoralis major",
+  "id": "sternocostal-head",
+  "scene": "body",
+  "bounds": [
+   -0.19334,
+   1.21297,
+   0.03776,
+   0.19334,
+   1.39516,
+   0.18001
+  ]
+ },
+ {
+  "name": "Acromial part",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.acromial_part_of_deltoid_muscle_l",
+   "muscular.acromial_part_of_deltoid_muscle_r"
+  ],
+  "role": "Acromial part of deltoid.",
+  "tip": "",
+  "parent": "Deltoid",
+  "id": "acromial-part",
+  "scene": "body",
+  "bounds": [
+   -0.23492,
+   1.26899,
+   -0.00915,
+   0.23492,
+   1.4166,
+   0.05425
+  ]
+ },
+ {
+  "name": "Clavicular part",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.clavicular_part_of_deltoid_muscle_l",
+   "muscular.clavicular_part_of_deltoid_muscle_r"
+  ],
+  "role": "Clavicular part of deltoid.",
+  "tip": "",
+  "parent": "Deltoid",
+  "id": "clavicular-part",
+  "scene": "body",
+  "bounds": [
+   -0.21046,
+   1.26862,
+   0.01928,
+   0.21046,
+   1.42409,
+   0.07409
+  ]
+ },
+ {
+  "name": "Scapular spinal part",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.scapular_spinal_part_of_deltoid_muscle_l",
+   "muscular.scapular_spinal_part_of_deltoid_muscle_r"
+  ],
+  "role": "Scapular spinal part of deltoid.",
+  "tip": "",
+  "parent": "Deltoid",
+  "id": "scapular-spinal-part",
+  "scene": "body",
+  "bounds": [
+   -0.22707,
+   1.25114,
+   -0.04936,
+   0.22707,
+   1.40758,
+   0.0307
+  ]
+ },
+ {
+  "name": "Long head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.long_head_of_biceps_brachii_l",
+   "muscular.long_head_of_biceps_brachii_r"
+  ],
+  "role": "Long head of biceps brachii.",
+  "tip": "",
+  "parent": "Biceps brachii",
+  "id": "long-head",
+  "scene": "body",
+  "bounds": [
+   -0.23748,
+   1.05119,
+   0.01242,
+   0.23748,
+   1.40832,
+   0.06212
+  ]
+ },
+ {
+  "name": "Short head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.short_head_of_biceps_brachii_l",
+   "muscular.short_head_of_biceps_brachii_r"
+  ],
+  "role": "Short head of biceps brachii.",
+  "tip": "",
+  "parent": "Biceps brachii",
+  "id": "short-head",
+  "scene": "body",
+  "bounds": [
+   -0.21968,
+   1.12561,
+   0.02722,
+   0.21968,
+   1.39758,
+   0.06165
+  ]
+ },
+ {
+  "name": "Lateral head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.lateral_head_of_triceps_brachii_l",
+   "muscular.lateral_head_of_triceps_brachii_r"
+  ],
+  "role": "Lateral head of triceps brachii.",
+  "tip": "",
+  "parent": "Triceps brachii",
+  "id": "lateral-head",
+  "scene": "body",
+  "bounds": [
+   -0.23629,
+   1.0944,
+   -0.03047,
+   0.23629,
+   1.35919,
+   0.02023
+  ]
+ },
+ {
+  "name": "Long head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.long_head_of_triceps_brachii_l",
+   "muscular.long_head_of_triceps_brachii_r"
+  ],
+  "role": "Long head of triceps brachii.",
+  "tip": "",
+  "parent": "Triceps brachii",
+  "id": "long-head",
+  "scene": "body",
+  "bounds": [
+   -0.22354,
+   1.09366,
+   -0.03204,
+   0.22354,
+   1.36574,
+   0.01535
+  ]
+ },
+ {
+  "name": "Medial head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.medial_head_of_triceps_brachii_l",
+   "muscular.medial_head_of_triceps_brachii_r"
+  ],
+  "role": "Medial head of triceps brachii.",
+  "tip": "",
+  "parent": "Triceps brachii",
+  "id": "medial-head",
+  "scene": "body",
+  "bounds": [
+   -0.23464,
+   1.08759,
+   -0.00367,
+   0.23464,
+   1.32192,
+   0.02306
+  ]
+ },
+ {
+  "name": "Deep head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.deep_head_of_pronator_teres_l",
+   "muscular.deep_head_of_pronator_teres_r"
+  ],
+  "role": "Deep head of pronator teres.",
+  "tip": "",
+  "parent": "Pronator teres",
+  "id": "deep-head",
+  "scene": "body",
+  "bounds": [
+   -0.26468,
+   0.9845,
+   0.02521,
+   0.26468,
+   1.08156,
+   0.05067
+  ]
+ },
+ {
+  "name": "Superficial head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.superficial_head_of_pronator_teres_l",
+   "muscular.superficial_head_of_pronator_teres_r"
+  ],
+  "role": "Superficial head of pronator teres.",
+  "tip": "",
+  "parent": "Pronator teres",
+  "id": "superficial-head",
+  "scene": "body",
+  "bounds": [
+   -0.26581,
+   0.97432,
+   0.0187,
+   0.26581,
+   1.12493,
+   0.05476
+  ]
+ },
+ {
+  "name": "Humeral head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.humeral_head_of_flexor_carpi_ulnaris_l",
+   "muscular.humeral_head_of_flexor_carpi_ulnaris_r"
+  ],
+  "role": "Humeral head of flexor carpi ulnaris.",
+  "tip": "",
+  "parent": "Flexor carpi ulnaris",
+  "id": "humeral-head",
+  "scene": "body",
+  "bounds": [
+   -0.25458,
+   0.83207,
+   0.01202,
+   0.25458,
+   1.10735,
+   0.08992
+  ]
+ },
+ {
+  "name": "Ulnar head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.ulnar_head_of_flexor_carpi_ulnaris_l",
+   "muscular.ulnar_head_of_flexor_carpi_ulnaris_r"
+  ],
+  "role": "Ulnar head of flexor carpi ulnaris.",
+  "tip": "",
+  "parent": "Flexor carpi ulnaris",
+  "id": "ulnar-head",
+  "scene": "body",
+  "bounds": [
+   -0.2371,
+   0.88217,
+   -0.00219,
+   0.2371,
+   1.10228,
+   0.06841
+  ]
+ },
+ {
+  "name": "Humeral head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.humeral_head_of_extensor_carpi_ulnaris_l",
+   "muscular.humeral_head_of_extensor_carpi_ulnaris_r"
+  ],
+  "role": "Humeral head of extensor carpi ulnaris.",
+  "tip": "",
+  "parent": "Extensor carpi ulnaris",
+  "id": "humeral-head",
+  "scene": "body",
+  "bounds": [
+   -0.24496,
+   0.84189,
+   -0.00587,
+   0.24496,
+   1.13082,
+   0.07148
+  ]
+ },
+ {
+  "name": "Ulnar head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.ulnar_head_of_extensor_carpi_ulnaris_l",
+   "muscular.ulnar_head_of_extensor_carpi_ulnaris_r"
+  ],
+  "role": "Ulnar head of extensor carpi ulnaris.",
+  "tip": "",
+  "parent": "Extensor carpi ulnaris",
+  "id": "ulnar-head",
+  "scene": "body",
+  "bounds": [
+   -0.24338,
+   0.82971,
+   0.0216,
+   0.24338,
+   1.03463,
+   0.07849
+  ]
+ },
+ {
+  "name": "Long head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.long_head_of_biceps_femoris_l",
+   "muscular.long_head_of_biceps_femoris_r"
+  ],
+  "role": "Long head of biceps femoris.",
+  "tip": "",
+  "parent": "Biceps femoris",
+  "id": "long-head",
+  "scene": "body",
+  "bounds": [
+   -0.12821,
+   0.39515,
+   -0.02291,
+   0.12864,
+   0.82039,
+   0.03282
+  ]
+ },
+ {
+  "name": "Short head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.short_head_of_biceps_femoris_l",
+   "muscular.short_head_of_biceps_femoris_r"
+  ],
+  "role": "Short head of biceps femoris.",
+  "tip": "",
+  "parent": "Biceps femoris",
+  "id": "short-head",
+  "scene": "body",
+  "bounds": [
+   -0.12352,
+   0.40359,
+   -0.00238,
+   0.12352,
+   0.70494,
+   0.0395
+  ]
+ },
+ {
+  "name": "Lateral head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.lateral_head_of_gastrocnemius_l",
+   "muscular.lateral_head_of_gastrocnemius_r"
+  ],
+  "role": "Lateral head of gastrocnemius.",
+  "tip": "",
+  "parent": "Gastrocnemius",
+  "id": "lateral-head",
+  "scene": "body",
+  "bounds": [
+   -0.13461,
+   0.22048,
+   -0.05271,
+   0.13461,
+   0.4898,
+   0.0252
+  ]
+ },
+ {
+  "name": "Medial head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.medial_head_of_gastrocnemius_l",
+   "muscular.medial_head_of_gastrocnemius_r"
+  ],
+  "role": "Medial head of gastrocnemius.",
+  "tip": "",
+  "parent": "Gastrocnemius",
+  "id": "medial-head",
+  "scene": "body",
+  "bounds": [
+   -0.0859,
+   0.20691,
+   -0.05027,
+   0.08597,
+   0.50651,
+   0.03563
+  ]
+ },
+ {
+  "name": "Humero ulnar head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.humero_ulnar_head_of_flexor_digitorum_superficialis_l",
+   "muscular.humero_ulnar_head_of_flexor_digitorum_superficialis_r"
+  ],
+  "role": "Humero ulnar head of flexor digitorum superficialis.",
+  "tip": "",
+  "parent": "Flexor digitorum superficialis",
+  "id": "humero-ulnar-head",
+  "scene": "body",
+  "bounds": [
+   -0.31597,
+   0.72249,
+   0.01868,
+   0.31603,
+   1.11207,
+   0.12238
+  ]
+ },
+ {
+  "name": "Radial head",
+  "system": "Detail",
+  "region": "Detail",
+  "keys": [
+   "muscular.radial_head_of_flexor_digitorum_superficialis_l",
+   "muscular.radial_head_of_flexor_digitorum_superficialis_r"
+  ],
+  "role": "Radial head of flexor digitorum superficialis.",
+  "tip": "",
+  "parent": "Flexor digitorum superficialis",
+  "id": "radial-head",
+  "scene": "body",
+  "bounds": [
+   -0.26228,
+   0.86458,
+   0.03276,
+   0.26228,
+   1.04951,
+   0.08649
+  ]
+ }
+]
