@@ -342,7 +342,7 @@ function capitalLegend(r){
   });
   return `<p class="capital-key">${pawIcon('aria-hidden="true"')} ${label} · ${links.join(' · ')}</p>`;
 }
-function profile(r){return `<div class="top"><div><div class="kicker"><span class="heading-paw" aria-hidden="true"></span>&nbsp;Flag</div><img class="flag" src="${r.flag}" alt="Flag of ${esc(r.name)}"></div><div><div class="kicker">${esc((r.continents||[r.continent]).join(' / '))} · <span class="heading-paw" aria-hidden="true"></span>&nbsp;Country name</div><h2>${esc(r.name)} <span class="capital">· Capital: ${esc(r.capital||"")}</span></h2></div><div class="profile-nav" role="group" aria-label="Country navigation">
+function profile(r){return `<div class="top"><div><div class="kicker">Flag</div><img class="flag" src="${r.flag}" alt="Flag of ${esc(r.name)}"></div><div><div class="kicker">${esc((r.continents||[r.continent]).join(' / '))} · Country name</div><h2>${esc(r.name)} <span class="capital">· Capital: ${esc(r.capital||"")}</span></h2></div><div class="profile-nav" role="group" aria-label="Country navigation">
 <button type="button" data-move="prev" ${index===0?'disabled':''}>← Previous</button>
 <button type="button" data-move="shuffle" ${items.length<2?'disabled':''}>Random</button>
 <button type="button" data-move="next" ${index===items.length-1?'disabled':''}>Next →</button>
