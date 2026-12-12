@@ -185,7 +185,7 @@ let quizStreak=0,quizPointTenths=0n,quizAttemptKey=null,quizAttemptScored=false;
 function updateQuizScore(){ $('quiz-streak').textContent=String(quizStreak);$('quiz-points').textContent=formatPoints(quizPointTenths);
   $('quiz-points').classList.toggle('million',quizPointTenths>10_000_000n); }
 function prepareQuizAttempt(r,mode){resetAnswerTimer();$('quiz-scoreboard').hidden=mode==='study'||!r;if(mode==='study'||!r){quizAttemptScored=true;updateQuizScore();return}const key=mode+':'+r.iso;if(key!==quizAttemptKey){quizAttemptKey=key;quizAttemptScored=false}updateQuizScore()}
-// Store tenths so even long doubling streaks stay exact.
+// Format scores using the existing tenths representation.
 function formatPoints(tenths){
   const decimal=tenths%10n;
   return (tenths/10n).toLocaleString('en-US')+(decimal?'.'+decimal:'');
@@ -202,9 +202,11 @@ function scoreQuizAnswer(correct){
   quizAttemptScored=true;
   if(correct){
     const percent=timed?speedPercent(elapsed):100;
-    const earned=(1n<<BigInt(quizStreak))*BigInt(percent/10);
-    quizPointTenths+=earned;
     quizStreak++;
+    const streakBonusPercent=20*Math.min(10,Math.floor(quizStreak/10));
+    const points=Math.round(25*percent*(100+streakBonusPercent)/10_000);
+    const earned=BigInt(points)*10n;
+    quizPointTenths+=earned;
     if(timed)$('answer-rate').textContent+=' · +'+formatPoints(earned);
   }else{
     quizStreak=0;
