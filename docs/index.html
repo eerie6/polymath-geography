@@ -78,7 +78,7 @@ html[data-theme=dark] #quiz-scoreboard #quiz-points.million{color:#ffda72}
 #water-pin{position:absolute;left:8px;bottom:8px;padding:8px 12px;background:#10202de6;color:white;font-size:13px;max-width:35%;border-radius:8px;pointer-events:none}
 #water-found{max-height:240px;overflow:auto}
 </style>
-<style>header .downloads a{color:#fff;text-decoration:underline}</style><style>.gauntlet-icon{display:none}@supports (appearance:base-select){#mode,#mode::picker(select){appearance:base-select}#mode::picker(select){background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:6px}#mode option{padding:8px 12px;gap:6px}#mode .gauntlet-icon{display:inline-block;vertical-align:middle}}</style><style>#quiz-strikes{display:flex;justify-content:center;gap:3px}#quiz-strikes span{position:relative;font-size:14px;line-height:1.4}#quiz-strikes .spent{color:transparent}#quiz-strikes .spent::after{content:'💥';position:absolute;inset:0;animation:earth-pop .55s ease-out both}@keyframes earth-pop{from{transform:scale(.6);opacity:1}45%{transform:scale(1.55);opacity:1}to{transform:scale(.9);opacity:0}}@media(prefers-reduced-motion:reduce){#quiz-strikes .spent::after{animation:none;opacity:0}}#quiz-loss{grid-column:1;grid-row:1}</style><style>#quiz-streak.pulsing{animation:streakPulse var(--streak-period) ease-in-out infinite}@keyframes streakPulse{0%,100%{transform:scale(1)}50%{transform:scale(var(--streak-peak))}}@media(prefers-reduced-motion:reduce){#quiz-streak.pulsing{animation:none}}</style><style>header .brand{text-transform:none}header .brand-credit{font-size:11px;color:#b5b5b5;margin-top:2px}</style></head><body>
+<style>header .downloads a{color:#fff;text-decoration:underline}</style><style>.gauntlet-icon{display:none}@supports (appearance:base-select){#mode,#mode::picker(select){appearance:base-select}#mode::picker(select){background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:6px}#mode option{padding:8px 12px;gap:6px}#mode .gauntlet-icon{display:inline-block;vertical-align:middle}}</style><style>#quiz-strikes{display:flex;justify-content:center;gap:3px}#quiz-strikes span{position:relative;font-size:14px;line-height:1.4}#quiz-strikes .spent{color:transparent}#quiz-strikes .spent::after{content:'💥';position:absolute;inset:0;animation:earth-pop .55s ease-out both}@keyframes earth-pop{from{transform:scale(.6);opacity:1}45%{transform:scale(1.55);opacity:1}to{transform:scale(.9);opacity:0}}@media(prefers-reduced-motion:reduce){#quiz-strikes .spent::after{animation:none;opacity:0}}#quiz-loss{grid-column:1;grid-row:1}</style><style>#quiz-streak.pulsing{animation:streakPulse var(--streak-period) ease-in-out infinite}@keyframes streakPulse{0%,100%{transform:scale(1)}50%{transform:scale(var(--streak-peak))}}@media(prefers-reduced-motion:reduce){#quiz-streak.pulsing{animation:none}}</style><style>header .brand{text-transform:none}header .brand-credit{font-size:11px;color:#b5b5b5;margin-top:2px}</style><style>.quiz-start-title .gauntlet-heading-icon{display:inline-block;vertical-align:middle;margin-inline-start:4px;object-fit:contain}</style></head><body>
 <header><div class="brand">Polymath Geography by eerie6</div><div class="brand-credit">by rubaiyat chowdhury</div><h1>A world you can place.</h1><p>197 country profiles · flags, shapes, neighbors, languages, memory anchors, currencies, population, history and land area</p><p class="downloads"><a href="downloads/Geography%20Study%20Guide.html" download>Download offline guide</a> · <a href="downloads/Polymath%20Geography.apkg" download>Download Anki deck</a></p></header>
 <main><button id="theme-toggle" type="button" aria-label="Switch to light mode">Light mode</button><noscript><p>This guide needs JavaScript. Open the downloaded HTML file in a browser such as Chrome, rather than a file preview.</p></noscript><style>
 #hide-capitals-control[hidden]{display:none}#challenge{border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:24px}#challenge summary{cursor:pointer;font-weight:700;font-size:20px}.challenge-tools{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}#challenge-scroll{overflow:auto;height:min(65vh,650px);max-height:65vh;background:#303030;border:1px solid var(--line)}#challenge-map{display:block;width:100%;min-width:0;max-width:none;margin-inline:auto}#challenge-map .land{fill:var(--continent-fill,#777);stroke:#000;stroke-width:.75;vector-effect:non-scaling-stroke}#challenge-map .target{cursor:pointer}#challenge-map .solved{stroke:#000;stroke-width:.75}#challenge-map [data-challenge-country]{outline:none;-webkit-tap-highlight-color:transparent}#challenge-map [data-challenge-country]:focus-visible path{stroke:#000;stroke-width:1.5}#challenge-map .selected{fill:#fff;stroke:#000;stroke-width:1.2;stroke-dasharray:none}#challenge-map[data-colors="green"] .selected{fill:#d94a4a}#challenge-map circle.challenge-marker{fill:transparent;stroke:#bbb;stroke-width:.7}#challenge-map circle.challenge-marker.selected{fill:transparent;stroke:#fff;stroke-width:1.2}#challenge-map[data-colors="green"] circle.challenge-marker.selected{stroke:#ff6868}#challenge-legend[hidden]{display:none}#challenge-map .challenge-leader{fill:none;stroke:#d8c88b;stroke-width:.8}#challenge-map text{fill:white;font:12px system-ui;paint-order:stroke;stroke:#222;stroke-width:3px;pointer-events:none}#challenge-answer{min-height:48px;min-width:0;max-width:100%;padding:8px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:6px}#challenge-feedback{min-height:1.5em}#challenge-found{max-height:180px;overflow:auto}
@@ -572,14 +572,23 @@ function showQuizStart(){
   $('quiz-scoreboard').hidden=true;
   $('prev').disabled=$('next').disabled=$('shuffle').disabled=true;
   $('progress').textContent=region+' · '+items.length+($('mode').value==='water'?' bodies of water':' countries');
-  const title=$('mode').selectedOptions[0].textContent;
+  const selectedMode=$('mode').selectedOptions[0];
+  const title=selectedMode.textContent.trim();
+  const icon=selectedMode.querySelector('.gauntlet-icon');
   const multiple=$('quiz-format').value==='mcq';
   $('card').innerHTML=`<div class="quiz quiz-start">
-    <h2>${esc(title)}</h2>
+    <h2 class="quiz-start-title">${esc(title)}</h2>
     ${$('mode').value==='gauntlet'?gauntletPicker():''}
     <p>${multiple?'Choices appear after 3 seconds. Your answer timer starts when they appear.':'Type your answers at your own pace.'}</p>
     <button class="primary" type="button" id="start-quiz">Start quiz</button>
   </div>`;
+  if(icon){
+    const headingIcon=icon.cloneNode();
+    headingIcon.className='gauntlet-heading-icon';
+    headingIcon.width=58;
+    headingIcon.height=58;
+    $('card').querySelector('.quiz-start-title').append(headingIcon);
+  }
   if($('gauntlet-picker'))bindGauntletPicker();
   $('start-quiz').onclick=()=>{
     if($('mode').value==='gauntlet'){
