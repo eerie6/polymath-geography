@@ -1121,7 +1121,7 @@ function createAnswerSequence({panel,button,title,total:totalTargets,current,ids
       .sequence-history dl{grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
       .sequence-history dd{margin:4px 0 0;font-weight:600}
     </style>
-    <header><h1>Answer sequence</h1><button type="button">Close</button></header>
+    <header><div><h1>Answer sequence</h1>${inMap&&current()?'<small role="status">Timer paused</small>':''}</div><button type="button">Close</button></header>
     <p class="sequence-empty">Your answers will appear here.</p>
     <ol class="sequence-list"></ol>
     <h2>Statistics</h2><dl></dl>
