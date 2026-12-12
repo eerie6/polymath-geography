@@ -41,6 +41,20 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   await p.selectOption('#mode','find');await p.click('#begin');
   const xy=await p.evaluate(()=>{const c=view.canvas,k=view.hit.indexOf(session.deck[0].idx);return {x:(k%c.width+.5)*c.clientWidth/c.width,y:(Math.floor(k/c.width)+.5)*c.clientHeight/c.height}});
   await p.locator('#model').click({position:xy});await p.waitForSelector('#feedback strong');
+  await p.selectOption('#mode','study');
+  await p.selectOption('#reference','female');
+  assert.equal(await p.locator('#structure option').count(),21);
+  assert.equal(await p.innerText('#scene'),'Adult female reference');
+  assert(await p.evaluate(()=>view.hit.filter(i=>i===current.idx).length>1000));
+  await p.fill('#search','uterus');
+  await p.click('[data-scope="Full"]');
+  assert(await p.evaluate(()=>current.name==='Uterus'&&view.hit.includes(current.idx)));
+  await p.selectOption('#mode','label');await p.click('#begin');
+  assert.equal(await p.locator('#choices button').count(),4);
+  await p.selectOption('#reference','male');
+  assert.equal(await p.locator('#structure option').count(),333);
+  await p.selectOption('#reference','library');
+  assert.equal(await p.locator('#structure option').count(),336);
   assert.deepEqual(errors,[]);console.log(width,'passed');await p.close();
  }
  }finally{await b.close()}

@@ -1,0 +1,21 @@
+Adult female reference · Human Reference Atlas · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Surfaces grouped, simplified and recolored.
+brain-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM674.NTLM.353
+fallopian-tube-female-left · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM529.KBQT.896
+fallopian-tube-female-right · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM952.XJJV.857
+heart-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM449.SHRV.225
+kidney-female-left · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM449.JPXL.964
+kidney-female-right · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM968.HSNL.854
+liver-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM599.GZLD.639
+lung-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM994.HXJP.575
+ovary-female-left · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM695.KCXS.294
+ovary-female-right · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM277.TVMB.676
+pancreas-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM866.PNNZ.328
+pelvis-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM853.VCFM.778
+skin-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM453.MVPL.398
+spinal-cord-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM242.QQQB.777
+spleen-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM883.DZCZ.658
+sternum-female · Heidi Schlehlein · https://doi.org/10.48539/HBM669.VLNS.645
+trachea-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM795.KFPV.358
+urinary-bladder-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM595.LMKX.573
+uterus-female · Kristen Browne, Heidi Schlehlein · https://doi.org/10.48539/HBM627.VTKD.892

@@ -17,9 +17,9 @@ const belongs=(r,s)=>s==='Full body'||r.system===s||s==='Endocrine'&&['Pancreas'
 const learned=new Set(read('learned',[]));
 let pool=[],pos=0,system='Full body',current=rows[0],view,session=null,pending,clock;
 const mode=()=>$('mode').value;
-const sceneName={body:'Adult male reference',pelvic:'Female pelvic detail',bowel:'Intestinal detail'};
+const sceneName={female:'Adult female reference',body:'Adult male reference',pelvic:'Female pelvic detail',bowel:'Intestinal detail'};
 function opts(a){return a.map(x=>'<option>'+esc(x)+'</option>').join('')}
-function stats(){$('learned').textContent=learned.size+' / '+rows.length+' studied'}
+function stats(){$('learned').textContent=rows.filter(t=>learned.has(t.id)).length+' / '+rows.length+' studied'}
 function updatePool(keep){
  stop();
  const q=norm($('search').value);
@@ -78,7 +78,7 @@ function profile(r){
  <img src="${correctCatIcon}" width="62" height="58" alt=""></div></div>`;
  const marked=()=>{$('mark').textContent=learned.has(r.id)?'✓ Studied':'Mark studied';stats()};
  marked();$('mark').onclick=()=>{if(learned.has(r.id))learned.delete(r.id);else learned.add(r.id);save('learned',[...learned]);marked()};
- $('card').querySelectorAll('[data-peer]').forEach(b=>b.onclick=()=>go(rows[b.dataset.peer]));
+ $('card').querySelectorAll('[data-peer]').forEach(b=>b.onclick=()=>go(all[b.dataset.peer]));
  $('practice').onclick=()=>{$('mode').value='label';selectSystem(r.system)};
  mount(r,'profile');
 }
@@ -102,11 +102,13 @@ function peelForPick(active,focus,r){
 function mount(r,kind,onPick){
  const canvas=$('model'),ctx=canvas.getContext('2d');
  const same=rows.filter(t=>t.scene===r.scene);
- const details=all.filter(t=>t.parent===r.name);
+ const female=r.scene==='female';
+ const details=female?[]:all.filter(t=>t.parent===r.name);
  let part=null;
  const group=t=>t.system==='Skeletal'?'Bones':t.system==='Muscular'?'Muscles':t.system==='Integumentary'?'Surface':'Organs';
- let scope=kind==='shape'?'Isolated':kind==='find'?'System':'Regional',labels=kind==='profile',pan=false;
+ let scope=kind==='shape'?'Isolated':kind==='find'?'System':female&&r.name==='Skin'&&kind==='profile'?'Full':'Regional',labels=kind==='profile',pan=false;
  const selected=new Set([group(r)]);
+ if(female&&group(r)!=='Surface'){selected.add('Bones');selected.add('Organs')}
  if(group(r)!=='Bones'&&r.scene==='body')selected.add('Bones');
  let pose={},hidden=[],hit,w,h,active=[],focus,drag,queued,hover=-1;
  const views=['Regional','Full','Isolated','System'];
@@ -119,7 +121,7 @@ function mount(r,kind,onPick){
   const solo=scope==='Isolated';
   active=solo?[r]:same.filter(t=>!hidden.includes(t)&&(scope==='System'?t.system===r.system:selected.has(group(t))));
   if(!active.includes(r))active.push(r);
-  if(!solo && active.some(t=>t.system==='Skeletal'))active.push(cartilage);
+  if(!female && !solo && active.some(t=>t.system==='Skeletal'))active.push(cartilage);
   if(part)active=details;
   if(kind==='find'){
    // Limit the exercise to the region, removing overlying structures when necessary.
@@ -159,8 +161,8 @@ function mount(r,kind,onPick){
    $('context').onclick=()=>{scope=scope==='Full'?(kind==='shape'?'Isolated':'Regional'):'Full';reset();pose.yaw=0;refresh()};
   }
   if(kind==='profile'){
-   $('layers').innerHTML=views.map(v=>`<button data-scope="${v}" aria-pressed="${v===scope}">${v==='Full'&&r.scene!=='body'?'All in view':v}</button>`).join('')+
-   (r.scene==='body'&&!solo&&scope!=='System'?['Bones','Muscles','Organs','Surface'].map(v=>`<button data-layer="${v}" aria-pressed="${selected.has(v)}" ${v===group(r)?'disabled':''}>${v}</button>`).join(''):'')+
+   $('layers').innerHTML=views.map(v=>`<button data-scope="${v}" aria-pressed="${v===scope}">${v==='Full'&&!female&&r.scene!=='body'?'All in view':v}</button>`).join('')+
+   ((female||r.scene==='body')&&!solo&&scope!=='System'?['Bones','Muscles','Organs','Surface'].filter(v=>!female||v!=='Muscles').map(v=>`<button data-layer="${v}" aria-pressed="${selected.has(v)}" ${v===group(r)?'disabled':''}>${v}</button>`).join(''):'')+
    `<button data-label aria-pressed="${labels}">Labels</button>`;
    $('layers').onclick=e=>{
     const b=e.target;
@@ -185,6 +187,14 @@ function mount(r,kind,onPick){
   if(!w||!h)return;
   const highlight=kind!=='find'||session?.answered,target=part||r;
   const result=paint(w,h,active,focus,pose,t=>t===target&&highlight?0x36d6cb:t.idx===hover&&kind==='profile'?0xf3bc73:kind==='find'?palette[t.system]:t===cartilage?0x68899c:t.system==='Detail'?0xbb8582:t.system==='Skeletal'?0x989b9d:t.system==='Muscular'?0xb86861:palette[t.system],highlight?target:null);
+  if(female&&scope==='Full'&&!selected.has('Surface')){
+   const surface=paint(w,h,[same.find(t=>t.name==='Skin')],focus,pose,()=>0x9cb5be);
+   for(let i=0;i<result.hit.length;i++)if(result.hit[i]<0&&surface.hit[i]>=0){
+    const k=i*4;
+    result.out.set(surface.out.subarray(k,k+3),k);
+    result.out[k+3]=100;
+   }
+  }
   hit=result.hit;ctx.putImageData(new ImageData(result.out,w,h),0,0);
   const deg=Math.round((pose.yaw*180/Math.PI%360+360)%360);
   $('direction').textContent=(deg===0?'Anterior':deg===180?'Posterior':deg===90?'Right side':deg===270?'Left side':deg+'°')+(Math.abs(pose.pitch)>.01?' · tilted':'');
@@ -281,7 +291,7 @@ function setup(){
  const valid=pool.filter(t=>!muscles.includes(k)||t.origin);
  $('card').innerHTML=`<div class="sheet quiz-start"><h2>${blank?'': 'Quiz: '}${title} ${k==='mixed'?'<img alt="" src="'+goldPaw+'">':''}</h2>
  <p>${valid.length} eligible structures · ${system}</p>
- ${k==='mixed'?'<fieldset id="mix"><legend>Choose quizzes</legend>'+Object.keys(names).filter(m=>!['mixed','blank','find'].includes(m)).map(m=>'<label><input type="checkbox" value="'+m+'" checked> '+names[m]+'</label>').join('')+'</fieldset>':''}
+ ${k==='mixed'?'<fieldset id="mix"><legend>Choose quizzes</legend>'+Object.keys(names).filter(m=>!['mixed','blank','find'].includes(m)&&!$('mode').querySelector(`[value="${m}"]`).disabled).map(m=>'<label><input type="checkbox" value="'+m+'" checked> '+names[m]+'</label>').join('')+'</fieldset>':''}
  ${blank?'<p>Identify each teal structure from memory. Progress is saved across systems.</p>':k==='find'?'<p>Tap the named structure in a 3D system view. Rotate, pan or zoom for a better angle.</p>':`<label class="field">Quiz format<select id="format"><option value="choice">Multiple choice</option>${['function','neighbor','attachment','mixed'].includes(k)?'':'<option value="typed">Written answer</option>'}</select></label>`}
  ${['shape','mixed'].includes(k)?'<label><input type="checkbox" id="rotate"> Randomly rotate isolated shapes</label>':''}
  <p class="muted">${!valid.length?'Choose a region with muscles.':blank?'Use Sequence to review your answers and pause the clock.':'Three lives · 25 base points · +10% every five correct answers, up to +200%. Choices appear after 3 seconds.'}</p>
@@ -409,17 +419,33 @@ function blankRound(){
 }
 document.addEventListener('visibilitychange',()=>session?.sync?.());
 function init(){
+ const female=femaleMeshes.map(m=>({...rows.find(t=>t.id===m.id),...m,scene:'female'}));
+ rows.push(...female);
  unpack(rows,Uint8Array.from(atob(meshData),c=>c.charCodeAt(0)).buffer);
  all=rows.slice();cartilage=all.find(r=>r.system==='Support');
  rows.splice(rows.indexOf(cartilage));
- for(const r of rows){
+ const library=rows.slice();
+ for(const r of [...library,...female]){
   const side=r.name.match(/^(Left|Right) (.+)$/);
   r.alias=side&&common[side[2]]?side[1]+' '+common[side[2]]:aliases[r.id];
   r.search=norm([r.name,r.system,r.region,r.alias,...r.keys.map(x=>x.split('.').pop().replaceAll('_',' '))].join(' '));
   r.orientation=(r.alias?'Also called '+r.alias+'. ':'')+(side?'The '+side[1].toLowerCase()+' side of the body appears on your '+(side[1]==='Left'?'right':'left')+' in the front view.':r.scene==='pelvic'?'This female pelvic view is separate from the male reference.':r.scene==='bowel'?'This view shows the intestinal tract in its own reference frame.':r.origin&&r.name!=='Diaphragm'?'Both sides are shown together. Rotate the model to check the attachment path.':'In the front view the subject’s right is on your left.');
  }
+ function switchModel(){
+ const model=$('reference').value,isFemale=model==='female';
+ const subset=isFemale?female:model==='male'?library.filter(t=>t.scene!=='pelvic'):library;
+ rows.splice(0,rows.length,...subset);
+ $('coverage').textContent=isFemale?'Full-body surface, selected organs and five bones. Muscle profiles are available in the complete library.':model==='male'?'Adult male model with separate intestinal detail.':'Browse all structures or choose a model to focus your practice.';
+ $('search').placeholder=isFemale?'Heart, uterus, sacrum…':'Heart, femur, C1…';
+ for(const o of $('mode').options)o.disabled=o.hidden=isFemale&&muscles.includes(o.value);
+ if(isFemale&&muscles.includes(mode()))$('mode').value='study';
+ for(const b of $('shortcuts').querySelectorAll('[data-quick]'))b.hidden=!rows.some(t=>belongs(t,b.dataset.quick));
  $('region').innerHTML=opts(['All regions',...new Set(rows.map(r=>r.region))]);
- $('systems').innerHTML=systems.map(s=>`<button data-s="${s}">${s}<small>${rows.filter(t=>belongs(t,s)).length}</small></button>`).join('');
+ $('systems').innerHTML=systems.filter(s=>rows.some(t=>belongs(t,s))).map(s=>`<button data-s="${s}">${s}<small>${rows.filter(t=>belongs(t,s)).length}</small></button>`).join('');
+ system='Full body';$('search').value='';
+ updatePool(isFemale?female[0]:rows.find(t=>t.id===current?.id));
+ }
+ $('reference').onchange=switchModel;
  $('systems').onclick=e=>{const b=e.target.closest('button');if(b)selectSystem(b.dataset.s)};
  $('structure').onchange=e=>{pos=Number(e.target.value);render()};
  $('prev').onclick=()=>{pos=(pos+pool.length-1)%pool.length;render()};
@@ -432,6 +458,6 @@ function init(){
  };
  $('mode').onchange=render;$('region').onchange=()=>updatePool();
  $('search').oninput=()=>updatePool();
- updatePool();
+ switchModel();
 }
 init();
