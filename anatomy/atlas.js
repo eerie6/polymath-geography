@@ -109,10 +109,12 @@ function mount(r,kind,onPick){
  const same=rows.filter(t=>t.scene===r.scene);
  const female=r.scene==='female';
  const details=female?[]:all.filter(t=>t.parent===r.name);
- let part=null,free=false,freeFrame;
+ let part=null,free=false,freeFrame,savedProfile;
+ const overview=kind==='profile'&&r.name==='Heart';
  const group=t=>t.system==='Skeletal'?'Bones':t.system==='Muscular'?'Muscles':t.system==='Integumentary'?'Surface':'Organs';
- let scope=kind==='shape'?'Isolated':kind==='find'?'System':female&&kind==='profile'&&(r.name==='Skin'||r.scene==='female'&&r.name==='Heart')?'Full':'Regional',labels=kind==='profile',pan=false;
- const selected=new Set([group(r)]);
+ let scope=kind==='shape'?'Isolated':kind==='find'?'System':(overview||female&&kind==='profile'&&r.name==='Skin')?'Full':'Regional',labels=kind==='profile',pan=false;
+ let selected=new Set([group(r)]);
+ if(overview)selected.add('Muscles');
  if(female&&group(r)!=='Surface'){selected.add('Bones');if(group(r)!=='Muscles')selected.add('Organs')}
  if(group(r)==='Surface')selected.add('Organs');
  if(group(r)!=='Bones'&&r.scene==='body')selected.add('Bones');
@@ -178,12 +180,25 @@ function mount(r,kind,onPick){
    $('layers').onclick=e=>{
     const b=e.target;
     if(b.id==='free-explore'){
-     if(free){render();return}
+     if(free){
+      free=false;hover=-1;drag=null;
+      ({scope,part,labels,pan,pose,hidden,selected}=savedProfile);
+      $('count').textContent=savedProfile.count;
+      $('structure').selectedIndex=savedProfile.index;
+      $('card').querySelector('h2').textContent=r.name;
+      for(const [el,wasHidden] of savedProfile.visibility)el.hidden=wasHidden;
+      $('atlas').querySelector('[data-view=pan]').setAttribute('aria-pressed',String(pan));
+      savedProfile=null;
+      refresh();return;
+     }
+     const visibility=Array.from($('card').querySelectorAll('.eyebrow,#mark,.facts,#subparts'),el=>[el,el.hidden]);
+     savedProfile={scope,part,labels,pan,pose:{...pose},hidden:[...hidden],selected:new Set(selected),
+      count:$('count').textContent,index:$('structure').selectedIndex,visibility};
      free=true;freeFrame=focus;part=null;hover=-1;scope='Free';
      $('structure').selectedIndex=-1;
      $('count').textContent='Free Explore · '+sceneName[r.scene];
      $('card').querySelector('h2').textContent='Free Explore';
-     for(const el of $('card').querySelectorAll('.eyebrow,#mark,.facts,#subparts'))el.hidden=true;
+     for(const [el] of visibility)el.hidden=true;
     }
     else if(b.hasAttribute('data-fit')){freeFrame=frame(same);reset()}
     else if(b.dataset.scope){part=null;scope=b.dataset.scope;reset()}

@@ -9,6 +9,26 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   await p.selectOption('#polymath-topic','anatomy');await p.waitForSelector('#model');
   await p.evaluate(()=>document.fonts.ready);
   assert.equal(await p.locator('#structure option').count(),336);
+  assert.equal(await p.locator('[data-scope=Full]').getAttribute('aria-pressed'),'true');
+  assert.deepEqual(await p.locator('[data-layer][aria-pressed=true]').allTextContents(),['Organs','Skeleton','Muscles']);
+  assert(await p.locator('#shortcuts img').evaluate(img=>img.src.startsWith('data:image/gif')&&img.naturalWidth===168));
+  const checkReturn=async()=>{
+   const snapshot=()=>p.evaluate(()=>{
+    view.draw();
+    return [view.canvas.toDataURL(),document.querySelector('#structure').value,
+     ...Array.from(document.querySelectorAll('#card [aria-pressed=true]'),b=>b.textContent)];
+   });
+   const before=await snapshot();
+   await p.click('#free-explore');await p.click('[data-fit]');
+   await p.click('[data-layer=Surface]');await p.click('[data-label]');
+   await p.click('#free-explore');
+   assert((await snapshot()).every((v,i)=>v===before[i]),'Free Explore changed the saved profile');
+  };
+  await p.click('[data-view=side]');await p.click('[data-view=plus]');await p.click('[data-view=pan]');
+  await p.locator('#model').dragTo(p.locator('#model'),{sourcePosition:{x:90,y:110},targetPosition:{x:117,y:138}});
+  await checkReturn();
+  await p.click('[data-view=reset]');
+  await p.click('#subparts button:nth-of-type(2)');await checkReturn();
   const heartColor=()=>p.evaluate(()=>{
    const {canvas,hit}=view;
    const pixels=canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data;
@@ -20,7 +40,6 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   assert.equal(await heartColor(),1,'Isolated heart should be red');
   await p.click('[data-scope=Regional]');
   assert.equal(await heartColor(),-1,'Regional heart should be teal');
-  await p.click('[data-layer=Muscles]');
   await p.click('[data-layer=Surface]');
   for(const angle of ['front','side','back']){
    await p.click('[data-view='+angle+']');
