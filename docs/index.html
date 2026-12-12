@@ -657,14 +657,14 @@ function readingPanel(g,other){
   const focus=sampleFocus(g,other),i=g.example.indexOf(focus);
   const line=esc(g.example.slice(0,i))+'<u>'+esc(focus)+'</u>'+esc(g.example.slice(i+focus.length));
   return `<div class="reading-panel"><strong>${esc(languageName(g))}</strong>
-    <small>${esc(writingSystems[g.script]||g.script)} · ${g.direction==='rtl'?'right to left':'left to right'}</small>
+    <small>${esc(g.script==='Arab'?'Arabic script':g.script==='Latn'?'Latin script':writingSystems[g.script]||g.script)} · ${g.direction==='rtl'?'right to left':'left to right'}</small>
     <div class="language-example" lang="${esc(g.lang||'')}" dir="${g.direction==='rtl'?'rtl':'ltr'}"><mark>${line}</mark></div>
     <a href="${esc(g.source)}" target="_blank" rel="noopener">Sample source</a></div>`;
 }
 function contrastNotes(g,other){
   const cue=readingCues[languageKey(g)];
   const labels=[...new Set(matchingSamples(g).map(x=>x.label))];
-  const tie=labels.length>1?`<div class="shared-title">The same title appears under ${esc(labels.join(' and '))}. You need more text to tell them apart.</div>`:'';
+  const tie=['pes_1','pes_2'].includes(languageKey(g))?'<div class="shared-title">Dari and Iranian Persian use identical wording here. This title alone cannot distinguish the two varieties.</div>':labels.length>1?`<div class="shared-title">The same title appears under ${esc(labels.join(' and '))}. You need more text to tell them apart.</div>`:'';
   const note=g.example===other.example&&cue?.[0]!==languageKey(other)?"Both samples use exactly the same text. Look for a longer passage before deciding.":cue&&cue[0]===languageKey(other)?esc(cue[2]):`Find <bdi>${esc(sampleFocus(g,other))}</bdi> in the first title and <bdi>${esc(sampleFocus(other,g))}</bdi> in the second. ${g.script===other.script?'Both use the same script. Compare the spelling of whole words.':'Compare how the strokes are grouped into letters or blocks.'}`;
   return `<div class="reading-pair">${readingPanel(g,other)}${readingPanel(other,g)}</div>
     <div class="reading-note">${note}${wordEvidence(g,other)}</div>${tie}`;
@@ -672,7 +672,7 @@ function contrastNotes(g,other){
 function readingLesson(g,other=comparisonFor(g),quiz=false){
   return `<div class="reading-lesson"><div class="reading-content">${contrastNotes(g,other)}${quiz?'':practicePair(g,other)}</div>
     ${quiz?'':`<div class="pair-test" hidden></div><details class="reading-picker"><summary>Compare with another language</summary><label>Second sample
-    <select>${sampleIndex().unique.filter(x=>languageKey(x)!==languageKey(g)).sort((a,b)=>a.label.localeCompare(b.label)).map(x=>`<option value="${esc(languageKey(x))}" ${languageKey(x)===languageKey(other)?'selected':''}>${esc(languageName(x))}</option>`).join('')}</select></label></details>`}
+    <select>${sampleIndex().unique.filter(x=>languageKey(x)!==languageKey(g)).sort((a,b)=>a.label.localeCompare(b.label)).map(x=>`<option value="${esc(languageKey(x))}" ${languageKey(x)===languageKey(other)?'selected':''}>${esc(languageName(x))}</option>`).join('')}</select></label><button type="button" class="reset-comparison" aria-label="Reset comparison for ${esc(g.label)}">Reset</button></details>`}
     </div>`;
 }
 
@@ -689,6 +689,12 @@ function practicePair(g,other){
   return `<button type="button" class="practice-pair">Test yourself</button>`;
 }
 document.addEventListener('click',event=>{
+  if(event.target.matches('.reset-comparison')){
+    const select=event.target.closest('.reading-picker').querySelector('select');
+    select.value=select.querySelector('option[selected]').value;
+    select.dispatchEvent(new Event('change',{bubbles:true}));
+    return;
+  }
   if(!event.target.matches('.practice-pair'))return;
   const card=event.target.closest('.language-guide');
   const test=card.querySelector('.pair-test');

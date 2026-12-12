@@ -4,6 +4,17 @@ for(const width of [1280,360]){
 const p=await b.newPage({viewport:{width,height:820}});p.setDefaultTimeout(4500);
 const errors=[];p.on('pageerror',e=>{errors.push(e.message);console.log(e.message)});
 await p.goto(require('url').pathToFileURL(path.resolve(width===360?'Geography Study Kit/Geography Study Guide.html':'docs/index.html')).href);
+await p.selectOption('#country','AFG');
+const dari=p.locator('.language-guide').filter({hasText:'Dari'}).filter({has:p.locator('h4',{hasText:'Dari'})}).first();
+await dari.locator('.reading-picker summary').click();
+const picker=dari.locator('select');
+assert.equal(await picker.inputValue(),'pbu');
+const original=await dari.locator('.reading-content').innerText();
+await picker.selectOption('pap');
+assert.match(await dari.innerText(),/Papiamentu/);
+await dari.locator('.reset-comparison').click();
+assert.equal(await picker.inputValue(),'pbu');
+assert.equal(await dari.locator('.reading-content').innerText(),original);
 await p.selectOption('#country','ESP');
 const lesson=p.locator('.reading-lesson').first();
 
