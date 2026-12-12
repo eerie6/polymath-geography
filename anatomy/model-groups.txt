@@ -1,0 +1,54 @@
+#Skeletal
+skull|Skull|Head & neck|Protects the brain and forms the framework of the face.|Look for the rounded cranium above the eye sockets. The lower jaw is separate.
+spine_cervical|Cervical spine|Head & neck|Supports the head and allows the neck to move.|Follow the vertebrae from the skull to the top of the ribs.
+spine_thoracic|Thoracic spine|Back|Provides attachment points for the ribs.|Find the section of the spine behind the rib cage.
+spine_lumbar|Lumbar spine|Back|Bears weight and allows the lower back to bend.|Find the large vertebrae below the ribs and above the pelvis.
+ribs|Ribs|Chest|Protect the heart and lungs and move during breathing.|Trace the curved bones from the spine around the chest.
+pelvis|Bony pelvis|Pelvis|Transfers upper body weight to the legs and surrounds pelvic organs.|Find the broad ring between the lower spine and the thigh bones.
+teeth|Teeth|Head & neck|Cut, tear and grind food.|Look along the upper and lower jaws. Teeth are grouped with the skeleton here but are not bones.
+hand|Hand bones|Hand|Provide a jointed framework for grasping.|Find the small bones of the wrist, palm and fingers.
+foot|Foot bones|Foot|Support body weight and provide leverage during walking.|Look for the heel, arch and rows of toe bones.
+forearm|Forearm bones|Upper limb|Support the forearm and allow the palm to rotate.|The radius and ulna run between the elbow and wrist.
+lower_leg|Lower leg bones|Lower limb|Carry loads and stabilize the ankle.|Look for the tibia and the thinner fibula between knee and ankle.
+#Muscular
+chest_muscles|Chest muscles|Chest|Help move the arm and shoulder girdle.|Look across the front of the chest near the upper arm.
+foot_muscles|Foot muscles|Foot|Move the toes and support the foot arches.|Look around the sole and toes.
+hand_muscles|Hand muscles|Hand|Coordinate fine finger and thumb movements.|Look for small muscle groups within the palm.
+pelvic_floor|Pelvic floor|Pelvis|Supports the pelvic organs and helps maintain continence.|View the base of the pelvis from below.
+intercostals|Intercostal muscles|Chest|Move and stabilize the ribs during breathing.|Find the strips between neighboring ribs.
+forearm_muscles|Forearm muscles|Upper limb|Move the wrist and fingers and rotate the forearm.|Look for long muscles running down from the elbow.
+neck_muscles|Neck muscles|Head & neck|Move and stabilize the head and neck.|Look between the skull and the shoulder girdle.
+calf|Calf muscles|Lower limb|Raise the heel when pushing off the ground.|Look at the back of the lower leg below the knee.
+upper_arm_muscles|Upper arm muscles|Upper limb|Bend and straighten the elbow.|Look between the shoulder and elbow on both sides of the humerus.
+back_muscles|Back muscles|Back|Help control posture and trunk movement.|Rotate to the back and look alongside the spine.
+adductors|Thigh adductors|Lower limb|Draw the thigh toward the midline.|Look along the inner thigh.
+shin_muscles|Shin muscles|Lower limb|Help lift the front of the foot during walking.|Look along the front of the lower leg.
+abdominal_muscles|Abdominal muscles|Abdomen|Brace the trunk and compress the abdominal contents.|Look across the front and sides of the abdomen.
+gluteal|Gluteal muscles|Lower limb|Move the thigh and stabilize the pelvis during walking.|Look behind and to the side of the hip.
+iliopsoas|Iliopsoas|Pelvis|Flexes the hip to bring the thigh forward.|Trace the deep muscle group from the lower back and pelvis to the upper femur.
+rotator_cuff|Rotator cuff|Upper limb|Holds the head of the humerus in the shoulder socket during motion.|Find muscles converging from the shoulder blade toward the upper arm.
+shoulder_muscles|Shoulder muscles|Upper limb|Help position the shoulder girdle and arm.|Look around the shoulder blade and upper arm. The deltoid and rotator cuff are separate.
+quadriceps|Quadriceps|Lower limb|Straighten the knee.|Find the large group on the front of the thigh.
+hamstrings|Hamstrings|Lower limb|Bend the knee and help extend the hip.|Look at the back of the thigh above the knee.
+#Digestive
+colon|Colon|Abdomen|Absorbs water and helps form stool.|Follow the wider bowel around the coils of the small intestine.
+salivary_glands|Salivary glands|Head & neck|Produce saliva to moisten food and begin digestion.|Look around the mouth and jaw.
+#Reproductive
+breast|Mammary glands|Chest|Produce milk during lactation.|Look for paired glandular tissue in front of the chest muscles.
+vagina|Vagina|Pelvis|Forms a passage from the cervix to the exterior.|Follow the canal below the uterus, behind the bladder.
+#Nervous
+cranial_nerves|Cranial nerves|Head & neck|Carry sensory and motor signals between the brain and target tissues.|Look for nerves emerging near the base of the brain.
+#Cardiovascular
+coronary_arteries|Coronary arteries|Chest|Supply the heart muscle with oxygenated blood.|Look for small arteries branching across the heart.
+pulmonary_vessels|Pulmonary vessels|Chest|Carry blood between the heart and lungs.|Trace branches between the heart and the roots of both lungs.
+arteries_head|Head arteries|Head & neck|Deliver blood to tissues of the head.|Look for arterial branches rising into the skull and face.
+arteries_arm|Upper limb arteries|Upper limb|Deliver blood to the arms and hands.|Trace arteries from the shoulders toward the fingers.
+arteries_leg|Lower limb arteries|Lower limb|Deliver blood to the legs and feet.|Trace arteries descending through the thighs and lower legs.
+arteries_pelvis|Pelvic arteries|Pelvis|Supply tissues in the pelvis.|Look for branches near the division of the abdominal aorta.
+arteries_thorax|Thoracic arteries|Chest|Supply tissues in the chest.|Look for arterial branches within the rib cage.
+arteries_abdomen|Abdominal arteries|Abdomen|Supply abdominal organs and the abdominal wall.|Look for branches of the aorta below the diaphragm.
+veins_arm|Upper limb veins|Upper limb|Return blood from the hands and arms.|Trace vessels from the forearms toward the shoulders.
+veins_leg|Lower limb veins|Lower limb|Return blood from the feet and legs.|Follow vessels up the lower limbs toward the pelvis.
+veins_abdomen|Abdominal veins|Abdomen|Drain blood from abdominal tissues.|Look for veins among the digestive organs below the diaphragm.
+veins_thorax|Thoracic veins|Chest|Drain blood from tissues in the chest.|Look for veins in the chest near the heart and spine.
+veins_pelvis|Pelvic veins|Pelvis|Drain blood from pelvic tissues.|Look for vessels converging inside the pelvic ring.
