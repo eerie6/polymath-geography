@@ -16,6 +16,12 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   await p.click('[data-s=Skeletal]');assert.equal(await p.locator('#structure option').count(),206);
   await p.fill('#search','femur');assert.equal(await p.locator('#structure option').count(),2);
   await p.click('[data-s=Muscular]');assert.equal(await p.locator('#structure option').count(),70);
+  await p.fill('#search','Pectoralis major');
+  await p.click('[data-layer=Muscles]');
+  assert(await p.evaluate(()=>current.name==='Pectoralis major'&&!view.hit.includes(current.idx)&&view.hit.some(i=>i>=0)));
+  await p.click('[data-layer=Muscles]');
+  assert(await p.evaluate(()=>view.hit.includes(current.idx)));
+  await p.fill('#search','');
   await p.selectOption('#mode','action');await p.selectOption('#format','typed');await p.click('#begin');
   for(let i=0;i<5;i++){
    const answer=await p.evaluate(()=>session.deck[session.n-1].name);

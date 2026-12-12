@@ -120,7 +120,7 @@ function mount(r,kind,onPick){
  function refresh(){
   const solo=scope==='Isolated';
   active=solo?[r]:same.filter(t=>!hidden.includes(t)&&(scope==='System'?t.system===r.system:selected.has(group(t))));
-  if(!active.includes(r))active.push(r);
+  if(kind!=='profile'&&!active.includes(r))active.push(r);
   if(!female && !solo && active.some(t=>t.system==='Skeletal'))active.push(cartilage);
   if(part)active=details;
   if(kind==='find'){
@@ -162,7 +162,7 @@ function mount(r,kind,onPick){
   }
   if(kind==='profile'){
    $('layers').innerHTML=views.map(v=>`<button data-scope="${v}" aria-pressed="${v===scope}">${v==='Full'&&!female&&r.scene!=='body'?'All in view':v}</button>`).join('')+
-   ((female||r.scene==='body')&&!solo&&scope!=='System'?['Bones','Muscles','Organs','Surface'].filter(v=>!female||v!=='Muscles').map(v=>`<button data-layer="${v}" aria-pressed="${selected.has(v)}" ${v===group(r)?'disabled':''}>${v}</button>`).join(''):'')+
+   ((female||r.scene==='body')&&!solo&&scope!=='System'?['Bones','Muscles','Organs','Surface'].filter(v=>!female||v!=='Muscles').map(v=>`<button data-layer="${v}" aria-pressed="${selected.has(v)}">${v}</button>`).join(''):'')+
    `<button data-label aria-pressed="${labels}">Labels</button>`;
    $('layers').onclick=e=>{
     const b=e.target;
@@ -171,7 +171,7 @@ function mount(r,kind,onPick){
     else if(b.hasAttribute('data-label'))labels=!labels;else return;
     refresh();
    };
-   $('help').textContent=(solo?'Isolated model. ':'Teal overlay shows the selected structure through surrounding tissue. ')+ 'Drag to rotate, tap a structure to open it. Left and right refer to the person shown.';
+   $('help').textContent=!active.length?'All layers hidden. Select a layer to show it.':(solo?'Isolated model. ':!active.includes(r)?`Turn on ${group(r)} to see ${r.name}. `:'Teal overlay shows the selected structure through surrounding tissue. ')+ 'Drag to rotate, tap a structure to open it. Left and right refer to the person shown.';
   }
   if(kind==='profile'&&details.length){
    $('subparts').hidden=false;
@@ -186,8 +186,8 @@ function mount(r,kind,onPick){
   w=canvas.width=Math.round(canvas.clientWidth*ratio);h=canvas.height=Math.round(canvas.clientHeight*ratio);
   if(!w||!h)return;
   const highlight=kind!=='find'||session?.answered,target=part||r;
-  const result=paint(w,h,active,focus,pose,t=>t===target&&highlight?0x36d6cb:t.idx===hover&&kind==='profile'?0xf3bc73:kind==='find'?palette[t.system]:t===cartilage?0x68899c:t.system==='Detail'?0xbb8582:t.system==='Skeletal'?0x989b9d:t.system==='Muscular'?0xb86861:palette[t.system],highlight?target:null);
-  if(female&&scope==='Full'&&!selected.has('Surface')){
+  const result=paint(w,h,active,focus,pose,t=>t===target&&highlight?0x36d6cb:t.idx===hover&&kind==='profile'?0xf3bc73:kind==='find'?palette[t.system]:t===cartilage?0x68899c:t.system==='Detail'?0xbb8582:t.system==='Skeletal'?0x989b9d:t.system==='Muscular'?0xb86861:palette[t.system],highlight&&active.includes(target)?target:null);
+  if(female&&active.length&&scope==='Full'&&group(r)!=='Surface'&&!selected.has('Surface')){
    const surface=paint(w,h,[same.find(t=>t.name==='Skin')],focus,pose,()=>0x9cb5be);
    for(let i=0;i<result.hit.length;i++)if(result.hit[i]<0&&surface.hit[i]>=0){
     const k=i*4;
@@ -205,7 +205,7 @@ function mount(r,kind,onPick){
  }
  function schedule(){if(!queued)queued=requestAnimationFrame(()=>{queued=null;draw()})}
  function command(k){
-  if(k==='reset'){reset();refresh();return}
+  if(k==='reset'){if(kind==='profile')selected.add(group(r));reset();refresh();return}
   if(k==='pan'){pan=!pan;$('atlas').querySelector('[data-view=pan]').setAttribute('aria-pressed',pan)}
   if(['front','back','side'].includes(k)){pose.yaw={front:0,back:Math.PI,side:Math.PI/2}[k];pose.pitch=pose.x=pose.y=0}
   if(k==='plus'||k==='minus')pose.zoom=Math.max(.3,Math.min(50,pose.zoom*(k==='plus'?1.4:1/1.4)));
