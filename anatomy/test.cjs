@@ -21,6 +21,15 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   assert(await p.evaluate(()=>current.name==='Pectoralis major'&&!view.hit.includes(current.idx)&&view.hit.some(i=>i>=0)));
   await p.click('[data-layer=Muscles]');
   assert(await p.evaluate(()=>view.hit.includes(current.idx)));
+  await p.click('#free-explore');
+  assert.equal(await p.locator('#structure').evaluate(e=>e.selectedIndex),-1);
+  await p.click('[data-layer=Muscles]');
+  assert(await p.evaluate(()=>!view.hit.includes(current.idx)));
+  await p.click('[data-fit]');
+  await p.locator('#model').click();
+  assert.equal(await p.innerText('#card h2'),'Free Explore');
+  await p.click('#free-explore');
+  assert.equal(await p.innerText('#card h2'),'Pectoralis major');
   await p.fill('#search','');
   await p.selectOption('#mode','action');await p.selectOption('#format','typed');await p.click('#begin');
   for(let i=0;i<5;i++){
