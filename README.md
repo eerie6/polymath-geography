@@ -1,8 +1,20 @@
-# Polymath Geography
+# Polymath Geography and Anatomy
+
+**Rubaiyat Chowdhury · Creator, designer and project lead**
+
+Polymath is an open-source educational software project for practicing geographic and anatomical identification. Both tools pair interactive visual references with recall exercises and run without student accounts.
+
+[Geography](https://eerie6.github.io/polymath-geography/) · [Anatomy](https://eerie6.github.io/polymath-geography/anatomy.html) · [Methods and contributions](METHODOLOGY.md) · [Validation report](VALIDATION.md) · [Citation](CITATION.cff)
+
+## Anatomy
+
+Explore 336 core profiles and a separate adult female reference with 97 structures and groups. The viewer supports rotating models, switching anatomical layers, isolating structures and practicing identification. The two catalogs overlap. Grouped anatomy and illustrative contour adjustments limit the precision of the models.
+
+## Geography
 
 An interactive geography study guide covering 197 countries: the 193 UN members, Palestine, Vatican City, Taiwan, and Kosovo. Includes regional and world maps, flags, capitals, language-writing recognition, country connections, physical geography, climate, currencies, population, history, and land area.
 
-## Study tools
+### Geography study tools
 
 - World and continent filters; country search; alphabetical, land-area, and population sorting.
 - Randomized multiple-choice and written quizzes, full-profile reveal, and optional world-map hints.
@@ -24,13 +36,13 @@ python build_site.py
 
 This build uses Python's standard library. The web version loads images separately to avoid a 55 MB initial HTML download. Download links provide the self-contained offline guide and current Anki package.
 
-The main editable UI is `study-guide-template.html`; `Geography Study Kit/countries.json` contains the enriched profiles. `challenge-data.json` stores generated challenge geometry and label placements. Supporting JavaScript files preserve the development modules; the template is the assembled runtime source.
+The main editable Geography UI is `study-guide-template.html`; `Geography Study Kit/countries.json` contains the enriched profiles. `challenge-data.json` stores generated challenge geometry and label placements. Supporting JavaScript files preserve the development modules; the template is the assembled runtime source.
 
-The original map/content build scripts and source snapshots are retained. Full map regeneration requires matplotlib, Shapely, Pillow and genanki, and currently references Windows Segoe UI fonts. Browser checks were written for the original Windows workspace and include local runtime paths. Some older checks describe earlier interfaces; `check_map_hint.cjs`, `check_language_formats.cjs`, and `check_fitted_labels.cjs` are the latest feature-specific checks.
+The original map/content build scripts and source snapshots are retained. Full map regeneration requires matplotlib, Shapely, Pillow and genanki, and currently references Windows Segoe UI fonts. Browser checks were written for the original Windows workspace and include local runtime paths. Some older checks describe earlier interfaces; `check_map_hint.cjs`, `check_language_formats.cjs`, and `check_fitted_labels.cjs` are historical feature-specific checks. See [Validation](VALIDATION.md) for the current checks.
 
 ## Sources and conventions
 
-Country profiles link to their sources. See `Geography Study Kit/START HERE.txt`, the source/audit JSON files, and the in-guide scope notes for dates and limitations. Population figures are projections, founding dates are contextual, and maps are generalized rather than current military-control maps. Learning connections and memory anchors are editorial summaries.
+Country profiles link to their sources. See `Geography Study Kit/START HERE.txt`, the source/audit JSON files, and the in-guide scope notes for dates and limitations. Population figures include projections and dated local figures, founding dates are contextual, and maps are generalized rather than current military-control maps. Learning connections and memory anchors are editorial summaries.
 
 Natural Earth map data is public domain. Country metadata derives from mledoze/countries under ODbL-1.0; the included `ODbL-LICENSE.txt` applies to that source and relevant derived database rights. Flag assets, Unicode UDHR text samples, and other sources retain their respective attribution and terms. This repository does not claim a blanket license over third-party material.
 
@@ -38,7 +50,7 @@ Dependency caches, temporary Anki-import files, and superseded exported decks ar
 
 ## Overlapping continent views
 
-Russia, Türkiye, Kazakhstan, Georgia, and Azerbaijan appear in Europe and Asia; Egypt in Africa and Asia; Indonesia in Asia and Oceania. World retains 195 unique countries, and blank-map answers are shared by country ID. Georgia/Azerbaijan use the Greater Caucasus boundary convention; Indonesia includes western New Guinea in Oceania. Overseas dependencies alone do not add memberships. Counts: Africa 54, Asia 50, Europe 48, North America 23, South America 12, Oceania 15.
+Russia, Türkiye, Kazakhstan, Georgia, and Azerbaijan appear in Europe and Asia; Egypt in Africa and Asia; Indonesia in Asia and Oceania. World retains 197 unique countries, and blank-map answers are shared by country ID. Georgia/Azerbaijan use the Greater Caucasus boundary convention; Indonesia includes western New Guinea in Oceania. Overseas dependencies alone do not add memberships. Counts: Africa 54, Asia 51, Europe 49, North America 23, South America 12, Oceania 15.
 
 Reference for Europe–Asia convention: https://thefactbook.org/fields/geographic-overview/2024 (archived CIA World Factbook).
 
