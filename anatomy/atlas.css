@@ -38,7 +38,8 @@ button:disabled{opacity:.48}button:hover:not(:disabled){border-color:var(--aqua)
 .facts section{min-width:0;border-top:1px solid var(--line);padding-top:16px}
 .facts p{margin:0}
 .footlinks{display:flex;gap:15px;flex-wrap:wrap;font-size:13px;align-items:center}
-.footlinks img{margin-left:auto;image-rendering:pixelated}
+.footlinks img{width:clamp(150px,19vw,210px);height:auto;margin: -23px 0 -23px auto;image-rendering:pixelated;pointer-events:none}
+@media(max-width:520px){.footlinks{display:grid;grid-template-columns:1fr 140px;gap:8px;align-items:center}.footlinks img{grid-area:1/2/3/3;margin:0;width:140px}.footlinks a:first-child{align-self:end}.footlinks a:nth-child(2){align-self:start}}
 .layer-box{display:flex;flex-wrap:wrap;gap:8px;flex:1 0 100%;box-sizing:border-box;min-width:0;margin:0;border:1px solid var(--line);border-radius:10px;padding:10px 12px 14px}
 .layer-box legend{padding:0 6px;font-weight:700;color:inherit}
 .bookend{margin-top:24px}.bookend pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 Literata,serif}
