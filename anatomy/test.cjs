@@ -9,6 +9,16 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   await p.selectOption('#polymath-topic','anatomy');await p.waitForSelector('#model');
   await p.evaluate(()=>document.fonts.ready);
   assert.equal(await p.locator('#structure option').count(),336);
+  await p.click('[data-layer=Muscles]');
+  await p.click('[data-layer=Surface]');
+  for(const angle of ['front','side','back']){
+   await p.click('[data-view='+angle+']');
+   await p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>resolve())));
+   assert(await p.evaluate(()=>view.hit.some(i=>i>=0)&&view.hit.every(i=>i<0||all[i].name==='Skin')));
+  }
+  await p.click('[data-view=front]');
+  await p.click('[data-layer=Surface]');
+  assert(await p.evaluate(()=>view.hit.includes(current.idx)&&view.hit.some(i=>all[i]?.system==='Muscular')));
   await p.click('#mark');await p.reload();await p.waitForSelector('#model');assert.match(await p.innerText('#mark'),/Studied/);
   await p.click('#subparts button:nth-of-type(2)');assert.match(await p.innerText('#subparts'),/vena/);
   await p.click('[data-view=back]');await p.waitForFunction(()=>document.querySelector('#direction').textContent==='Posterior');

@@ -126,7 +126,13 @@ for i,r in enumerate(rows):
  goal=2200 if system=='Skeletal' else 3800 if system=='Muscular' else 7000
  if name in ['Skin','Brain','Small intestine','Large intestine']:goal=17000
  if 'phalanx' in name or 'rib ' in name or 'metacar' in name or 'metatar' in name:goal=720
- v,f=reduce(v,f,goal)
+ if name=='Skin':
+  # Adjacent body regions share seam positions but have separate vertex IDs.
+  # Keep their original triangles so decimation cannot pull seams apart.
+  v,indices=np.unique(v,axis=0,return_inverse=True)
+  f=indices.ravel()[f]
+ else:
+  v,f=reduce(v,f,goal)
  assert len(v)<65536 and len(f)>0 and f.max()<len(v)
  if system=='Skeletal' and name.startswith('Left ') and v[:,0].mean()<0 or system=='Skeletal' and name.startswith('Right ') and v[:,0].mean()>0:print('SIDE?',name)
  binary.extend(np.array([len(v),len(f)],dtype='<u4').tobytes())
