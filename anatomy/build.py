@@ -19,7 +19,8 @@ def build():
  intro="""<p>336 structure profiles · 3D models, bones, muscles, organs and recall practice</p>
  <p><a style="color:white" href="anatomy.html" download>Download offline guide</a> · <a style="color:white" id="deck-link" href="downloads/Polymath Anatomy.apkg" download>Download Anki deck</a></p></header>"""
  board=take('<div class="quiz-layout">','<article id="card">')
- content=read('page.html').replace('<!--BOARD-->',board).replace('<!--CREDITS-->',html.escape(read('female.txt')+'\n\n'+read('hra.txt')+'\n\n'+read('ATTRIBUTION.md')+'\n'+read('LICENSES.md')))
+ quiz_cat='data:image/png;base64,'+base64.b64encode((a/'quiz-cat.png').read_bytes()).decode()
+ content=read('page.html').replace('<!--QUIZ_CAT-->',quiz_cat).replace('<!--BOARD-->',board).replace('<!--CREDITS-->',html.escape(read('female.txt')+'\n\n'+read('hra.txt')+'\n\n'+read('ATTRIBUTION.md')+'\n'+read('LICENSES.md')))
  shared=take('try{document.documentElement.dataset.theme','const continents=')+take('const earthBlastSprite=', 'function prepareQuizAttempt')+take('function formatPoints(', 'function closeQuizAttempt')+take('function speedPercent(', 'function startQuizCountdown')
  data=base64.b64encode((a/'geometry.bin').read_bytes()+(a/'female.bin').read_bytes()).decode()
  js="""document.getElementById('polymath-topic').onchange=function(){

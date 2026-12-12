@@ -12,7 +12,10 @@ button:disabled{opacity:.48}button:hover:not(:disabled){border-color:var(--aqua)
 #systems button small{margin-left:8px;opacity:.76}
 .filters{margin:18px 0 12px;gap:12px}
 .filters label,.field{display:flex;flex:1 1 190px;flex-direction:column;font-size:13px;gap:4px;color:var(--muted)}
-.filters label:last-child{flex:1.3 1 230px}
+.filters label.mode-with-cat{flex:1.3 1 306px;min-width:0;padding-right:66px}
+.filters #mode{width:100%;min-width:0}
+.quiz-mascot{position:absolute;right:0;bottom:0;width:56px;height:69px;overflow:hidden;pointer-events:none}
+.quiz-mascot img{position:absolute;left:-25px;top:-10px;width:97px;max-width:none;image-rendering:pixelated}
 #structure{flex:1;min-width:100px}
 #count,#learned,.muted,.bookend,small{font-size:14px;color:var(--muted)}
 #card{background:var(--panel);border:1px solid var(--line);border-radius:12px;min-width:0;overflow:hidden}
