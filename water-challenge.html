@@ -1,0 +1,30 @@
+<details id="water-challenge">
+<summary>Blank Bodies of Water Challenge</summary>
+<div class="challenge-tools">
+<label>Region <select id="water-region"></select></label>
+<label>Water type <select id="water-kind"><option value="">All types</option></select></label>
+<label>Map colors <select id="water-colors"><option value="continents">Continent colors · white selection</option><option value="green">All green · red selection</option></select></label>
+</div>
+<div class="challenge-tools">
+<label class="water-toggle"><input id="water-auto" type="checkbox" checked> Auto-center</label>
+<label class="water-toggle"><input id="water-countries" type="checkbox"> Show country names</label>
+<label class="water-toggle"><input id="water-last" type="checkbox"> Show last correct answer</label>
+</div>
+<div class="challenge-tools">
+<button id="water-reset">Restart</button><button id="water-sequence">Sequence</button>
+<button id="water-fit">Fit map</button><button id="water-in">Zoom +</button><button id="water-out">Zoom −</button>
+</div>
+<p id="water-score"></p>
+<div id="water-frame">
+<div id="water-scroll"><svg id="water-map" xmlns="http://www.w3.org/2000/svg" aria-label="Bodies of water"></svg></div>
+<div id="water-pin" hidden></div></div>
+<form id="water-form" class="challenge-tools">
+<label for="water-answer">Body of water</label>
+<input id="water-answer" autocomplete="off" maxlength="100" spellcheck="false" placeholder="Name the highlighted water">
+<button class="primary" id="water-check">Check answer</button><button type="button" id="water-skip">Try another</button>
+<button type="button" id="water-reveal">Reveal</button><button type="button" id="water-all">Reveal all</button>
+</form>
+<p id="water-feedback" role="status"></p>
+<details><summary>Identified bodies of water</summary><ol id="water-found"></ol></details>
+<small>Selected seas include entries from <a href="https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf" target="_blank" rel="noopener">IHO S-23</a>. Map data from <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>. Outlines are approximate and may overlap. Dots alone mark locations where limits vary or are uncertain.</small>
+</details>

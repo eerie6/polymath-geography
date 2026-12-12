@@ -9,7 +9,7 @@ p=R/'build_geography.py';s=p.read_text(encoding='utf-8')
 if 'EXPANSION=' not in s:
  s=s.replace('LANG_GUIDES=',"EXPANSION=json.loads((ROOT/'geography-expansion-content.json').read_text(encoding='utf-8')) if (ROOT/'geography-expansion-content.json').exists() else {}\nLANG_GUIDES=",1)
  s=s.replace('        rows.append(row)',"        if iso in EXPANSION:\n            row.update(EXPANSION[iso]);row['sources']+=row['expansion_sources']\n        rows.append(row)")
- s=s.replace("        vals[6]+=r.get('language_guide_html','')", "        vals[1]+='<span class=\"capital\"> · Capital: '+html.escape(r.get('capital',''))+'</span>'\n        vals[7]+='<h2>5 · Why this place matters</h2><p>'+html.escape(r.get('why_matters',''))+'</p>'\n        vals[6]+=r.get('language_guide_html','')")
+ s=s.replace("        vals[6]+=r.get('language_guide_html','')", "        vals[1]+='<span class=\"capital\"> · Capital: '+html.escape(r.get('capital',''))+'</span>'\n        vals[7]+='<h2>5 · About the country</h2><p>'+html.escape(r.get('why_matters',''))+'</p>'\n        vals[6]+=r.get('language_guide_html','')")
  s=s.replace('5 · Main language(s)','6 · Main language(s)')
  s=s.replace("        if r.get('currency'):","        vals[7]+='<h2>7 · Physical geography</h2><p>'+html.escape(r.get('physical_geography',''))+'</p><h2>8 · Climate and seasons</h2><p>'+html.escape(r.get('climate_seasons',''))+'</p>'\n        if r.get('currency'):",1)
  for old,new in [('6 · Currency used','9 · Currency used'),('7 · Estimated population','10 · Estimated population'),('8 · Founding / independence','11 · Founding / independence'),('9 · Total land area','12 · Total land area')]:s=s.replace(old,new)
@@ -21,7 +21,7 @@ if 'EXPANSION=' not in s:
 p=R/'study-guide-template.html';s=p.read_text(encoding='utf-8')
 s=s.replace('<html lang="en">','<html lang="en" data-theme="dark">')
 s=s.replace('<h2>${esc(r.name)}</h2>','<h2>${esc(r.name)} <span class="capital">· Capital: ${esc(r.capital||"")}</span></h2>')
-s=s.replace('<section class="language-section"><h3>5 · Main language(s)</h3>', '<section class="connection-section"><h3>5 · Why this place matters</h3><p>${esc(r.why_matters||"")}</p></section><section class="language-section"><h3>6 · Main language(s)</h3>')
+s=s.replace('<section class="language-section"><h3>5 · Main language(s)</h3>', '<section class="connection-section"><h3>5 · About the country</h3><p>${esc(r.why_matters||"")}</p></section><section class="language-section"><h3>6 · Main language(s)</h3>')
 s=s.replace('<section><h3>6 · Currency used</h3>','<section><h3>7 · Physical geography</h3><p>${esc(r.physical_geography||"")}</p></section><section><h3>8 · Climate and seasons</h3><p>${esc(r.climate_seasons||"")}</p></section><section><h3>9 · Currency used</h3>')
 for a,b in [('7 · Estimated population','10 · Estimated population'),('8 · Founding / independence','11 · Founding / independence'),('9 · Total land area','12 · Total land area')]:s=s.replace(a,b)
 s=s.replace('<main><noscript>','<main><button id="theme-toggle" type="button" aria-label="Switch to light mode">Light mode</button><noscript>')
@@ -31,7 +31,7 @@ s=s.replace("const DATA=/*COUNTRY_DATA*/[];", """const DATA=/*COUNTRY_DATA*/[];
 try{document.documentElement.dataset.theme=localStorage.getItem('polymath-theme')||'dark'}catch(e){}
 function themeButton(){const dark=document.documentElement.dataset.theme==='dark';document.getElementById('theme-toggle').textContent=dark?'Light mode':'Dark mode';document.getElementById('theme-toggle').setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode')}
 document.getElementById('theme-toggle').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('polymath-theme',t)}catch(e){}themeButton()};themeButton();""")
-s=s.replace('Country-overview links are further reading.','Physical geography and climate use broad historical CIA reference descriptions, with separately sourced additions for Palestine and South Sudan. These are not current weather forecasts or recent climate normals. Why this place matters is an editorial learning connection grounded in those descriptions. Country-overview links are further reading.')
+s=s.replace('Country-overview links are further reading.','Physical geography and climate use broad historical CIA reference descriptions, with separately sourced additions for Palestine and South Sudan. These are not current weather forecasts or recent climate normals. About the country gives short editorial summaries of history, culture and economic life. Country-overview links are further reading.')
 p.write_text(s,encoding='utf-8')
 import build_geography as b
 rows=json.loads((b.OUT/'countries.json').read_text(encoding='utf-8'))

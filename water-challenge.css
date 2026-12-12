@@ -1,0 +1,11 @@
+#water-challenge{border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:24px}
+#water-challenge summary{cursor:pointer;font-weight:700;font-size:20px}
+#water-challenge .challenge-tools>* ,#water-challenge select{min-width:0;max-width:100%}
+#water-frame{position:relative;isolation:isolate}
+#water-scroll{height:min(65vh,650px);overflow:auto;background:#102c42;border:1px solid var(--line);border-radius:7px}
+#water-map{display:block;max-width:none;touch-action:pan-x pan-y}
+#water-map .water-point{cursor:pointer;outline:none}
+#water-map .water-point:focus-visible circle{stroke:#ffda72;stroke-width:3}
+#water-map text{pointer-events:none;font:600 12px system-ui;paint-order:stroke;stroke:#102c42;stroke-width:3;fill:white}
+#water-pin{position:absolute;left:8px;bottom:8px;padding:8px 12px;background:#10202de6;color:white;font-size:13px;max-width:35%;border-radius:8px;pointer-events:none}
+#water-found{max-height:240px;overflow:auto}

@@ -371,7 +371,7 @@ def export_anki(rows):
         # Preserve the existing note schema for compatible AnkiDroid updates.
         # The profile continuation lives after the known-for list in the same field.
         vals[1]+='<span class="capital"> · Capital: '+html.escape(r.get('capital',''))+'</span>'
-        vals[7]+='<h2>5 · Why this place matters</h2><p>'+html.escape(r.get('why_matters',''))+'</p>'
+        vals[7]+='<h2>5 · About the country</h2><p>'+html.escape(r.get('why_matters',''))+'</p>'
         vals[6]+=r.get('language_guide_html','')
         vals[7]+='<h2>6 · Main language(s)</h2><div>'+vals[6]+'</div>'
         vals[7]+='<h2>7 · Physical geography</h2><p>'+html.escape(r.get('physical_geography',''))+'</p><h2>8 · Climate and seasons</h2><p>'+html.escape(r.get('climate_seasons',''))+'</p>'

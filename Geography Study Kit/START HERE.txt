@@ -6,7 +6,7 @@ START HERE
 2. Open the file with AnkiDroid, or use AnkiDroid's Import option and select it.
 3. Study a continent subdeck. Start with 5–10 new cards a day and adjust to your review time.
 4. Every answer shows: 1 flag; 2 country name and capital; 3 maps and neighbors;
-   4 known for; 5 why this place matters; 6 languages and visual recognition;
+   4 known for; 5 about the country; 6 languages and visual recognition;
    7 physical geography; 8 climate and seasons; 9 currency; 10 population;
    11 founding / independence; 12 land area.
 5. Dark mode is the default. The offline guide has a Light mode / Dark mode toggle.
@@ -17,7 +17,7 @@ START HERE
 NEW SECTIONS AND SOURCES
 Capital exceptions and source links are in each profile. Terrain and climate are broad
 historical reference descriptions, not live forecasts or recent climate normals.
-Why this place matters contains editorial learning connections grounded in those facts.
+About the country covers history, culture and economic life.
 See Geography expansion sources.json for the per-country provenance.
 
 WHAT IS INCLUDED

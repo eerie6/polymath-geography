@@ -66,7 +66,7 @@ for cid in col.db.list('select id from cards'):
     if currency_test:assert card.answer().count(('9' if expansion_test else '6')+' · Currency used')==1
     if expansion_test:
         answer=card.answer()
-        heads=['4 · Known for','5 · Why this place matters','6 · Main language(s)','7 · Physical geography','8 · Climate and seasons','9 · Currency used','10 · Estimated population','11 · Founding / independence','12 · Total land area']
+        heads=['4 · Known for','5 · About the country','6 · Main language(s)','7 · Physical geography','8 · Climate and seasons','9 · Currency used','10 · Estimated population','11 · Founding / independence','12 · Total land area']
         positions=[answer.index(h) for h in heads];assert positions==sorted(positions)
         assert 'Capital:' in answer
         for field,prefix,ext in [('Map','geo','png'),('Locator','locator','png'),('Flag','flag','svg')]:
