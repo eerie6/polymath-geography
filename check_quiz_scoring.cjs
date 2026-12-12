@@ -24,6 +24,7 @@ await p.evaluate(()=>{
   quizPointTenths=0n;
 });
 for(const [ms,percent,phase] of [[999,200,'green'],[1000,100,'yellow'],[5999,100,'yellow'],[6000,90,'red'],[7000,80,'red'],[8000,70,'red'],[9000,60,'red'],[10000,50,'red'],[12000,50,'red']]){
+  await p.evaluate(()=>chooseRegion('World'));
   await question('JPN','flag');
   await p.evaluate(()=>{quizStreak=3;quizPointTenths=0n;render()});
   await p.clock.runFor(3000+ms);
@@ -51,4 +52,18 @@ await question('JPN','language');await p.locator('[data-language-option]').filte
 await question('JPN','known','written');await p.locator('#quiz-response').fill('test');await p.locator('#quiz-written button').click();await p.locator('#quiz-self-correct').click();await assertScore(1,25);await question('FRA','neighbors','written');await p.locator('#quiz-response').fill('test');await p.locator('#quiz-written button').click();await p.locator('#quiz-self-review').click();await assertScore(0,0);
 await question('CAN','map');await p.locator('#reveal').click();await p.locator('#quiz-format').selectOption('written');await p.locator('#start-quiz').click();
 await p.locator('#end-quiz').click();
-if(!await p.locator('#start-quiz').isVisible())throw Error('Expected start screen');await assertScore(0,0);if(errors.length)throw Error(errors.join());if(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Overflow');console.log(mobile?'Mobile scoring passed':'Desktop scoring passed');await p.close()}await b.close()})().catch(e=>{console.error(e);process.exit(1)});
+if(!await p.locator('#start-quiz').isVisible())throw Error('Expected start screen');await assertScore(0,0);await question('JPN','flag');
+await p.evaluate(()=>[...document.querySelectorAll('[data-quiz-option]')].find(e=>e.dataset.quizOption===items[index].name).click());
+for(const [i,iso] of ['CAN','USA','BRA'].entries()){
+  await question(iso,'flag');
+  await p.evaluate(()=>[...document.querySelectorAll('[data-quiz-option]')].find(e=>e.dataset.quizOption!==items[index].name).click());
+  if(await p.locator('#quiz-strikes .spent').count()!==i+1)throw Error('Wrong strike count');
+  await assertScore(0,25);
+  if(await p.locator('#quiz-loss').isVisible()!==(i===2))throw Error('Game-over timing');
+}
+if(await p.locator('#quiz-final-points').textContent()!=='25')throw Error('Final points lost');
+await p.locator('#restart-quiz').click();
+await p.locator('#start-quiz').click();
+if(await p.locator('#quiz-strikes .spent').count())throw Error('Lives not restored');
+await assertScore(0,0);
+if(errors.length)throw Error(errors.join());if(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Overflow');console.log(mobile?'Mobile scoring passed':'Desktop scoring passed');await p.close()}await b.close()})().catch(e=>{console.error(e);process.exit(1)});
