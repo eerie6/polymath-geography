@@ -203,7 +203,7 @@ function scoreQuizAnswer(correct){
   if(correct){
     const percent=timed?speedPercent(elapsed):100;
     quizStreak++;
-    const streakBonusPercent=20*Math.min(10,Math.floor(quizStreak/10));
+    const streakBonusPercent=10*Math.min(20,Math.floor(quizStreak/5));
     const points=Math.round(25*percent*(100+streakBonusPercent)/10_000);
     const earned=BigInt(points)*10n;
     quizPointTenths+=earned;
