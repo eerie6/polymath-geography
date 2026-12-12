@@ -199,7 +199,7 @@ $('challenge-auto-center').closest('label').after(lastFlagToggle);
 const lastFlag=document.createElement('figure');
 lastFlag.id='last-flag';
 lastFlag.hidden=true;
-lastFlag.style.cssText='position:absolute;left:8px;bottom:8px;z-index:12;margin:0;padding:6px;width:clamp(82px,22vw,116px);box-sizing:border-box;background:#202427f2;color:white;border:1px solid #ffffff40;border-radius:8px;pointer-events:none;text-align:center;overflow-wrap:anywhere;font:600 clamp(11px,2vw,13px)/1.25 system-ui;box-shadow:0 2px 8px #0003';
+lastFlag.style.cssText='position:absolute;left:8px;bottom:8px;z-index:12;margin:0;padding:6px;width:clamp(82px,22vw,116px);box-sizing:border-box;background:#202427f2;color:white;border:1px solid #ffffff40;border-radius:8px;pointer-events:none;text-align:center;overflow-wrap:anywhere;font:600 clamp(11px,2vw,13px)/1.25 Literata,Georgia,serif;box-shadow:0 2px 8px #0003';
 lastFlag.innerHTML='<img alt="" style="display:block;margin:0 auto 4px;width:80%;height:clamp(34px,10vw,52px);object-fit:contain"><figcaption></figcaption>';
 // Keep the flag inside the map frame but outside its scrolling content.
 const mapFrame=document.createElement('div');
@@ -390,7 +390,7 @@ function createAnswerSequence({panel,button,title,total:totalTargets,current,ids
       const meta=doc.createElement('meta');
       meta.name='viewport';
       meta.content='width=device-width, initial-scale=1';
-      doc.head.append(meta);
+      doc.head.append(meta,document.getElementById('reading-font').cloneNode(true));
       doc.body.style.cssText='margin:0;background:#181b1e';
       root=doc.createElement('main');
       doc.body.append(root);
@@ -407,12 +407,12 @@ function createAnswerSequence({panel,button,title,total:totalTargets,current,ids
     if(!sequenceWindow&&button.id==='challenge-sequence')root.id='answer-history';
     root.className='sequence-history';
     if(!root.childElementCount)root.innerHTML=`<style>
-      .sequence-history{box-sizing:border-box;width:100%;max-width:940px;margin:auto;padding:18px;background:#181b1e;color:#f5f6f8;font:14px/1.45 system-ui;font-variant-numeric:tabular-nums}
+      .sequence-history{box-sizing:border-box;width:100%;max-width:940px;margin:auto;padding:18px;background:#181b1e;color:#f5f6f8;font:14px/1.45 Literata,Georgia,serif;font-variant-numeric:tabular-nums}
       dialog.sequence-history{max-width:min(94vw,900px);max-height:90vh;overflow:auto}
       dialog#answer-history.sequence-history{position:absolute;inset:0;z-index:20;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0 14px 14px;overflow:auto;overscroll-behavior:contain}
       #answer-history.sequence-history header{position:sticky;top:0;z-index:1;background:#181b1e;padding:8px 0;border-bottom:1px solid #394148}
       .sequence-history header{display:flex;align-items:center;justify-content:space-between;gap:8px}
-      .sequence-history h1,.sequence-history h2{font:700 21px system-ui;margin:10px 0}
+      .sequence-history h1,.sequence-history h2{font:700 21px Literata,Georgia,serif;margin:10px 0}
       .sequence-history button{padding:8px 14px;border:1px solid #566168;border-radius:7px;color:inherit;background:#262d32;cursor:pointer}
       .sequence-history ol,.sequence-history dl{display:grid;gap:10px;padding:0;list-style:none;grid-template-columns:repeat(auto-fit,minmax(min(125px,100%),1fr))}
       .sequence-history li,.sequence-history dl div{background:#23292e;border:1px solid #394148;border-radius:10px;padding:12px;overflow-wrap:anywhere}
