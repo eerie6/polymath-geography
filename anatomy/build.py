@@ -11,9 +11,12 @@ def build():
  paw=re.search(r'\.heading-paw\{[^}]*url\(([^)]+)\)',s)[1]
  gold=re.search(r'class="gauntlet-icon"[^>]*src="([^"]+)"',s)[1]
  css=read('atlas.css').replace('/*PAW*/',paw)
- top=s[:s.index('</script><p>197 country profiles')].replace('Polymath Geography','Polymath Anatomy').replace('</head>','<style>'+css+'</style></head>')
+ # Share the header layout but exclude Geography's animation cycle.
+ cat='data:image/gif;base64,'+base64.b64encode((a/'header-cat.gif').read_bytes()).decode()
+ top=s[:s.index('</h1>',s.index('class="header-cat"'))+5]
+ top=re.sub(r'(<img class="header-cat" src=")[^"]+',lambda m:m[1]+cat,top,count=1).replace('Polymath Geography','Polymath Anatomy').replace('</head>','<style>'+css+'</style></head>')
  topic=take('<main><div class="topic-bar">','<script>').replace('value="geography" selected','value="geography"').replace('value="anatomy"','value="anatomy" selected')
- intro="""</script><p>336 structure profiles · 3D models, bones, muscles, organs and recall practice</p>
+ intro="""<p>336 structure profiles · 3D models, bones, muscles, organs and recall practice</p>
  <p><a style="color:white" href="anatomy.html" download>Download offline guide</a> · <a style="color:white" id="deck-link" href="downloads/Polymath Anatomy.apkg" download>Download Anki deck</a></p></header>"""
  board=take('<div class="quiz-layout">','<article id="card">')
  content=read('page.html').replace('<!--BOARD-->',board).replace('<!--CREDITS-->',html.escape(read('hra.txt')+'\n\n'+read('ATTRIBUTION.md')+'\n'+read('LICENSES.md')))
