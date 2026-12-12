@@ -66,7 +66,9 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   assert.match(await p.innerText('#streak-bonus'),/10%/);assert.equal(await p.innerText('#quiz-points'),'128');
   for(let i=0;i<3;i++){await p.fill('#answer','incorrect');await p.click('#entry button');if(i<2)await p.click('#advance')}
   await p.waitForSelector('#again');assert.match(await p.innerText('#card'),/Game over/);
-  await p.click('#study');await p.click('[data-quick=Skeletal]');await p.click('#sequence');
+  await p.click('#study');
+  assert(await p.evaluate(()=>document.querySelector('.topic-bar').nextElementSibling.id==='shortcuts'&&document.querySelector('#shortcuts img').naturalWidth>0));
+  await p.click('#shortcuts summary');await p.click('[data-quick=Skeletal]');await p.click('#sequence');
   let t=await p.innerText('#elapsed');await p.waitForTimeout(300);assert.equal(await p.innerText('#elapsed'),t);await p.click('#close');
   await p.fill('#answer',await p.evaluate(()=>session.deck[0].name));await p.click('#entry button');await p.click('#skip');
   await p.click('#reveal');await p.click('#skip');assert.match(await p.innerText('#card'),/2 \/ 206 identified/);
