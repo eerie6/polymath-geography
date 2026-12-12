@@ -772,7 +772,7 @@ function sampleFocus(g,other){
   const cue=readingCues[languageKey(g)];
   if(cue&&g.example.includes(cue[1]))return cue[1];
   const words=g.example.match(/[\p{L}\p{M}]+/gu)||[];
-  const distinct=words.filter(w=>!other.example.toLowerCase().includes(w.toLowerCase()));
+  const distinct=words.filter(w=>!other || !other.example.toLowerCase().includes(w.toLowerCase()));
   return distinct.find(w=>w.length>=3)||distinct[0]||words[0]||g.example;
 }
 function readingPanel(g,other){
@@ -902,6 +902,11 @@ function languageQuizData(r){
   }
   return {g,reverse,options:shuffleQuiz(options)};
 }
+function singleLanguageFeedback(g){
+  const clue=languageKey(g)==='hun' ? 'Find the opening Az and the Ny at the start of the last word.' : g.clue;
+  return `<div class="reading-lesson">${readingPanel(g)}
+    <div class="reading-note">${esc(clue||'')}${wordEvidence(g)}</div></div>`;
+}
 function renderLanguageQuiz(r){const q=languageQuizData(r);$('country-label').hidden=quizDirection('language-direction')==='sample';if(!q){$('card').innerHTML='<div class="quiz"><p>No sourced written sample is available for this country yet.</p><button id="reveal">Reveal full page</button></div>';$('reveal').onclick=()=>{closeQuizAttempt();revealed=true;render()};return}const {g,reverse,options}=q;const written=$('quiz-format').value==='written';const question=reverse?`<p>What language is this?${written?' Name one country whose guide lists it.':''}</p>
 ${languageSample(g)}
 <button type="button" id="country-hint" aria-controls="example-country">Show example country</button>
@@ -913,7 +918,7 @@ if(reverse)$('country-hint').onclick=()=>{
   $('example-country').hidden=false;
   $('country-hint').hidden=true;
 };
-const feedback=(lead,guide=g,comparison)=>{$('quiz-feedback').innerHTML=`<p>${esc(lead)}</p>${readingLesson(guide,comparison,true)}${guide.caveat?`<p class="language-quiz-note">${esc(guide.caveat)}</p>`:''}<p class="language-quiz-note">${esc(guide.meaning||'')}</p>`};
+const feedback=(lead,guide=g,comparison)=>{$('quiz-feedback').innerHTML=`<p>${esc(lead)}</p>${comparison?readingLesson(guide,comparison,true):singleLanguageFeedback(guide)}${guide.caveat?`<p class="language-quiz-note">${esc(guide.caveat)}</p>`:''}<p class="language-quiz-note">${esc(guide.meaning||'')}</p>`};
 startQuizCountdown();
 for(const button of $('card').querySelectorAll('[data-language-option]'))button.onclick=()=>{const correct=options[Number(button.dataset.languageOption)].correct;scoreQuizAnswer(correct);for(const option of $('card').querySelectorAll('[data-language-option]')){option.disabled=true;if(options[Number(option.dataset.languageOption)].correct)option.classList.add('quiz-correct')}if(!correct)button.classList.add('quiz-wrong');feedback(correct?'Correct!':'Not quite. Compare the answer with your pick.',g,correct?undefined:options[Number(button.dataset.languageOption)].g)};
 const matches=(value,guide)=>[guide.label,guide.source_variety,guide.native_name,languageName(guide)].filter(Boolean).some(name=>normalizeLanguageAnswer(name)===normalizeLanguageAnswer(value));

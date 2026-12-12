@@ -45,13 +45,21 @@ for(const [iso,lang,country] of [['HRV','Bosnian','Bosnia and Herzegovina'],['JP
 await p.evaluate(iso=>{index=items.findIndex(r=>r.iso===iso);render()},iso);
 await p.fill('#language-name-answer',lang);await p.fill('#language-country-answer',country);await p.click('#language-written button');
 assert.match(await p.innerText('#quiz-feedback'),/Correct!/);
+assert.equal(await p.locator('#quiz-feedback .reading-panel').count(),1);
 }
 await p.evaluate(()=>{index=items.findIndex(r=>r.iso==='ESP');render()});
 await p.fill('#language-name-answer','Portuguese');await p.fill('#language-country-answer','Portugal');
 await p.click('#language-written button');
 assert.match(await p.innerText('#quiz-feedback'),/Portuguese/);
 await p.click('#end-quiz');
-await p.selectOption('#quiz-format','mcq');await p.selectOption('#language-direction','country');await p.click('#start-quiz');
+await p.selectOption('#quiz-format','mcq');await p.click('#start-quiz');
+await p.evaluate(()=>{index=items.findIndex(r=>r.iso==='HUN');render()});
+await p.locator('[data-language-option]').filter({hasText:'Hungarian'}).click({timeout:7000});
+assert.equal(await p.locator('#quiz-feedback .reading-panel').count(),1);
+assert.doesNotMatch(await p.innerText('#quiz-feedback'),/Finnish/);
+assert.match(await p.innerText('#quiz-feedback'),/opening Az/);
+await p.click('#end-quiz');
+await p.selectOption('#language-direction','country');await p.click('#start-quiz');
 await p.evaluate(()=>{index=items.findIndex(r=>r.iso==='JPN');render()});
 const wrong=p.locator('[data-language-option]').filter({hasNotText:'Japanese'}).first();
 await wrong.click({timeout:7000});
