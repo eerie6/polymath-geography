@@ -14,8 +14,11 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   for(const angle of ['front','side','back']){
    await p.click('[data-view='+angle+']');
    await p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>resolve())));
-   assert(await p.evaluate(()=>view.hit.some(i=>i>=0)&&view.hit.every(i=>i<0||all[i].name==='Skin')));
+   assert(await p.evaluate(()=>current.name==='Heart'&&view.hit.includes(current.idx)&&view.hit.some(i=>all[i]?.name==='Skin')&&view.hit.every(i=>i<0||i===current.idx||all[i].name==='Skin')));
   }
+  await p.click('[data-layer=Organs]');
+  assert(await p.evaluate(()=>view.hit.every(i=>i<0||all[i].name==='Skin')));
+  await p.click('[data-layer=Organs]');
   await p.click('[data-view=front]');
   await p.click('[data-layer=Surface]');
   assert(await p.evaluate(()=>view.hit.includes(current.idx)&&view.hit.some(i=>all[i]?.system==='Muscular')));
