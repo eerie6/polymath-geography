@@ -14,6 +14,19 @@ def add(key,names=None,label=None,system=None,region=None,role=None,tip=None):
   t,s,size=parts[name]
   v=np.fromfile(D/(name+'.xyz'),'<i2').reshape(-1,4)[:,:3]/32767*s+t
   f=np.fromfile(D/(name+'.tri'),'<u'+str(size)).reshape(-1,3)
+  if name.startswith(('gluteal_','quadriceps_')):
+   # The fitted source stretches lateral thigh vertices into the hands.
+   # Smooth local outliers and taper inside the measured skin cross-sections.
+   x=v[:,0]
+   edges=np.vstack((f[:,[0,1]],f[:,[1,2]],f[:,[2,0]]))
+   a,b=np.vstack((edges,edges[:,::-1])).T
+   degree=np.maximum(1,np.bincount(a,minlength=len(v)))
+   weight=np.clip((abs(x)-.145)/.025,0,1)*np.clip((.13-abs(v[:,1]-.74))/.05,0,1)
+   for _ in range(6):
+    x+=.5*weight*(np.bincount(a,weights=x[b],minlength=len(v))/degree-x)
+   limit=np.interp(v[:,1],[.60,.66,.72,.76,.80,.84,.88],[.167,.177,.182,.183,.180,.173,.162])-.009
+   excess=np.maximum(0,abs(x)-limit+.018)
+   x-=np.sign(x)*(excess-.018*np.tanh(excess/.018))*np.clip((.14-abs(v[:,1]-.74))/.04,0,1)
   meshes.append((v,f))
  v,f=combine(meshes)
  if key!='skin':

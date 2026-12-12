@@ -17,7 +17,7 @@ const belongs=(r,s)=>s==='Full body'||r.system===s||s==='Endocrine'&&['Pancreas'
 const learned=new Set(read('learned',[]));
 let pool=[],pos=0,system='Full body',current=rows[0],view,session=null,pending,clock;
 const mode=()=>$('mode').value;
-const sceneName={hra:'Female · HRA detail',female:'Adult female reference',body:'Adult male reference',pelvic:'Female pelvic detail',bowel:'Intestinal detail'};
+const sceneName={female:'Adult female reference',body:'Adult male reference',pelvic:'Female pelvic detail',bowel:'Intestinal detail'};
 function opts(a){return a.map(x=>'<option>'+esc(x)+'</option>').join('')}
 function stats(){$('learned').textContent=rows.filter(t=>learned.has(t.id)).length+' / '+rows.length+' studied'}
 function updatePool(keep){
@@ -102,7 +102,7 @@ function peelForPick(active,focus,r){
 function mount(r,kind,onPick){
  const canvas=$('model'),ctx=canvas.getContext('2d');
  const same=rows.filter(t=>t.scene===r.scene);
- const female=['female','hra'].includes(r.scene);
+ const female=r.scene==='female';
  const details=female?[]:all.filter(t=>t.parent===r.name);
  let part=null,free=false,freeFrame;
  const group=t=>t.system==='Skeletal'?'Bones':t.system==='Muscular'?'Muscles':t.system==='Integumentary'?'Surface':'Organs';
@@ -169,7 +169,7 @@ function mount(r,kind,onPick){
    $('layers').innerHTML=`<button id="free-explore" aria-pressed="${free}">${free?'Back to profile':'Free Explore'}</button>`+
    (free?'<button data-fit>Fit body</button>':'')+(free?[]:views).map(v=>`<button data-scope="${v}" aria-pressed="${v===scope}">${v==='Full'&&!female&&r.scene!=='body'?'All in view':v}</button>`).join('')+
     `<button data-label aria-pressed="${labels}">Labels</button>`+
-   ((female||r.scene==='body')&&!solo&&scope!=='System'?'<fieldset class="layer-box"><legend>Anatomical layers</legend>'+['Organs','Bones','Muscles','Surface'].filter(v=>r.scene!=='hra'||v!=='Muscles').map(v=>`<button data-layer="${v}" aria-pressed="${selected.has(v)&&(v==='Surface'||!skin)}">${v==='Bones'?'Skeleton':v}</button>`).join('')+'</fieldset>':'');
+   ((female||r.scene==='body')&&!solo&&scope!=='System'?'<fieldset class="layer-box"><legend>Anatomical layers</legend>'+['Organs','Bones','Muscles','Surface'].map(v=>`<button data-layer="${v}" aria-pressed="${selected.has(v)&&(v==='Surface'||!skin)}">${v==='Bones'?'Skeleton':v}</button>`).join('')+'</fieldset>':'');
    $('layers').onclick=e=>{
     const b=e.target;
     if(b.id==='free-explore'){
@@ -207,14 +207,6 @@ function mount(r,kind,onPick){
   if(!w||!h)return;
   const highlight=!free&&(kind!=='find'||session?.answered),target=part||r;
   const result=paint(w,h,active,focus,pose,t=>t===target&&highlight?0x36d6cb:t.idx===hover&&kind==='profile'?0xf3bc73:kind==='find'?palette[t.system]:t===cartilage?0x68899c:t.system==='Detail'?0xbb8582:t.system==='Skeletal'?0x989b9d:t.system==='Muscular'?0xb86861:palette[t.system],highlight&&active.includes(target)?target:null);
-  if(female&&active.length&&scope==='Full'&&group(r)!=='Surface'&&!selected.has('Surface')){
-   const surface=paint(w,h,[same.find(t=>t.name==='Skin')],focus,pose,()=>0x9cb5be);
-   for(let i=0;i<result.hit.length;i++)if(result.hit[i]<0&&surface.hit[i]>=0){
-    const k=i*4;
-    result.out.set(surface.out.subarray(k,k+3),k);
-    result.out[k+3]=100;
-   }
-  }
   hit=result.hit;ctx.putImageData(new ImageData(result.out,w,h),0,0);
   const deg=Math.round((pose.yaw*180/Math.PI%360+360)%360);
   $('direction').textContent=(deg===0?'Anterior':deg===180?'Posterior':deg===90?'Right side':deg===270?'Left side':deg+'°')+(Math.abs(pose.pitch)>.01?' · tilted':'');
@@ -443,13 +435,13 @@ function blankRound(){
 document.addEventListener('visibilitychange',()=>session?.sync?.());
 function init(){
  const attach=(meshes,scene)=>meshes.map(m=>({...rows.find(t=>t.id===m.id),...m,scene}));
- const hra=attach(femaleMeshes,'hra'),female=attach(adultMeshes,'female');
- rows.push(...hra,...female);
+ const female=attach(adultMeshes,'female');
+ rows.push(...female);
  unpack(rows,Uint8Array.from(atob(meshData),c=>c.charCodeAt(0)).buffer);
  all=rows.slice();cartilage=all.find(r=>r.system==='Support');
  rows.splice(rows.indexOf(cartilage));
  const library=rows.slice();
- for(const r of [...library,...hra,...female]){
+ for(const r of [...library,...female]){
   const side=r.name.match(/^(Left|Right) (.+)$/);
   r.alias=side&&common[side[2]]?side[1]+' '+common[side[2]]:aliases[r.id];
   r.search=norm([r.name,r.system,r.region,r.alias,...r.keys.map(x=>x.split('.').pop().replaceAll('_',' '))].join(' '));
@@ -457,17 +449,15 @@ function init(){
  }
  function switchModel(){
  const model=$('reference').value,isFemale=model==='female';
- const subset=model==='hra'?hra:isFemale?female:model==='male'?library.filter(t=>t.scene!=='pelvic'):library;
+ const subset=isFemale?female:model==='male'?library.filter(t=>t.scene!=='pelvic'):library;
  rows.splice(0,rows.length,...subset);
- $('coverage').textContent=isFemale?`${female.length} structures and groups · Adapted teaching model. Some bones and muscles are grouped. Choose Surface for the outer view.`:model==='hra'?'Human Reference Atlas · Surface, selected organs and five bones. Choose Adult female for the full-body skeleton and muscles.':model==='male'?'Adult male model with separate intestinal detail.':'Browse all structures or choose a model to focus your practice.';
- $('search').placeholder=isFemale?'Heart, uterus, quadriceps…':model==='hra'?'Heart, uterus, sacrum…':'Heart, femur, C1…';
- for(const o of $('mode').options)o.disabled=o.hidden=model==='hra'&&muscles.includes(o.value);
- if($('mode').selectedOptions[0]?.disabled)$('mode').value='study';
+ $('coverage').textContent=isFemale?`${female.length} structures and groups · Adapted teaching model. Some bones and muscles are grouped. Choose Surface for the outer view.`:model==='male'?'Adult male model with separate intestinal detail.':'Browse all structures or choose a model to focus your practice.';
+ $('search').placeholder=isFemale?'Heart, uterus, quadriceps…':'Heart, femur, C1…';
  for(const b of $('shortcuts').querySelectorAll('[data-quick]'))b.hidden=!rows.some(t=>belongs(t,b.dataset.quick));
  $('region').innerHTML=opts(['All regions',...new Set(rows.map(r=>r.region))]);
  $('systems').innerHTML=systems.filter(s=>rows.some(t=>belongs(t,s))).map(s=>`<button data-s="${s}">${s}<small>${rows.filter(t=>belongs(t,s)).length}</small></button>`).join('');
  system='Full body';$('search').value='';
- updatePool(isFemale?female.find(t=>t.id==='heart'):model==='hra'?hra[0]:rows.find(t=>t.id===current?.id));
+ updatePool(isFemale?female.find(t=>t.id==='heart'):rows.find(t=>t.id===current?.id));
  }
  $('reference').onchange=switchModel;
  $('systems').onclick=e=>{const b=e.target.closest('button');if(b)selectSystem(b.dataset.s)};

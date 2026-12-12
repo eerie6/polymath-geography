@@ -93,9 +93,8 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   await p.selectOption('#mode','label');await p.click('#begin');
   assert.equal(await p.locator('#choices button').count(),4);
   await p.selectOption('#mode','study');
-  await p.selectOption('#reference','hra');
-  assert.equal(await p.locator('#structure option').count(),21);
-  assert.equal(await p.locator('[data-layer=Muscles]').count(),0);
+  assert.equal(await p.locator('#reference option').count(),3);
+  assert(await p.evaluate(()=>rows.filter(t=>['Gluteal muscles','Quadriceps'].includes(t.name)).every(t=>Math.max(-t.bounds[0],t.bounds[3])<.18)));
   await p.selectOption('#reference','male');
   assert.equal(await p.locator('#structure option').count(),333);
   await p.selectOption('#reference','library');

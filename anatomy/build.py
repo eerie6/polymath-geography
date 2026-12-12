@@ -21,14 +21,14 @@ def build():
  board=take('<div class="quiz-layout">','<article id="card">')
  footer_cat='data:image/gif;base64,'+base64.b64encode((a/'footer-cat.gif').read_bytes()).decode()
  quiz_cat='data:image/png;base64,'+base64.b64encode((a/'quiz-cat.png').read_bytes()).decode()
- content=read('page.html').replace('<!--QUIZ_CAT-->',quiz_cat).replace('<!--BOARD-->',board).replace('<!--CREDITS-->',html.escape(read('female.txt')+'\n\n'+read('hra.txt')+'\n\n'+read('ATTRIBUTION.md')+'\n'+read('LICENSES.md')))
+ content=read('page.html').replace('<!--QUIZ_CAT-->',quiz_cat).replace('<!--BOARD-->',board).replace('<!--CREDITS-->',html.escape(read('hra.txt')+'\n\n'+read('ATTRIBUTION.md')+'\n'+read('LICENSES.md')))
  shared=take('try{document.documentElement.dataset.theme','const continents=')+take('const earthBlastSprite=', 'function prepareQuizAttempt')+take('function formatPoints(', 'function closeQuizAttempt')+take('function speedPercent(', 'function startQuizCountdown')
- data=base64.b64encode((a/'geometry.bin').read_bytes()+(a/'female.bin').read_bytes()+(a/'adult-female.bin').read_bytes()).decode()
+ data=base64.b64encode((a/'geometry.bin').read_bytes()+(a/'adult-female.bin').read_bytes()).decode()
  js="""document.getElementById('polymath-topic').onchange=function(){
  if(this.value==='geography'){this.value='anatomy';location.href=location.protocol==='file:'?'Geography Study Guide.html':'index.html'}
 };
 if(location.protocol==='file:')document.getElementById('deck-link').href='https://eerie6.github.io/polymath-geography/downloads/Polymath%20Anatomy.apkg';
-""" + 'const femaleMeshes='+read('female.json')+',adultMeshes='+read('adult-female.json')+',rows='+read('profiles.json')+';\nconst meshData="'+data+'",goldPaw="'+gold+'";\n'+read('renderer.js')+'\n'+shared+'\n'+read('atlas.js').replace('<!--FOOTER_CAT-->',footer_cat)
+""" + 'const adultMeshes='+read('adult-female.json')+',rows='+read('profiles.json')+';\nconst meshData="'+data+'",goldPaw="'+gold+'";\n'+read('renderer.js')+'\n'+shared+'\n'+read('atlas.js').replace('<!--FOOTER_CAT-->',footer_cat)
  page=top+intro+topic+content+'<script>\n'+js+'</script></body></html>'
  page=page.replace('336 structure profiles',str(sum(not r.get('parent') for r in json.loads(read('profiles.json'))))+' structure profiles')
  page='\n'.join(line.rstrip() for line in page.split('\n'))
