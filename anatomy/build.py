@@ -33,5 +33,11 @@ if(location.protocol==='file:')document.getElementById('deck-link').href='https:
  page=page.replace('336 structure profiles',str(sum(not r.get('parent') for r in json.loads(read('profiles.json'))))+' structure profiles')
  page='\n'.join(line.rstrip() for line in page.split('\n'))
  for dest in ('docs','Geography Study Kit'):
-  (root/dest/'anatomy.html').write_text(page,encoding='utf8',newline='\n')
+  if dest=='docs':
+   import sys
+   sys.path.insert(0,str(root))
+   from endorsement_header import hosted
+   output=hosted(page)
+  else:output=page
+  (root/dest/'anatomy.html').write_text(output,encoding='utf8',newline='\n')
 if __name__=='__main__':build()

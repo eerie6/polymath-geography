@@ -1,0 +1,35 @@
+name: Polymath validation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: disposable-ci
+          POSTGRES_DB: endorsement_ci
+        ports: ['5432:5432']
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-save --ignore-scripts @electric-sql/pglite@0.3.14 playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: python3 build_site.py
+      - run: node endorsements/edge.test.mjs
+      - run: node endorsements/db.test.mjs
+      - run: bash endorsements/concurrency.sh
+        env:
+          PGPASSWORD: disposable-ci
+      - run: node endorsements/admin.test.cjs
+      - run: node endorsements/ui.test.cjs
+      - run: node endorsements/regression.mjs
+      - run: node check_language_lessons.cjs

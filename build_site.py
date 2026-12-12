@@ -29,6 +29,8 @@ links = '<p class="downloads"><a href="../Geography%20Study%20Kit/Geography%20St
 links = links.replace('../Geography%20Study%20Kit/', 'downloads/')
 page = page.replace('</header>', links + '</header>', 1)
 page = page.replace('</head>', '<style>header .downloads a{color:#fff;text-decoration:underline}</style></head>', 1)
+from endorsement_header import hosted
+page = hosted(page)
 (DEST / 'index.html').write_text(page, encoding='utf-8')
 (DEST / '.nojekyll').write_text('', encoding='utf-8')
 shutil.copytree(KIT / 'media', DEST / 'media', dirs_exist_ok=True)

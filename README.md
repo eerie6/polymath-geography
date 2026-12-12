@@ -41,3 +41,9 @@ Dependency caches, temporary Anki-import files, and superseded exported decks ar
 Russia, Türkiye, Kazakhstan, Georgia, and Azerbaijan appear in Europe and Asia; Egypt in Africa and Asia; Indonesia in Asia and Oceania. World retains 195 unique countries, and blank-map answers are shared by country ID. Georgia/Azerbaijan use the Greater Caucasus boundary convention; Indonesia includes western New Guinea in Oceania. Overseas dependencies alone do not add memberships. Counts: Africa 54, Asia 50, Europe 48, North America 23, South America 12, Oceania 15.
 
 Reference for Europe–Asia convention: https://thefactbook.org/fields/geographic-overview/2024 (archived CIA World Factbook).
+
+## Optional verified endorsements
+
+Geography and Anatomy share a hosted-only endorsement counter. Studying and offline downloads require no account. The service is disabled until configured. An endorsement verifies access to an address only. Academic domains do not imply institutional support.
+
+See the [architecture, API, threat model, staging instructions and recovery plan](endorsements/README.md), [privacy policy](PRIVACY.md), [security policy](SECURITY.md) and [contribution guide](CONTRIBUTING.md).

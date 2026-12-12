@@ -293,7 +293,14 @@ button:disabled{opacity:.48}button:hover:not(:disabled){border-color:var(--aqua)
 #subparts{border-top:1px solid var(--line);padding-top:12px}
 .atlas canvas.large{height:78vh}
 @media(max-width:650px){#mix{grid-template-columns:1fr}.sheet .section-head h2{margin-bottom:0}.sheet .section-head button{font-size:13px}}
-</style></head><body><svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs><filter id="soften-neighbors" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+</style><meta name="referrer" content="no-referrer">
+<script type="module">
+if (location.protocol === 'https:' || ['localhost','127.0.0.1'].includes(location.hostname)) {
+ const link=document.createElement('link');
+ link.rel='stylesheet';link.href='endorse/ui.css';document.head.append(link);
+ import('./endorse/ui.js').catch(()=>console.warn('Optional endorsements unavailable.'));
+}
+</script></head><body><svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs><filter id="soften-neighbors" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
   <!-- Blend a soft neutral tint into warm fills only. Teal and grays have no positive red-blue difference. -->
   <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 .65  0 0 0 0 .65  0 0 0 0 .72  .58 0 -.58 0 0"/>
   <feComposite in2="SourceGraphic" operator="atop"/>

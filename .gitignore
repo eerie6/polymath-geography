@@ -11,3 +11,9 @@ Geography Study Kit/*.apkg
 !Geography Study Kit/Polymath Geography.apkg
 Geography Study Kit/*.png
 Geography Study Kit/*.jpg
+
+!.env.example
+node_modules/
+.wrangler/
+supabase/.temp/
+.dev.vars*

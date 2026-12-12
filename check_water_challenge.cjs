@@ -33,7 +33,7 @@ const assert=require('node:assert/strict');
      return issues;
    });
    assert.deepEqual(issues,[]);
-   await p.locator('#water-frame').screenshot({path:'/tmp/water'+offline+'.png'});
+   await p.locator('#water-frame').screenshot({path:require('node:path').join(require('node:os').tmpdir(),'water'+offline+'.png')});
    await p.check('#water-last');
    const [popup]=await Promise.all([p.waitForEvent('popup'),p.click('#water-sequence')]);
    await p.evaluate(()=>{

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the version of Polymath used and credit the underlying data sources."
+title: "Polymath Geography and Anatomy"
+type: software
+authors:
+  - family-names: Chowdhury
+    given-names: Rubaiyat
+repository-code: "https://github.com/eerie6/polymath-geography"
+abstract: "Interactive study guides for geography and anatomy."
