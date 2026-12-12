@@ -205,8 +205,9 @@ function mount(r,kind,onPick){
   const ratio=Math.min(devicePixelRatio||1,1.6);
   w=canvas.width=Math.round(canvas.clientWidth*ratio);h=canvas.height=Math.round(canvas.clientHeight*ratio);
   if(!w||!h)return;
-  const highlight=!free&&(kind!=='find'||session?.answered),target=part||r;
-  const result=paint(w,h,active,focus,pose,t=>t===target&&highlight?0x36d6cb:t.idx===hover&&kind==='profile'?0xf3bc73:kind==='find'?palette[t.system]:t===cartilage?0x68899c:t.system==='Detail'?0xbb8582:t.system==='Skeletal'?0x989b9d:t.system==='Muscular'?0xb86861:palette[t.system],highlight&&active.includes(target)?target:null);
+  const isolated=scope==='Isolated'&&!part;
+  const highlight=!isolated&&!free&&(kind!=='find'||session?.answered),target=part||r;
+  const result=paint(w,h,active,focus,pose,t=>t===target&&highlight?0x36d6cb:!isolated&&t.idx===hover&&kind==='profile'?0xf3bc73:kind==='find'?palette[t.system]:t===cartilage?0x68899c:t.system==='Detail'?0xbb8582:t.system==='Skeletal'?0x989b9d:t.system==='Muscular'?0xb86861:palette[t.system],highlight&&active.includes(target)?target:null);
   hit=result.hit;ctx.putImageData(new ImageData(result.out,w,h),0,0);
   const deg=Math.round((pose.yaw*180/Math.PI%360+360)%360);
   $('direction').textContent=(deg===0?'Anterior':deg===180?'Posterior':deg===90?'Right side':deg===270?'Left side':deg+'°')+(Math.abs(pose.pitch)>.01?' · tilted':'');

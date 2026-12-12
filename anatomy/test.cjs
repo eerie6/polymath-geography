@@ -9,6 +9,17 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   await p.selectOption('#polymath-topic','anatomy');await p.waitForSelector('#model');
   await p.evaluate(()=>document.fonts.ready);
   assert.equal(await p.locator('#structure option').count(),336);
+  const heartColor=()=>p.evaluate(()=>{
+   const {canvas,hit}=view;
+   const pixels=canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data;
+   let delta=0;
+   hit.forEach((id,i)=>{if(id===current.idx)delta+=pixels[i*4]-pixels[i*4+1]});
+   return Math.sign(delta);
+  });
+  await p.click('[data-scope=Isolated]');
+  assert.equal(await heartColor(),1,'Isolated heart should be red');
+  await p.click('[data-scope=Regional]');
+  assert.equal(await heartColor(),-1,'Regional heart should be teal');
   await p.click('[data-layer=Muscles]');
   await p.click('[data-layer=Surface]');
   for(const angle of ['front','side','back']){
