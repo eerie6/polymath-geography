@@ -336,7 +336,6 @@ button:disabled{opacity:.48}button:hover:not(:disabled){border-color:var(--aqua)
 <option value="attachment">Quiz: muscle attachments</option>
 <option value="nerve">Quiz: motor nerve</option>
 <option value="find">Quiz: locate on body</option>
-<option value="blank">Blank anatomy challenge</option>
 </select></label>
 </div>
 <div id="browse"><button id="prev" aria-label="Previous structure">←</button><select id="structure" aria-label="Structure"></select><button id="next" aria-label="Next structure">→</button><button id="random">Random</button></div>
@@ -10726,14 +10725,19 @@ const mode=()=>$('mode').value;
 const sceneName={female:'Adult female reference',body:'Adult male reference',pelvic:'Female pelvic detail',bowel:'Intestinal detail'};
 function opts(a){return a.map(x=>'<option>'+esc(x)+'</option>').join('')}
 function stats(){$('learned').textContent=rows.filter(t=>learned.has(t.id)).length+' / '+rows.length+' studied'}
-function updatePool(keep){
+function updatePool(keep,challenge=false){
  stop();
  const q=norm($('search').value);
  pool=rows.filter(r=>belongs(r,system)&&($('region').value==='All regions'||r.region===$('region').value)&&(!q||r.search.includes(q)));
  pos=Math.max(0,pool.indexOf(keep));
  $('structure').innerHTML=pool.map((r,i)=>'<option value="'+i+'">'+esc(r.name)+'</option>').join('');
  $('systems').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===system));
- render();
+ if(challenge&&pool.length){
+  stats();$('browse').hidden=true;
+  $('count').textContent=pool.length+' structures · '+system;
+  session={deck:shuffle(pool),history:read('sequence',[]),skipped:0,blank:true};
+  blankRound();
+ }else render();
 }
 function go(r){
  if(!pool.includes(r)){system='Full body';$('region').selectedIndex=0;$('search').value='';updatePool(r)}
@@ -11005,30 +11009,30 @@ function drawLabels(ctx,w,h,hit,dpr,selected,hover){
  }
 }
 let answerStart=null,answerInterval;
-const names={label:'Diagram → name',shape:'Isolated shape',role:'Function → structure',function:'Structure → function',system:'Body system',neighbor:'Nearby structures',action:'Muscle action',attachment:'Muscle attachments',nerve:'Motor nerve',find:'Locate on body',mixed:'Gauntlet',blank:'Blank anatomy challenge'};
+const names={label:'Diagram → name',shape:'Isolated shape',role:'Function → structure',function:'Structure → function',system:'Body system',neighbor:'Nearby structures',action:'Muscle action',attachment:'Muscle attachments',nerve:'Motor nerve',find:'Locate on body',mixed:'Gauntlet'};
 const muscles=['action','nerve','attachment'];
 const eligible=(t,k)=>k==='action'?t.system==='Muscular':!muscles.includes(k)||!!t.origin;
 function setup(){
- const k=mode(),blank=k==='blank',title=names[k];
+ const k=mode(),title=names[k];
  const valid=pool.filter(t=>eligible(t,k));
- $('card').innerHTML=`<div class="sheet quiz-start"><h2>${blank?'': 'Quiz: '}${title} ${k==='mixed'?'<img alt="" src="'+goldPaw+'">':''}</h2>
+ $('card').innerHTML=`<div class="sheet quiz-start"><h2>Quiz: ${title} ${k==='mixed'?'<img alt="" src="'+goldPaw+'">':''}</h2>
  <p>${valid.length} eligible structures · ${system}</p>
- ${k==='mixed'?'<fieldset id="mix"><legend>Choose quizzes</legend>'+Object.keys(names).filter(m=>!['mixed','blank','find'].includes(m)&&!$('mode').querySelector(`[value="${m}"]`).disabled).map(m=>'<label><input type="checkbox" value="'+m+'" checked> '+names[m]+'</label>').join('')+'</fieldset>':''}
- ${blank?'<p>Identify each teal structure from memory. Progress is saved across systems.</p>':k==='find'?'<p>Tap the named structure in a 3D system view. Rotate, pan or zoom for a better angle.</p>':`<label class="field">Quiz format<select id="format"><option value="choice">Multiple choice</option>${['function','neighbor','attachment','mixed'].includes(k)?'':'<option value="typed">Written answer</option>'}</select></label>`}
+ ${k==='mixed'?'<fieldset id="mix"><legend>Choose quizzes</legend>'+Object.keys(names).filter(m=>!['mixed','find'].includes(m)&&!$('mode').querySelector(`[value="${m}"]`).disabled).map(m=>'<label><input type="checkbox" value="'+m+'" checked> '+names[m]+'</label>').join('')+'</fieldset>':''}
+ ${k==='find'?'<p>Tap the named structure in a 3D system view. Rotate, pan or zoom for a better angle.</p>':`<label class="field">Quiz format<select id="format"><option value="choice">Multiple choice</option>${['function','neighbor','attachment','mixed'].includes(k)?'':'<option value="typed">Written answer</option>'}</select></label>`}
  ${['shape','mixed'].includes(k)?'<label><input type="checkbox" id="rotate"> Randomly rotate isolated shapes</label>':''}
- <p class="muted">${!valid.length?'Choose a region with muscles.':blank?'Use Sequence to review your answers and pause the clock.':'Three lives · 25 base points · +10% every five correct answers, up to +200%. Choices appear after 3 seconds.'}</p>
- <button class="accent" id="begin" ${valid.length?'':'disabled'}>${blank?'Open challenge':'Start quiz'}</button>
+ <p class="muted">${!valid.length?'Choose a region with muscles.':'Three lives · 25 base points · +10% every five correct answers, up to +200%. Choices appear after 3 seconds.'}</p>
+ <button class="accent" id="begin" ${valid.length?'':'disabled'}>Start quiz</button>
  <img class="quiz-start-cat" src="${defaultCatIcon}" alt=""></div>`;
  $('begin').onclick=()=>{
   const types=k==='mixed'?[...$('mix').querySelectorAll(':checked')].map(i=>i.value):[k];
   const deck=shuffle(valid.filter(t=>types.some(m=>eligible(t,m))));
   if(!deck.length){$('notice').textContent='Choose at least one quiz with eligible structures.';return}
   $('notice').textContent='';
-  session={types,deck,n:0,correct:0,typed:$('format')?.value==='typed',rotate:$('rotate')?.checked,blank,history:read('sequence',[]),skipped:0};
+  session={types,deck,n:0,correct:0,typed:$('format')?.value==='typed',rotate:$('rotate')?.checked};
   quizStrikes=quizStreak=0;quizPointTenths=0n;resetEarthLives();updateQuizScore();
   $('quiz-strikes').setAttribute('aria-label','3 lives left');
-  $('quiz-scoreboard').hidden=blank;
-  if(blank)blankRound();else round();
+  $('quiz-scoreboard').hidden=false;
+  round();
  };
 }
 function stop(){
@@ -11175,7 +11179,7 @@ function init(){
  $('shortcuts').onclick=e=>{
   const s=e.target.dataset.quick;
   if(!s)return;
-  $('mode').value='blank';selectSystem(s);$('begin').click();$('card').scrollIntoView({block:'start'});
+  system=s;$('region').selectedIndex=0;$('search').value='';updatePool(null,true);$('card').scrollIntoView({block:'start'});
  };
  $('mode').onchange=render;$('region').onchange=()=>updatePool();
  $('search').oninput=()=>updatePool();

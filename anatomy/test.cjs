@@ -68,7 +68,14 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),path
   await p.waitForSelector('#again');assert.match(await p.innerText('#card'),/Game over/);
   await p.click('#study');
   assert(await p.evaluate(()=>document.querySelector('.topic-bar').nextElementSibling.id==='shortcuts'&&document.querySelector('#shortcuts img').naturalWidth>0));
-  await p.click('#shortcuts summary');await p.click('[data-quick=Skeletal]');await p.click('#sequence');
+  assert.equal(await p.locator('#mode option[value=blank]').count(),0);
+  await p.click('#shortcuts summary');
+  for(const system of ['Full body','Muscular','Cardiovascular','Nervous']){
+   await p.click('[data-quick="'+system+'"]');
+   assert(await p.evaluate(s=>session.blank&&session.deck.length>0&&session.deck.every(t=>belongs(t,s)),system));
+   await p.click('#leave');
+  }
+  await p.click('[data-quick=Skeletal]');await p.click('#sequence');
   let t=await p.innerText('#elapsed');await p.waitForTimeout(300);assert.equal(await p.innerText('#elapsed'),t);await p.click('#close');
   await p.fill('#answer',await p.evaluate(()=>session.deck[0].name));await p.click('#entry button');await p.click('#skip');
   await p.click('#reveal');await p.click('#skip');assert.match(await p.innerText('#card'),/2 \/ 206 identified/);
