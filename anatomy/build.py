@@ -19,11 +19,14 @@ def build():
  intro="""<p>336 structure profiles · 3D models, bones, muscles, organs and recall practice</p>
  <p><a style="color:white" href="anatomy.html" download>Download offline guide</a> · <a style="color:white" id="deck-link" href="downloads/Polymath Anatomy.apkg" download>Download Anki deck</a></p></header>"""
  board=take('<div class="quiz-layout">','<article id="card">')
+ mascot='data:image/png;base64,'+base64.b64encode((a/'quiz-mascot.png').read_bytes()).decode()
+ board=re.sub(r'(<img class="scoreboard-cat"[^>]*src=")[^"]+',lambda m:m[1]+mascot,board,count=1)
  footer_cat='data:image/gif;base64,'+base64.b64encode((a/'footer-cat.gif').read_bytes()).decode()
  quiz_cat='data:image/png;base64,'+base64.b64encode((a/'quiz-cat.png').read_bytes()).decode()
  content=read('page.html').replace('<!--GOLD_PAW-->',gold).replace('<!--QUIZ_CAT-->',quiz_cat).replace('<!--BOARD-->',board).replace('<!--CREDITS-->',html.escape(read('hra.txt')+'\n\n'+read('ATTRIBUTION.md')+'\n'+read('LICENSES.md')))
  shared=take('try{document.documentElement.dataset.theme','const continents=')+take('const earthBlastSprite=', 'function prepareQuizAttempt')+take('function formatPoints(', 'function closeQuizAttempt')+take('function speedPercent(', 'function startQuizCountdown')
  data=base64.b64encode((a/'geometry.bin').read_bytes()+(a/'adult-female.bin').read_bytes()).decode()
+ shared=re.sub(r"const correctCatIcon='[^']+';", "const correctCatIcon='"+footer_cat+"';", shared)
  js="""document.getElementById('polymath-topic').onchange=function(){
  if(this.value==='geography'){this.value='anatomy';location.href=location.protocol==='file:'?'Geography Study Guide.html':'index.html'}
 };
