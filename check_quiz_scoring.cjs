@@ -20,6 +20,8 @@ await p.evaluate(()=>{
   scoreQuizAnswer(true);
   if(quizPointTenths!==600n)throw Error('Timer and streak bonuses should multiply');
   quizAttemptScored=false;scoreQuizAnswer(false);
+  if(quizStreak!==0||quizPointTenths!==600n)throw Error('Wrong answer should only reset the streak');
+  quizPointTenths=0n;
 });
 for(const [ms,percent,phase] of [[999,200,'green'],[1000,100,'yellow'],[5999,100,'yellow'],[6000,90,'red'],[7000,80,'red'],[8000,70,'red'],[9000,60,'red'],[10000,50,'red'],[12000,50,'red']]){
   await question('JPN','flag');
@@ -34,9 +36,10 @@ for(const [ms,percent,phase] of [[999,200,'green'],[1000,100,'yellow'],[5999,100
   if(await timer.innerText()!==frozen)throw Error('Timer continued');
   await question('DEU','flag');
   await p.evaluate(()=>[...document.querySelectorAll('[data-quiz-option]')].find(e=>e.dataset.quizOption!==items[index].name).click());
-  await assertScore(0,0);
+  await assertScore(0,Math.round(25*percent/100));
 }
-for(const [i,iso] of ['JPN','FRA','CAN','BRA','IND'].entries()){await question(iso,'flag');await p.evaluate(()=>[...document.querySelectorAll('[data-quiz-option]')].find(e=>e.dataset.quizOption===items[index].name).click());await assertScore(i+1,25*(i+1))}await question('DEU','map');await p.evaluate(()=>[...document.querySelectorAll('[data-quiz-option]')].find(e=>e.dataset.quizOption!==items[index].name).click());await assertScore(0,0);
+await p.evaluate(()=>{quizPointTenths=0n;updateQuizScore()});
+for(const [i,iso] of ['JPN','FRA','CAN','BRA','IND'].entries()){await question(iso,'flag');await p.evaluate(()=>[...document.querySelectorAll('[data-quiz-option]')].find(e=>e.dataset.quizOption===items[index].name).click());await assertScore(i+1,25*(i+1))}await question('DEU','flag');await p.evaluate(()=>[...document.querySelectorAll('[data-quiz-option]')].find(e=>e.dataset.quizOption!==items[index].name).click());await assertScore(0,125);
 await question('ITA','flag','written');await p.locator('#quiz-written button').click();await assertScore(0,0);await p.locator('#quiz-response').fill('Italy');await p.locator('#quiz-written button').click();await p.locator('#quiz-written button').click();await assertScore(1,25);await p.locator('#quiz-format').selectOption('mcq');
 await assertScore(0,0);
 await p.locator('#start-quiz').click();
