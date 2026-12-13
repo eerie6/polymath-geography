@@ -2,9 +2,15 @@
 
 ## Contributions
 
-Rubaiyat Chowdhury conceived and directed Polymath. He chose the study topics, designed the user experience and quiz rules, supplied visual assets, reviewed interactive builds and identified issues through hands-on use. Examples include the separate anatomical layers, the free exploration mode and the requirement that a highlighted structure remain visible through the skin.
+I'm Rubaiyat Chowdhury, the creator and solo developer of Polymath. I chose the five subjects, designed the interface and quiz rules, supplied visual assets and tested the tool as I built it. In Anatomy, I wanted students to explore freely, switch individual layers on and off and see where a selected organ sits beneath the skin.
 
-OpenAI Codex assisted with programming, debugging, source discovery, data preparation, testing and documentation under his direction. Third-party creators produced the underlying geographic datasets and anatomical models. Their licenses and attribution requirements remain in force.
+OpenAI Codex assisted with programming, debugging, source discovery, data preparation, testing and documentation under my direction.
+
+**Geography.** I built the maps and country outlines with [Natural Earth](https://www.naturalearthdata.com/) data. I used [mledoze/countries](https://github.com/mledoze/countries) for country details and [Hampus Borgos's country-flags collection](https://github.com/hampusborgos/country-flags) for flags. My population and land area sources include the United Nations, the World Bank and FAO.
+
+**Anatomy.** I adapted models from Svitylo, Z-Anatomy and open-anatomy-3d. These draw on BodyParts3D from the Database Center for Life Science, the Human Reference Atlas and MakeHuman. I grouped, simplified and recolored the models for interactive study.
+
+I credit individual sources in the study profiles. My [Sources and licences](https://eerie6.github.io/polymath-geography/project/sources.html) page links to the original projects, model credits and licence terms.
 
 ## Geography
 
