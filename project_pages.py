@@ -32,6 +32,24 @@ TOPICS = {
     'philosophy-and-reasoning': 'Philosophy and Reasoning',
 }
 UPCOMING = list(TOPICS)[2:]
+MISSION = 'Polymath is a free, interactive educational platform designed to cultivate well-rounded individuals through interdisciplinary learning, active recall, scientific literacy and critical reasoning.'
+MOTTO = 'Learn broadly. Think critically. Connect everything.'
+PILLARS = {
+    'geography': 'Understand the world.',
+    'anatomy': 'Understand yourself.',
+    'astronomy': 'Understand the universe.',
+    'history': 'Understand civilization.',
+    'philosophy-and-reasoning': 'Understand how to think.',
+}
+
+
+def pillars():
+    items = []
+    for slug, label in TOPICS.items():
+        path = 'index' if slug == 'geography' else slug
+        status = ' <small>(Work in progress)</small>' if slug in UPCOMING else ''
+        items.append(f'<li><a href="../{path}.html">{label}</a> — {PILLARS[slug]}{status}</li>')
+    return '<ul>'+''.join(items)+'</ul>'
 
 
 def upcoming_options(current=None):
@@ -63,7 +81,9 @@ footer nav{{margin:0}}
 {upcoming_options(slug)}</select></label></div>
 <main><div class="symbol" aria-hidden="true">{icons[slug]}</div>
 <p class="status">Work in progress</p><h1>{title}</h1>
-<p>This topic is in development. You can study Geography and Anatomy now.</p>
+<p><strong>{PILLARS[slug]}</strong></p>
+<p>{MISSION}</p><p><em>{MOTTO}</em></p>
+<p>You can study Geography and Anatomy now.</p>
 <a class="download" href="index.html">Open Geography</a> <a class="download" href="anatomy.html">Open Anatomy</a></main>
 <footer><div class="wrap">{nav()}</div></footer>
 <script>
@@ -92,12 +112,15 @@ def add_links(page):
  }
 """,1)
     style = """<style>
+header .mission{font:15px/1.55 Literata,Georgia,serif;margin-top:16px;max-width:92ch}
+header .mission strong{display:block;margin-bottom:4px}
 header .project-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px 18px;
 font:14px/1.5 Literata,Georgia,serif;margin-top:13px;padding-top:10px;border-top:1px solid #7778}
 header .project-links a{color:inherit;text-decoration:underline;text-underline-offset:4px;padding:5px 0}
 header .project-links a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 </style>"""
-    return page.replace('</head>', style+'</head>', 1).replace('</header>',nav()+'</header>',1)
+    intro = f'<div class="mission"><strong>{MOTTO}</strong>{MISSION}</div>'
+    return page.replace('</head>', style+'</head>', 1).replace('</header>',intro+nav()+'</header>',1)
 
 
 def inline(text):
@@ -148,7 +171,13 @@ def build():
     methods = read('METHODOLOGY.md')
     privacy = read('docs/endorse/privacy.html').split('</h1>',1)[1].split('<p><a href="../index.html">',1)[0]
     pages = {
-        'about': """<p>Polymath is a free study tool created by Rubaiyat Chowdhury. It lets you practice identifying places and anatomical structures, then check your answers against a visual reference.</p>
+        'about': f"""<p>{MISSION}</p>
+<blockquote>{MOTTO}</blockquote>
+<h2>The five pillars</h2>
+{pillars()}
+<h2>Connecting the subjects</h2>
+<p>How did sailors find their way before satellite navigation? Geography helps explain the routes, astronomy explains how stars guided navigation, and history shows how those techniques developed. Anatomy helps explain how the eyes adapt to darkness. Reasoning helps us judge how much confidence to place in a single observation.</p>
+<p>The long-term goal is to connect these subjects through interdisciplinary quizzes and a combined Polymath Gauntlet.</p>
 <h2>Two ways to explore</h2>
 <p>In <a href="../index.html">Geography</a>, try recognizing a country from its outline, flag or writing sample. Open the profile to check the map, compare nearby countries and follow the sources.</p>
 <p>In <a href="../anatomy.html">Anatomy</a>, rotate the model, switch between layers and isolate a structure. Free Explore lets you inspect the model without a quiz or a fixed selection.</p>"""

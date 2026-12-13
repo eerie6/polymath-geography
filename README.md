@@ -2,7 +2,11 @@
 
 **Rubaiyat Chowdhury · Creator, designer and project lead**
 
-Polymath is an open-source educational software project for practicing geographic and anatomical identification. Both tools pair interactive visual references with recall exercises and run without student accounts.
+Polymath is a free, interactive educational platform designed to cultivate well-rounded individuals through interdisciplinary learning, active recall, scientific literacy and critical reasoning.
+
+**Learn broadly. Think critically. Connect everything.**
+
+Geography and Anatomy are available now. Astronomy, History, and Philosophy and Reasoning are in development.
 
 [Geography](https://eerie6.github.io/polymath-geography/) · [Anatomy](https://eerie6.github.io/polymath-geography/anatomy.html) · [Methods and contributions](METHODOLOGY.md) · [Validation report](VALIDATION.md) · [Citation](CITATION.cff)
 
