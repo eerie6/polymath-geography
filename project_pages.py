@@ -202,9 +202,12 @@ def build():
 <h2>Connecting the subjects</h2>
 <p>How did sailors find their way before satellite navigation? Geography helps explain the routes, astronomy explains how stars guided navigation, and history shows how those techniques developed. Anatomy helps explain how the eyes adapt to darkness. Reasoning helps us judge how much confidence to place in a single observation.</p>
 <p>The long-term goal is to connect these subjects through interdisciplinary quizzes and a combined Polymath Gauntlet.</p>
-<h2>Two ways to explore</h2>
-<p>In <a href="../index.html">Geography</a>, try recognizing a country from its outline, flag or writing sample. Open the profile to check the map, compare nearby countries and follow the sources.</p>
-<p>In <a href="../anatomy.html">Anatomy</a>, rotate the model, switch between layers and isolate a structure. Free Explore lets you inspect the model without a quiz or a fixed selection.</p>"""
+<h2>Five ways to explore</h2>
+<ul>
+<li><a href="../index.html">Geography</a> — Explore countries, maps, languages and cultures.</li>
+<li><a href="../anatomy.html">Anatomy</a> — Explore the human body through interactive 3D models.</li>
+{''.join(f'<li><a href="../{slug}.html">{TOPICS[slug]}</a> — <em class="topic-status">Work in progress</em></li>' for slug in UPCOMING)}
+</ul>"""
         + '<p>Read the <a href="validation.html">validation report</a> for the checks performed and their limits.</p>',
         'methodology': article(methods)+'<a class="download" href="METHODOLOGY.md" download>Download methodology (Markdown)</a>',
         'validation': article(read('VALIDATION.md'))+'<a class="download" href="VALIDATION.md" download>Download report (Markdown)</a>',
