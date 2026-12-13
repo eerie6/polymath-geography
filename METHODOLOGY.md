@@ -6,10 +6,6 @@ Polymath was conceived and directed by one person (me). I chose the study topics
 
 **I am constantly working to improve Polymath, so your feedback is greatly appreciated.**
 
-**Geography.** I built the maps and country outlines with [Natural Earth](https://www.naturalearthdata.com/) data. I used [mledoze/countries](https://github.com/mledoze/countries) for country details and [Hampus Borgos's country-flags collection](https://github.com/hampusborgos/country-flags) for flags. My population and land area sources include the United Nations, the World Bank and FAO.
-
-**Anatomy.** I adapted models from Svitylo, Z-Anatomy and open-anatomy-3d. These draw on BodyParts3D from the Database Center for Life Science, the Human Reference Atlas and MakeHuman. I grouped, simplified and recolored the models for interactive study.
-
 I credit individual sources in the study profiles. My [Sources and licences](https://eerie6.github.io/polymath-geography/project/sources.html) page links to the original projects, model credits and licence terms.
 
 OpenAI Codex assisted with programming, debugging, source discovery, data preparation, testing and documentation under my direction.
