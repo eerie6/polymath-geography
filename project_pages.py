@@ -26,7 +26,71 @@ def nav(current=None):
     return '<nav aria-label="Project information" class="project-links">' + ' '.join(links) + '</nav>'
 
 
+TOPICS = {
+    'geography': 'Geography', 'anatomy': 'Anatomy',
+    'astronomy': 'Astronomy', 'history': 'History',
+    'philosophy-and-reasoning': 'Philosophy and Reasoning',
+}
+UPCOMING = list(TOPICS)[2:]
+
+
+def upcoming_options(current=None):
+    return ''.join(f'<option value="{slug}"{" selected" if current == slug else ""}>Polymath {TOPICS[slug]}{" " if current == slug else " · Work in progress"}</option>' for slug in UPCOMING)
+
+
+def build_topics():
+    icons = {'astronomy': '✧', 'history': '⌛︎', 'philosophy-and-reasoning': '∴'}
+    for slug in UPCOMING:
+        title = 'Polymath ' + TOPICS[slug]
+        page = f"""<!doctype html>
+<html lang="en" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title} · Work in progress</title>
+<link rel="stylesheet" href="project/style.css"><script src="project/theme.js"></script>
+<style>
+main{{text-align:center;padding:clamp(18px,6vw,72px) 0}}
+select{{font:inherit;max-width:100%;color:inherit;background:var(--panel);border:1px solid var(--rule);padding:10px;border-radius:7px}}
+label{{display:flex;flex-direction:column;max-width:100%;gap:6px;font-size:15px;min-width:0}}
+.symbol{{font:72px Georgia,serif;color:var(--accent)}}
+.status{{color:var(--accent);letter-spacing:.12em;font-size:14px;text-transform:uppercase;margin:12px 0}}
+footer nav{{margin:0}}
+</style></head>
+<body><header><div class="wrap"><div class="brand">{title} by eerie6</div>
+<small>made by Rubaiyat Chowdhury</small></div></header>
+<div class="wrap top"><button type="button" id="theme">Light mode</button>
+<label>Polymath topic<select id="polymath-topic">
+<option value="geography">Polymath Geography</option><option value="anatomy">Polymath Anatomy</option>
+{upcoming_options(slug)}</select></label></div>
+<main><div class="symbol" aria-hidden="true">{icons[slug]}</div>
+<p class="status">Work in progress</p><h1>{title}</h1>
+<p>This topic is in development. You can study Geography and Anatomy now.</p>
+<a class="download" href="index.html">Open Geography</a> <a class="download" href="anatomy.html">Open Anatomy</a></main>
+<footer><div class="wrap">{nav()}</div></footer>
+<script>
+document.getElementById('polymath-topic').onchange=function(){{
+ const next=this.value;
+ this.value='{slug}';
+ location.href=next==='geography'?'index.html':next+'.html';
+}};
+</script></body></html>
+"""
+        (OUT.parent/(slug+'.html')).write_text(page,encoding='utf8',newline='\n')
+
+
 def add_links(page):
+    marker = 'id="polymath-topic"'
+    end = page.index('</select>',page.index(marker))
+    page = page[:end]+upcoming_options()+page[end:]
+    handler = "document.getElementById('polymath-topic').onchange=function(){"
+    assert handler in page
+    page = page.replace(handler,handler+"""
+ if(this.selectedIndex>=2){
+  const next=this.value;
+  this.value=this.querySelector('option[selected]').value;
+  location.href=next+'.html';
+  return;
+ }
+""",1)
     style = """<style>
 header .project-links{display:flex;align-items:center;flex-wrap:wrap;gap:4px 18px;
 font:14px/1.5 Literata,Georgia,serif;margin-top:13px;padding-top:10px;border-top:1px solid #7778}
@@ -74,6 +138,7 @@ def article(text):
 
 def build():
     OUT.mkdir(exist_ok=True)
+    build_topics()
     template = read('study-guide-template.html')
     fonts = re.findall(r'@font-face\{[^}]+\}', template)
     assert any('Literata' in f for f in fonts)

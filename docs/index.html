@@ -267,8 +267,15 @@ if (location.protocol === 'https:' || ['localhost','127.0.0.1'].includes(locatio
 <div class="topic-picker"><select id="polymath-topic" aria-labelledby="topic-label">
 <option value="geography" selected>Polymath Geography</option>
 <option value="anatomy">Polymath Anatomy</option>
-</select><span id="topic-label">Polymath topic</span></div></div><script>
+<option value="astronomy">Polymath Astronomy · Work in progress</option><option value="history">Polymath History · Work in progress</option><option value="philosophy-and-reasoning">Polymath Philosophy and Reasoning · Work in progress</option></select><span id="topic-label">Polymath topic</span></div></div><script>
 document.getElementById('polymath-topic').onchange=function(){
+ if(this.selectedIndex>=2){
+  const next=this.value;
+  this.value=this.querySelector('option[selected]').value;
+  location.href=next+'.html';
+  return;
+ }
+
  if(this.value==='anatomy'){
   this.value='geography';
   location.href=location.protocol!=='file:'&&location.pathname.includes('/downloads/')?'../anatomy.html':'anatomy.html';
