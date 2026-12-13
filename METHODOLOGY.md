@@ -2,7 +2,9 @@
 
 ## Contributions
 
-I'm Rubaiyat Chowdhury, the creator and solo developer of Polymath. I chose the five subjects, designed the interface and quiz rules, supplied visual assets and tested the tool as I built it. In Anatomy, I wanted students to explore freely, switch individual layers on and off and see where a selected organ sits beneath the skin.
+Polymath was conceived and directed by one person (me). I chose the study topics, designed the user experience and quiz rules, supplied visual assets, reviewed interactive builds and identified issues through hands-on use.
+
+I am constantly working to improve Polymath, so your feedback is greatly appreciated.
 
 OpenAI Codex assisted with programming, debugging, source discovery, data preparation, testing and documentation under my direction.
 
