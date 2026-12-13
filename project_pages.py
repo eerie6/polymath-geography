@@ -172,7 +172,6 @@ def build():
     privacy = read('docs/endorse/privacy.html').split('</h1>',1)[1].split('<p><a href="../index.html">',1)[0]
     pages = {
         'about': f"""<p>{MISSION}</p>
-<blockquote>{MOTTO}</blockquote>
 <h2>The five pillars</h2>
 {pillars()}
 <h2>Connecting the subjects</h2>
