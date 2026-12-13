@@ -197,7 +197,6 @@ def build():
 <h2>Two ways to explore</h2>
 <p>In <a href="../index.html">Geography</a>, try recognizing a country from its outline, flag or writing sample. Open the profile to check the map, compare nearby countries and follow the sources.</p>
 <p>In <a href="../anatomy.html">Anatomy</a>, rotate the model, switch between layers and isolate a structure. Free Explore lets you inspect the model without a quiz or a fixed selection.</p>"""
-        + article(methods.split('## Geography',1)[0])
         + '<p>Read the <a href="validation.html">validation report</a> for the checks performed and their limits.</p>',
         'methodology': article(methods)+'<a class="download" href="METHODOLOGY.md" download>Download methodology (Markdown)</a>',
         'validation': article(read('VALIDATION.md'))+'<a class="download" href="VALIDATION.md" download>Download report (Markdown)</a>',
@@ -221,7 +220,7 @@ def build():
 <h2>Artwork, typography and software</h2>
 <p>I used <a href="https://www.pixellab.ai/">PixelLab</a> for pixel art and animations. The typeface is <a href="https://github.com/googlefonts/literata">Literata</a>, © 2017 The Literata Project Authors, under the <a href="https://openfontlicense.org/">SIL Open Font License 1.1</a>.</p>
 <p>I thank the contributors to Python, Node.js, NumPy, Pillow, Matplotlib, Shapely, meshoptimizer, pyfqmr, genanki and Playwright for the tools I used to build and test Polymath. I host the project on GitHub Pages.</p>
-<p>OpenAI Codex assisted with programming, debugging, source discovery, data preparation, testing and documentation under my direction. See <a href="about.html">Contributions</a> for my role.</p>""",
+<p>OpenAI Codex assisted with programming, debugging, source discovery, data preparation, testing and documentation under my direction. See <a href="methodology.html">Contributions</a> for my role.</p>""",
         'cite': f"""<p>Use this citation for the software. Add the release or Git commit you used if you know it.</p>
 <blockquote>Chowdhury, R. (n.d.). Polymath Geography and Anatomy [Computer software]. GitHub. {REPO}</blockquote>
 <button type="button" id="copy">Copy citation</button> <span role="status" id="result"></span>
