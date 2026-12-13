@@ -4,15 +4,15 @@
 
 Polymath was conceived and directed by one person (me). I chose the study topics, designed the user experience and quiz rules, supplied visual assets, reviewed interactive builds and identified issues through hands-on use.
 
-I am constantly working to improve Polymath, so your feedback is greatly appreciated.
-
-OpenAI Codex assisted with programming, debugging, source discovery, data preparation, testing and documentation under my direction.
+**I am constantly working to improve Polymath, so your feedback is greatly appreciated.**
 
 **Geography.** I built the maps and country outlines with [Natural Earth](https://www.naturalearthdata.com/) data. I used [mledoze/countries](https://github.com/mledoze/countries) for country details and [Hampus Borgos's country-flags collection](https://github.com/hampusborgos/country-flags) for flags. My population and land area sources include the United Nations, the World Bank and FAO.
 
 **Anatomy.** I adapted models from Svitylo, Z-Anatomy and open-anatomy-3d. These draw on BodyParts3D from the Database Center for Life Science, the Human Reference Atlas and MakeHuman. I grouped, simplified and recolored the models for interactive study.
 
 I credit individual sources in the study profiles. My [Sources and licences](https://eerie6.github.io/polymath-geography/project/sources.html) page links to the original projects, model credits and licence terms.
+
+OpenAI Codex assisted with programming, debugging, source discovery, data preparation, testing and documentation under my direction.
 
 ## Geography
 
@@ -29,6 +29,18 @@ The profile sources distinguish land area from total area. Population data may u
 The [renderer](anatomy/renderer.js) projects triangles onto a two-dimensional canvas. The viewer uses the visible triangle identifier to resolve taps. A selected structure can be drawn over the surface to show location. This overlay does not depict tissue depth. Nearby structures are ranked by distances between bounding-box centers, which cannot establish contact or functional relationships.
 
 The female reference uses [open-anatomy-3d](https://github.com/MervinR07/open-anatomy-3d). In response to visible fitting artifacts, the project adjusted the outer thighs, gluteal region and upper back using the model surface as a guide. These changes are illustrative. They have no independent anatomical validation. The viewer is unsuitable for clinical or forensic measurements. See [model credits](anatomy/ATTRIBUTION.md), [licensing notes](anatomy/LICENSES.md) and the in-app sources.
+
+## Astronomy
+
+*Work in progress*
+
+## History
+
+*Work in progress*
+
+## Philosophy and Reasoning
+
+*Work in progress*
 
 ## Evidence and interpretation
 

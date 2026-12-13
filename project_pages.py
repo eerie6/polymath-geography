@@ -69,6 +69,10 @@ def pillars():
     return '<ul>'+''.join(items)+'</ul>'
 
 
+def upcoming_links():
+    return ' '.join(f'<a href="../{slug}.html">{TOPICS[slug]}</a>' for slug in UPCOMING)
+
+
 def upcoming_options(current=None):
     return ''.join(f'<option value="{slug}"{" selected" if current == slug else ""}>Polymath {TOPICS[slug]}{" " if current == slug else " · Work in progress"}</option>' for slug in UPCOMING)
 
@@ -159,6 +163,10 @@ def article(text):
             result.append('<h2>'+inline(block[3:])+'</h2>')
         elif block.startswith('# '):
             continue
+        elif block == '*Work in progress*':
+            result.append('<p class="topic-status"><em>Work in progress</em></p>')
+        elif block.startswith('**') and block.endswith('**'):
+            result.append('<p class="feedback">'+inline(block)+'</p>')
         elif block.startswith('|'):
             rows = block.splitlines()
             result.append('<table>')
@@ -217,6 +225,9 @@ def build():
 <p><strong>Additional Svitylo credits.</strong> The atlas credits Anderson M. Winkler’s <a href="https://brainder.org/research/brain-for-blender/">Brain for Blender</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), Destrieux and colleagues and FreeSurfer. It credits D. M. Sieber, S. A. W. Andersen, M. S. Sørensen and P. T. Mikkelsen for <a href="https://doi.org/10.5281/zenodo.4362584">OpenEar Delta</a> (CC BY 4.0). Cranial nerves may incorporate the University of Dundee CAHID’s <em>Cranial Nerves and Foramina</em> (CC BY 4.0).</p>
 <p><strong>Terminology and reading.</strong> I used Z-Anatomy’s structure names, <a href="https://fipat.library.dal.ca/">FIPAT’s Terminologia Anatomica</a> and <a href="https://openstax.org/details/books/anatomy-and-physiology-2e">OpenStax Anatomy and Physiology 2e</a> as references. I did not reproduce OpenStax illustrations.</p>
 <p>See <a href="../anatomy.html">Anatomy</a>, the <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/ATTRIBUTION.md">original model credits and modifications</a>, <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/sources.json">versioned files</a> and <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/LICENSES.md">licence inventory</a>. Some upstream licence reviews remain pending.</p>
+<h2>Topics in development</h2>
+<p class="topic-status"><em>Work in progress</em></p>
+<nav aria-label="Topics in development">""" + upcoming_links() + """</nav>
 <h2>Artwork, typography and software</h2>
 <p>I used <a href="https://www.pixellab.ai/">PixelLab</a> for pixel art and animations. The typeface is <a href="https://github.com/googlefonts/literata">Literata</a>, © 2017 The Literata Project Authors, under the <a href="https://openfontlicense.org/">SIL Open Font License 1.1</a>.</p>
 <p>I thank the contributors to Python, Node.js, NumPy, Pillow, Matplotlib, Shapely, meshoptimizer, pyfqmr, genanki and Playwright for the tools I used to build and test Polymath. I host the project on GitHub Pages.</p>
@@ -238,8 +249,9 @@ def build():
 <body><header><div class="wrap"><div class="top"><span class="brand">Polymath by eerie6</span>
 <button type="button" id="theme">Light mode</button></div>{nav(slug)}</div></header>
 <main><h1>{escape(title)}</h1>{pages[slug]}</main>
-<footer><div class="wrap">Return to <a href="../index.html">Geography</a>
-<a href="../anatomy.html">Anatomy</a></div></footer></body></html>
+<footer><div class="wrap"><nav aria-label="Available topics">Study now <a href="../index.html">Geography</a>
+<a href="../anatomy.html">Anatomy</a></nav>
+<nav aria-label="Upcoming topics"><em>Work in progress</em> {upcoming_links()}</nav></div></footer></body></html>
 """
         (OUT/(slug+'.html')).write_text(page,encoding='utf8',newline='\n')
 
