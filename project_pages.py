@@ -2,6 +2,7 @@
 from html import escape
 from pathlib import Path
 import re
+import json
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'docs/project'
@@ -14,6 +15,22 @@ PAGES = {
 
 def read(path):
     return (ROOT / path).read_text(encoding='utf-8-sig')
+
+
+def country_credits():
+    countries = json.loads(read('Geography Study Kit/countries.json'))
+    sections = []
+    for row in sorted(countries, key=lambda item: item['name']):
+        refs = list(row['sources'])
+        refs.extend(('Language sample · ' + g['label'], g['source'])
+                    for g in row['language_guides'] if g.get('source'))
+        links = []
+        for label, url in refs:
+            if not url.startswith('https://'):
+                raise ValueError(url)
+            links.append(f'<li><a href="{escape(url)}">{escape(label)}</a></li>')
+        sections.append(f'<details><summary>{escape(row["name"])}</summary><ul>{"".join(links)}</ul></details>')
+    return f'<details><summary>Browse references by country ({len(sections)})</summary>{"".join(sections)}</details>'
 
 
 def nav(current=None):
@@ -185,14 +202,26 @@ def build():
         'methodology': article(methods)+'<a class="download" href="METHODOLOGY.md" download>Download methodology (Markdown)</a>',
         'validation': article(read('VALIDATION.md'))+'<a class="download" href="VALIDATION.md" download>Download report (Markdown)</a>',
         'privacy': privacy,
-        'sources': """<p>Each country or structure profile links to its references. These are the main sources used across the project. Each source retains its own terms.</p>
+        'sources': """<p>I built Polymath with the help of work shared by researchers, artists, translators and open-source contributors. I’m grateful to everyone who made these resources available. Each work retains its own terms.</p>
 <h2>Maps and country data</h2>
 <p>Map geometry uses <a href="https://www.naturalearthdata.com/">Natural Earth</a> public-domain data. Country metadata comes from <a href="https://github.com/mledoze/countries">mledoze/countries</a> under the <a href="../ODbL-LICENSE.txt">Open Database Licence</a>. Country borders are generalized for study.</p>
-<p>Check each profile for its flag source, language sample attribution, population date and area definition. The <a href="../START%20HERE.txt">Geography guide notes</a> provide additional context.</p>
+<p>I used <a href="https://www.geoboundaries.org/api/current/gbOpen/VAT/ADM0/">geoBoundaries and Wikimedia Commons</a> for the Vatican City outline, and the International Hydrographic Organization’s <a href="https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf">Limits of Oceans and Seas</a> for selected seas. I filtered <a href="https://download.geonames.org/export/dump/">GeoNames</a> city data to the mapped boundaries and ranked cities by reported population (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p>
+<p><strong>Flags.</strong> I used <a href="https://github.com/hampusborgos/country-flags">Hampus Borgos’s country-flags collection</a>, which draws heavily on Wikimedia Commons contributors. Lexicon created the <a href="https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg">vector used for Afghanistan</a>.</p>
+<p><strong>Country profiles.</strong> I drew on the UN’s World Population Prospects and country records, Taiwan’s Department of Household Registration, the Kosovo Agency of Statistics, World Bank and FAO land data, the SIX ISO 4217 currency register, national authorities and central banks. Other references include historical editions of the CIA World Factbook, including MIT’s archive, NOAA, UNESCO’s World Heritage Centre, Encyclopaedia Britannica and Wikipedia contributors.</p>
+<p><strong>Languages.</strong> I used titles from translations of the Universal Declaration of Human Rights collected by the <a href="https://github.com/unicode-org/udhr">Unicode Consortium and its contributors</a>. I thank the translators of each edition. For writing systems I consulted the <a href="https://www.unicode.org/versions/Unicode17.0.0/UnicodeStandard-17.0.pdf">Unicode Standard 17.0</a>. Additional references include Simon Ager’s <a href="https://www.omniglot.com/writing/thaana.htm">Omniglot</a> and the <a href="https://www.nzsl.nz/">New Zealand Sign Language Dictionary</a>.</p>
+<p>See the <a href="../START%20HERE.txt">Geography guide notes</a> and the <a href="https://github.com/eerie6/polymath-geography/blob/main/Geography%20Study%20Kit/countries.json">adapted country database</a> (ODbL 1.0).</p>
+""" + country_credits() + """
 <h2>Anatomical models</h2>
 <p>The core model uses <a href="https://github.com/authorOd/3d-anatomy-atlas">Svitylo</a> and <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy">Z-Anatomy</a>, based on BodyParts3D, © The Database Center for Life Science. Adapted Z-Anatomy data uses <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
-<p>The adult female teaching model uses <a href="https://github.com/MervinR07/open-anatomy-3d">open-anatomy-3d</a>, with BodyParts3D and <a href="https://humanatlas.io/3d-reference-library">Human Reference Atlas</a> data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and a MakeHuman surface under CC0. Polymath grouped, simplified and recolored meshes and adjusted selected contours. See the <a href="methodology.html">methodology</a> for details.</p>
-<p>For item-level credits see the sources section of <a href="../anatomy.html">Anatomy</a>, the <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/ATTRIBUTION.md">model attribution</a> and the <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/LICENSES.md">licence inventory</a>. Some licence reviews remain pending.</p>""",
+<p>The adult female teaching model uses <a href="https://github.com/MervinR07/open-anatomy-3d">open-anatomy-3d</a>, with BodyParts3D and <a href="https://humanatlas.io/3d-reference-library">Human Reference Atlas</a> data under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and a MakeHuman surface under CC0. I grouped, simplified and recolored meshes and adjusted selected contours. See the <a href="methodology.html">methodology</a> for details.</p>
+<p><strong>Reference organs.</strong> I used work from the HuBMAP Human Reference Atlas and the National Library of Medicine’s Visible Human Project. Kristen Browne and Heidi Schlehlein created the reference organs listed in the <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/hra.txt">organ credits and DOIs</a>. Svitylo also credits them for the kidneys and ureters.</p>
+<p><strong>Additional Svitylo credits.</strong> The atlas credits Anderson M. Winkler’s <a href="https://brainder.org/research/brain-for-blender/">Brain for Blender</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), Destrieux and colleagues and FreeSurfer. It credits D. M. Sieber, S. A. W. Andersen, M. S. Sørensen and P. T. Mikkelsen for <a href="https://doi.org/10.5281/zenodo.4362584">OpenEar Delta</a> (CC BY 4.0). Cranial nerves may incorporate the University of Dundee CAHID’s <em>Cranial Nerves and Foramina</em> (CC BY 4.0).</p>
+<p><strong>Terminology and reading.</strong> I used Z-Anatomy’s structure names, <a href="https://fipat.library.dal.ca/">FIPAT’s Terminologia Anatomica</a> and <a href="https://openstax.org/details/books/anatomy-and-physiology-2e">OpenStax Anatomy and Physiology 2e</a> as references. I did not reproduce OpenStax illustrations.</p>
+<p>See <a href="../anatomy.html">Anatomy</a>, the <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/ATTRIBUTION.md">original model credits and modifications</a>, <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/sources.json">versioned files</a> and <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/LICENSES.md">licence inventory</a>. Some upstream licence reviews remain pending.</p>
+<h2>Artwork, typography and software</h2>
+<p>I used <a href="https://www.pixellab.ai/">PixelLab</a> for pixel art and animations. The typeface is <a href="https://github.com/googlefonts/literata">Literata</a>, © 2017 The Literata Project Authors, under the <a href="https://openfontlicense.org/">SIL Open Font License 1.1</a>.</p>
+<p>I thank the contributors to Python, Node.js, NumPy, Pillow, Matplotlib, Shapely, meshoptimizer, pyfqmr, genanki and Playwright for the tools I used to build and test Polymath. I host the project on GitHub Pages.</p>
+<p>OpenAI Codex assisted with programming, debugging, source discovery, data preparation, testing and documentation under my direction. See <a href="about.html">Contributions</a> for my role.</p>""",
         'cite': f"""<p>Use this citation for the software. Add the release or Git commit you used if you know it.</p>
 <blockquote>Chowdhury, R. (n.d.). Polymath Geography and Anatomy [Computer software]. GitHub. {REPO}</blockquote>
 <button type="button" id="copy">Copy citation</button> <span role="status" id="result"></span>
