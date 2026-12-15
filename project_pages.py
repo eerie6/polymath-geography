@@ -182,6 +182,7 @@ document.getElementById('polymath-topic').onchange=function(){{
 </script></body></html>
 """
         if slug == 'systems':
+            page = page.replace('</style>', ':root{--accent:#55a6ff}:root[data-theme=light]{--accent:#075db8}</style>')
             page = page.replace('<p>'+MISSION+'</p><p><em>'+MOTTO+'</em></p>', SYSTEMS_PREVIEW)
         if slug == 'philosophy-and-reasoning':
             page = page.replace('</head>', LEARNING_ASSETS+'</head>')

@@ -105,7 +105,7 @@
       const members=points.filter(t=>t.group===sub);
       const n=members.filter(t=>facts[t.id]).length;
       return '<a class="'+sub+'" href="'+routes[sub]+'">'+title+' <strong>'+n+'/'+members.length+'</strong></a>';
-    }).join('');
+    }).join('')+'<a class="systems" href="../systems.html" title="Systems and Economics · Work in progress">Systems <strong>WIP</strong></a>';
     const next=suggestion();
     $('suggest').hidden=!!selected||!next;
     if(next)$('suggest').querySelector('strong').textContent=name(next);

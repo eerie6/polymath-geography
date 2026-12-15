@@ -140,7 +140,7 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:4px
 @media(max-width:365px){header .brand svg{display:none}header .end{gap:3px}header .brand{font-size:15px}.meter{display:none}#counts{gap:2px 8px}#counts a,#saving{font-size:10px}}
 @media(max-height:540px){#controls{display:flex}#controls button+button{border:none}#title{display:none}#inspect{height:50%}}
 @media(max-height:540px) and (min-width:761px){#inspect{height:auto}}
-.geo{--tone:#46e3bd}.body{--tone:#ff9775}.mind{--tone:#b6a1ff}.link{--tone:#ffffff}
+.geo{--tone:#48e879}.body{--tone:#ff5252}.mind{--tone:#ffdc38}.link{--tone:#ffffff}
 #labels .node{padding:5px 10px;gap:6px}
 #branches .entry,#items .entry{background:transparent}
 #branches .entry:hover,#items .entry:hover,#items .highlight{background:#203642}
@@ -167,3 +167,9 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:4px
 #labels .hub.link:is(:hover,:focus-visible,[aria-pressed=true]){border-color:white;box-shadow:0 0 5px #fffd,0 0 20px #ffffff69}
 #tree-reading{border-left:2px solid #fffc;padding-left:14px;margin-block:14px}
 @media(max-width:760px){#labels .hub.link{width:58px;height:58px}}
+
+.systems{--tone:#55a6ff}
+#counts .systems{color:var(--tone);order:1}
+#counts .link{order:2}
+@media(max-width:1050px){#counts{flex-wrap:wrap;gap:4px 12px}#saving{flex-shrink:0}}
+@media(max-width:760px){#counts .link{grid-column:1/-1}}
