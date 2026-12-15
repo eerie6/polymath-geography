@@ -6,7 +6,7 @@ Polymath is a free, interactive educational platform designed to cultivate well-
 
 **Learn broadly. Think critically. Connect everything.**
 
-Geography, Anatomy and the Philosophy and Reasoning mental models library are available now. Astronomy and History are in development.
+Geography, Anatomy and the Philosophy and Reasoning mental models library are available now. [Systems](docs/systems.html) and History are in development. Systems will cover economics and systems thinking, starting with a planned case study of food access during the Bengal famine of 1943.
 
 The [knowledge tree](docs/connections/tree.html) connects the three subjects in one searchable network. Open a topic, read its profile or a short text in the relevant subject, and mark it studied. Save & transfer offers optional device storage and a portable JSON file. Personal cloud backups use the student's own synced folder and require a manual export and import.
 

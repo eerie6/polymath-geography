@@ -26,9 +26,11 @@ The [renderer](anatomy/renderer.js) projects triangles onto a two-dimensional ca
 
 The female reference uses [open-anatomy-3d](https://github.com/MervinR07/open-anatomy-3d). In response to visible fitting artifacts, the project adjusted the outer thighs, gluteal region and upper back using the model surface as a guide. These changes are illustrative. They have no independent anatomical validation. The viewer is unsuitable for clinical or forensic measurements. See [model credits](anatomy/ATTRIBUTION.md), [licensing notes](anatomy/LICENSES.md) and the in-app sources.
 
-## Astronomy
+## Systems
 
 *Work in progress*
+
+Systems will cover economics, institutions and feedback loops. A planned case study asks how British colonial policies, trade disruptions, prices and wages shaped access to food during the Bengal famine of 1943. It will distinguish documented events from hypotheses about long-term health.
 
 ## History
 

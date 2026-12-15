@@ -45,17 +45,17 @@ def nav(current=None):
 
 TOPICS = {
     'geography': 'Geography', 'anatomy': 'Anatomy',
-    'astronomy': 'Astronomy', 'history': 'History',
+    'systems': 'Systems', 'history': 'History',
     'philosophy-and-reasoning': 'Philosophy and Reasoning',
 }
 EXTRA_TOPICS = list(TOPICS)[2:]
-UPCOMING = ('astronomy', 'history')
+UPCOMING = ('systems', 'history')
 MISSION = 'Polymath is a free, interactive educational platform designed to cultivate well-rounded individuals through interdisciplinary learning, active recall, scientific literacy and critical reasoning.'
 MOTTO = 'Learn broadly. Think critically. Connect everything.'
 PILLARS = {
     'geography': 'Understand the world.',
     'anatomy': 'Understand yourself.',
-    'astronomy': 'Understand the universe.',
+    'systems': 'Understand how economies and institutions shape everyday life.',
     'history': 'Understand civilization.',
     'philosophy-and-reasoning': 'Understand how to think.',
 }
@@ -134,8 +134,18 @@ def mental_models():
     return read('philosophy/library.html').replace('/* MODELS */', data)
 
 
+SYSTEMS_PREVIEW = """<p>Explore economics and systems thinking through the decisions people make, the resources they depend on and the feedback loops that connect them.</p>
+<section style="max-width:42rem;margin:2rem auto;text-align:left">
+<h2>Planned case study</h2>
+<h3>The Bengal famine of 1943</h3>
+<p>How much rice could a day’s wages buy? Follow the links between British colonial policy, wartime disruptions, grain prices and access to food in Bengal.</p>
+<p>What evidence would we need to connect famine exposure to later health? We’ll examine how researchers distinguish early nutrition, living conditions and inherited traits. The claim that this famine genetically changed how South Asians store fat remains unproven.</p>
+<p>Further reading · <a href="https://academic.oup.com/edited-volume/63143/chapter-abstract/568211264">Famine, Empire, and War</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6642207/">Research on the origins of lean mass differences in South Asia</a></p>
+</section>"""
+
+
 def build_topics():
-    icons = {'astronomy': '✧', 'history': '⌛︎', 'philosophy-and-reasoning': '∴'}
+    icons = {'systems': '⇄', 'history': '⌛︎', 'philosophy-and-reasoning': '∴'}
     for slug in EXTRA_TOPICS:
         title = 'Polymath ' + TOPICS[slug]
         page = f"""<!doctype html>
@@ -172,6 +182,8 @@ document.getElementById('polymath-topic').onchange=function(){{
 }};
 </script></body></html>
 """
+        if slug == 'systems':
+            page = page.replace('<p>'+MISSION+'</p><p><em>'+MOTTO+'</em></p>', SYSTEMS_PREVIEW)
         if slug == 'philosophy-and-reasoning':
             page = page.replace('</head>', LEARNING_ASSETS+'</head>')
             page = page.replace(' · Work in progress</title>', ' · Mental models</title>')
@@ -265,7 +277,7 @@ def build():
 <h2>The five pillars</h2>
 {pillars()}
 <h2>Connecting the subjects</h2>
-<p>How did sailors find their way before satellite navigation? Geography helps explain the routes, astronomy explains how stars guided navigation, and history shows how those techniques developed. Anatomy helps explain how the eyes adapt to darkness. Reasoning helps us judge how much confidence to place in a single observation.</p>
+<p>How can food become unaffordable even when markets still sell it? The planned <a href="../systems.html">Systems</a> case study on the 1943 Bengal famine brings together British colonial policy, wartime trade routes, rice prices and wages. Anatomy helps explain what prolonged hunger does to the body. Reasoning helps us weigh evidence about effects across generations.</p>
 <p>Search the <a href="../connections/tree.html">knowledge tree</a> to follow connections across subjects. Start with <a href="../connections/tree.html#geo:NPL">Nepal</a> to explore altitude, breathing and feedback loops.</p>
 <h2>Five ways to explore</h2>
 <ul>

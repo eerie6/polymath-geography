@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="dark"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polymath Systems · Work in progress</title>
+<link rel="stylesheet" href="project/style.css"><script src="project/theme.js"></script>
+<style>
+main{text-align:center;padding:clamp(18px,6vw,72px) 0}
+select{font:inherit;max-width:100%;color:inherit;background:var(--panel);border:1px solid var(--rule);padding:10px;border-radius:7px}
+label{display:flex;flex-direction:column;max-width:100%;gap:6px;font-size:15px;min-width:0}
+.symbol{font:72px Georgia,serif;color:var(--accent)}
+.status{color:var(--accent);letter-spacing:.12em;font-size:14px;text-transform:uppercase;margin:12px 0}
+footer nav{margin:0}
+</style></head>
+<body><header><div class="wrap"><div class="brand">Polymath Systems by eerie6</div>
+<small>made by Rubaiyat Chowdhury</small></div></header>
+<div class="wrap top"><button type="button" id="theme">Light mode</button>
+<label>Polymath topic<select id="polymath-topic">
+<option value="geography">Polymath Geography</option><option value="anatomy">Polymath Anatomy</option>
+<option value="systems" selected>Polymath Systems</option><option value="history">Polymath History · Work in progress</option><option value="philosophy-and-reasoning">Polymath Philosophy and Reasoning</option></select></label></div>
+<main><div class="symbol" aria-hidden="true">⇄</div>
+<p class="status">Work in progress</p><h1>Polymath Systems</h1>
+<p><strong>Understand how economies and institutions shape everyday life.</strong></p>
+<p>Explore economics and systems thinking through the decisions people make, the resources they depend on and the feedback loops that connect them.</p>
+<section style="max-width:42rem;margin:2rem auto;text-align:left">
+<h2>Planned case study</h2>
+<h3>The Bengal famine of 1943</h3>
+<p>How much rice could a day’s wages buy? Follow the links between British colonial policy, wartime disruptions, grain prices and access to food in Bengal.</p>
+<p>What evidence would we need to connect famine exposure to later health? We’ll examine how researchers distinguish early nutrition, living conditions and inherited traits. The claim that this famine genetically changed how South Asians store fat remains unproven.</p>
+<p>Further reading · <a href="https://academic.oup.com/edited-volume/63143/chapter-abstract/568211264">Famine, Empire, and War</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6642207/">Research on the origins of lean mass differences in South Asia</a></p>
+</section>
+<p>You can study Geography, Anatomy and Philosophy and Reasoning now.</p>
+<a class="download" href="index.html">Open Geography</a> <a class="download" href="anatomy.html">Open Anatomy</a> <a class="download" href="philosophy-and-reasoning.html">Mental models</a></main>
+<footer><div class="wrap"><nav aria-label="Project information" class="project-links"><a href="project/about.html">About</a> <a href="project/methodology.html">Methodology</a> <a href="project/validation.html">Validation report</a> <a href="project/sources.html">Sources &amp; licences</a> <a href="project/privacy.html">Privacy</a> <a href="project/cite.html">Cite Polymath</a> <a href="https://github.com/eerie6/polymath-geography">GitHub</a></nav></div></footer>
+<script>
+document.getElementById('polymath-topic').onchange=function(){
+ const next=this.value;
+ this.value='systems';
+ location.href=next==='geography'?'index.html':next+'.html';
+};
+</script></body></html>
