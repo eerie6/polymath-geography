@@ -65,6 +65,8 @@ def compile_graph(catalog, folder):
 
 def write_graph(catalog, root, dest):
     graph = compile_graph(catalog, root/'pathways')
+    from systems.build import extend
+    extend(catalog, graph, json.loads((root/"Geography Study Kit/countries.json").read_text(encoding="utf8")))
     text = json.dumps(graph, ensure_ascii=False, indent=2)
     (dest/'paths.js').write_text('// Generated from pathways/*.json by learning_graph.py\n'
                                  f'window.treePaths = {text};\n', encoding='utf8')

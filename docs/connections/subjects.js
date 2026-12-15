@@ -2,7 +2,7 @@
   const tree=window.PolymathTree;
   if(!tree)return;
   const byId=id=>document.getElementById(id);
-  const route='connections/tree.html?v=modules4';
+  const route='connections/tree.html?v=systems1';
   const topic=new URLSearchParams(location.search).get('topic');
   if(topic?.startsWith('link:')){
     location.replace(route+'#'+encodeURI(topic));

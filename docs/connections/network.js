@@ -9,6 +9,7 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
   recap.hidden=true;
   view.append(recap);
   function refresher(t){
+    if(!facts[t.id])return 'Learn about '+t.name;
     const card=window.treePaths.nodes[t.id];
     if(card){
       const needed=window.treePaths.unmet(t.id,facts);
@@ -24,6 +25,7 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
   }
   const ctx=canvas.getContext('2d'),{points,topics,edges,hubs}=graph;
   const icons={
+    systems:'<path d="M4 27h24M6 23v-7h4v7M14 23V11h4v12M22 23V6h4v17M5 11l10-7h5"/>',
     geo:'<circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M3 16h26M6 8q10 4 20 0M6 24q10-4 20 0"/>',
     body:'<path d="M16 28C-8 12 7-3 16 8 25-3 40 12 16 28Z"/><path d="M2 16h9l3-6 4 12 3-6h9"/>',
     mind:'<path d="M16 7a4 4 0 0 0-8-1q-5 1-4 7-4 4 0 9 0 4 5 4a4 4 0 0 0 7 0V7a4 4 0 0 1 8-1q5 1 4 7 4 4 0 9 0 4-5 4a4 4 0 0 1-7 0M4 13q5-1 5 4m19-4q-5-1-5 4M8 6q-1 4 4 4m12-4q1 4-4 4M9 26q-1-4 3-5m11 5q1-4-3-5"/>',
@@ -91,6 +93,7 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
     const scale=limit(.57,Math.sqrt(k),1.65);
     for(const {a,b,kind} of edges){
       const path=kind==='path'||kind==='requirement', earned=facts[a.id]&&facts[b.id];
+      if(kind==='bridge'&&!earned){line(a.u,a.v,b.u,b.v,grey+'29',scale*.88,.055);continue}
       const tint=earned?'ef':path?'70':kind==='border'?'26':kind==='profile'?'38':'48';
       const connection=a.group==='link'&&b.group==='link';
       let color=connection?'#ffffff'+(earned?'ff':'99'):(earned?a.color:grey)+tint;
@@ -184,7 +187,7 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
         const side=i===items.length-1&&i%2===0?0:(i%2===0?-1:1);
         const u=cx+side*dist, v=cy+direction*(1+Math.floor(i/2))*step+(direction>0?gap:0);
         const t=topics.get(id),edge=t.adj.get(selected.id);
-        const path=edge.kind==='path'||edge.kind==='requirement';
+        const path=['bridge','path','requirement'].includes(edge.kind);
         const lit=facts[selected.id]&&facts[id];
         line(cx,cy,u,v,selected.group==='link'&&t.group==='link'?'#ffffffd9':lit?t.color+'ed':grey+(path?'91':'66'),lit?2.4:path?1.6:1.2,side*direction*.17);
         if(facts[id])glow(u,v,60,t.color,'44');

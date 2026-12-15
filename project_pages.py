@@ -83,7 +83,7 @@ def topic_options(current=None):
 
 
 LEARNING_ASSETS = """<link rel="stylesheet" href="connections/subjects.css">
-<script src="connections/progress.js"></script><script src="connections/subjects.js?v=modules4"></script>"""
+<script src="connections/progress.js?v=systems1"></script><script src="connections/subjects.js?v=systems1"></script>"""
 
 
 def tree_catalog(models):
@@ -133,14 +133,32 @@ def mental_models():
     return read('philosophy/library.html').replace('/* MODELS */', data)
 
 
-SYSTEMS_PREVIEW = """<p>Explore economics and systems thinking through the decisions people make, the resources they depend on and the feedback loops that connect them.</p>
-<section style="max-width:42rem;margin:2rem auto;text-align:left">
-<h2>Planned case study</h2>
-<h3>The Bengal famine of 1943</h3>
-<p>How much rice could a day’s wages buy? Follow the links between British colonial policy, wartime disruptions, grain prices and access to food in Bengal.</p>
-<p>What evidence would we need to connect famine exposure to later health? We’ll examine how researchers distinguish early nutrition, living conditions and inherited traits. The claim that this famine genetically changed how South Asians store fat remains unproven.</p>
-<p>Further reading · <a href="https://academic.oup.com/edited-volume/63143/chapter-abstract/568211264">Famine, Empire, and War</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6642207/">Research on the origins of lean mass differences in South Asia</a></p>
+def systems_directory():
+    groups = {}
+    for line in read('systems/lessons.txt').splitlines():
+        if line.startswith('#'):
+            branch = line[1:].split('|')[0]
+            groups[branch] = []
+        else:
+            key, name = line.split('|')[:2]
+            groups[branch].append(f'<li><a href="connections/tree.html?v=systems1#systems:{key}">{escape(name)}</a></li>')
+    return """<p>100 lessons in the Knowledge Tree · Standalone module in development</p>
+<a class="download" href="connections/tree.html?v=systems1#systems:scarcity">Start with scarcity →</a>
+<section class="syllabus">
+<h2>Choose a branch</h2>
+<p>Open a topic in the tree and select <strong>Learn about</strong>. Mark it studied to light up its node and reveal the refresher.</p>""" + ''.join(
+        f'<details><summary>{escape(branch)} <small>{len(items)}</small></summary><ol>{"".join(items)}</ol></details>'
+        for branch,items in groups.items()) + """<h2>Follow a case</h2>
+<p>How much rice could a day’s wages buy? Start with <a href="connections/tree.html?v=systems1#systems:entitlement">food entitlements</a>, then follow the link to Bengal in 1943. Compare evidence about access to food with the much harder question of inheritance.</p>
+<p><a href="connections/tree.html?v=systems1#systems:nutrition">Explore nutrition and inherited traits</a> · <a href="connections/tree.html?v=systems1#systems:inventory">Trace a shipping disruption</a></p>
 </section>"""
+
+
+def systems_sources():
+    refs = json.loads(read('systems/references.json'))
+    return '<details><summary>Systems and Connections references</summary><ul>'+''.join(
+        f'<li><a href="{escape(url)}">{escape(title)}</a></li>' for title,url in sorted(refs.values())
+    ) + '</ul></details>'
 
 
 def build_topics():
@@ -182,8 +200,8 @@ document.getElementById('polymath-topic').onchange=function(){{
 </script></body></html>
 """
         if slug == 'systems':
-            page = page.replace('</style>', ':root{--accent:#55a6ff}:root[data-theme=light]{--accent:#075db8}</style>')
-            page = page.replace('<p>'+MISSION+'</p><p><em>'+MOTTO+'</em></p>', SYSTEMS_PREVIEW)
+            page = page.replace('</style>', ':root{--accent:#55a6ff}.syllabus{text-align:left;margin:32px auto}.syllabus details{border-top:1px solid var(--rule)}.syllabus summary{font-weight:bold;cursor:pointer;padding:14px 0}.syllabus small{float:right;color:var(--accent)}.syllabus li{padding:6px 0}:root[data-theme=light]{--accent:#075db8}</style>')
+            page = page.replace('<p>'+MISSION+'</p><p><em>'+MOTTO+'</em></p>', systems_directory())
         if slug == 'philosophy-and-reasoning':
             page = page.replace('</head>', LEARNING_ASSETS+'</head>')
             page = page.replace(' · Work in progress</title>', ' · Mental models</title>')
@@ -277,14 +295,14 @@ def build():
 <h2>The four pillars</h2>
 {pillars()}
 <h2>Connecting the subjects</h2>
-<p>How can food become unaffordable even when markets still sell it? The planned <a href="../systems.html">Systems and Economics</a> case study on the 1943 Bengal famine brings together British colonial policy, wartime trade routes, rice prices and wages. Anatomy helps explain what prolonged hunger does to the body. Reasoning helps us weigh evidence about effects across generations.</p>
+<p>How can food become unaffordable even when markets still sell it? The <a href="../connections/tree.html?v=systems1#systems:entitlement">Systems and Economics</a> case study on the 1943 Bengal famine brings together British colonial policy, wartime trade routes, rice prices and wages. Anatomy helps explain what prolonged hunger does to the body. Reasoning helps us weigh evidence about effects across generations.</p>
 <p>The <a href="../connections/tree.html">Knowledge Tree</a> is the only place to find Connections, short readings that link ideas across modules. Start with <a href="../connections/tree.html#geo:NPL">Nepal</a> to explore altitude, breathing and feedback loops.</p>
 <h2>Four ways to explore</h2>
 <ul>
 <li><a href="../index.html">Geography</a> — Explore countries, maps, languages and cultures.</li>
 <li><a href="../anatomy.html">Anatomy</a> — Explore the human body through interactive 3D models.</li>
 <li><a href="../philosophy-and-reasoning.html">Philosophy and Reasoning</a> — Explore mental models.</li>
-{''.join(f'<li><a href="../{slug}.html">{TOPICS[slug]}</a> — <em class="topic-status">Work in progress</em></li>' for slug in UPCOMING)}
+{''.join(f'<li><a href="../{slug}.html">{TOPICS[slug]}</a> — Study 100 topics in the tree. <em class="topic-status">Standalone module in development</em></li>' for slug in UPCOMING)}
 </ul>"""
         + '<p>Read the <a href="validation.html">validation report</a> for the checks performed and their limits.</p>',
         'methodology': article(methods)+'<a class="download" href="METHODOLOGY.md" download>Download methodology (Markdown)</a>',
@@ -306,7 +324,9 @@ def build():
 <p><strong>Additional Svitylo credits.</strong> The atlas credits Anderson M. Winkler’s <a href="https://brainder.org/research/brain-for-blender/">Brain for Blender</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), Destrieux and colleagues and FreeSurfer. It credits D. M. Sieber, S. A. W. Andersen, M. S. Sørensen and P. T. Mikkelsen for <a href="https://doi.org/10.5281/zenodo.4362584">OpenEar Delta</a> (CC BY 4.0). Cranial nerves may incorporate the University of Dundee CAHID’s <em>Cranial Nerves and Foramina</em> (CC BY 4.0).</p>
 <p><strong>Terminology and reading.</strong> I used Z-Anatomy’s structure names, <a href="https://fipat.library.dal.ca/">FIPAT’s Terminologia Anatomica</a> and <a href="https://openstax.org/details/books/anatomy-and-physiology-2e">OpenStax Anatomy and Physiology 2e</a> as references. I did not reproduce OpenStax illustrations.</p>
 <p>See <a href="../anatomy.html">Anatomy</a>, the <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/ATTRIBUTION.md">original model credits and modifications</a>, <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/sources.json">versioned files</a> and <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/LICENSES.md">licence inventory</a>. Some upstream licence reviews remain pending.</p>
-<h2>Connections and reasoning</h2>
+<h2>Systems, Connections and reasoning</h2>
+<p>I use textbooks, research papers and institutional reports for the concepts and historical cases. The worked examples and practice questions are teaching exercises. Each reading links to its own references.</p>
+""" + systems_sources() + """
 <p>Read about <a href="https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html">altitude</a> from the CDC, <a href="https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html">atmospheric pressure</a> from NASA and <a href="https://www.nhlbi.nih.gov/health/lungs/breathing-benefits">gas exchange</a> from the NHLBI. Additional reading for the tree includes the NIDDK on <a href="https://www.niddk.nih.gov/health-information/kidney-disease/anemia">kidneys and erythropoietin</a> and the <a href="https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works">urinary tract</a>, the NHLBI on <a href="https://www.nhlbi.nih.gov/health/heart/blood-flow">blood flow</a> and the National Eye Institute on <a href="https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work">vision</a>. Further reading on reasoning is listed in the <a href="../philosophy-and-reasoning.html">mental models library</a>.</p>
 <h2>Module in development</h2>
 <p class="topic-status"><em>Work in progress</em></p>

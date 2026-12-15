@@ -32,9 +32,11 @@ The mental models library groups reasoning tools, biases and effects by topic. E
 
 ## Systems and Economics
 
-*Work in progress*
+The Knowledge Tree contains 100 lessons across ten branches. I use separate fields for definitions, illustrative scenarios, misconceptions, recall and application prompts. Each lesson links to evidence and a historical or applied case. The standalone module is still in development.
 
-This module will cover economics, institutions and feedback loops. A planned case study asks how British colonial policies, trade disruptions, prices and wages shaped access to food during the Bengal famine of 1943. It will distinguish documented events from hypotheses about long-term health.
+I distinguish established findings, supported interpretations, hypotheses, contested explanations and analogies. These labels describe the main connection in each reading. They are editorial judgements. The Bengal cases separate evidence on access to food from the unproven hypothesis that the 1943 famine caused inherited changes in fat distribution.
+
+Practice links are questions for applying a concept. They do not establish a causal relationship. For example, a country’s currency supports an exchange-rate exercise, and a muscle’s function can inform a discussion of rehabilitation capacity. A topic lights up only after study credit. Students can open the learning material before that point.
 
 ## Interdisciplinary learning
 

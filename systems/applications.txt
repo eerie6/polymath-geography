@@ -1,0 +1,84 @@
+#Mind
+abductive-reasoning monitor What competing explanations fit a sudden jump in pollution readings?
+black-swan resilience How could a household plan for a disruption outside its experience?
+bullwhip-effect inventory Why might small shop orders become much larger swings at a factory?
+campbells-law goal Which inspection statistic becomes unreliable when pay depends on it?
+chunking basket Group household purchases into categories before assigning weights.
+circle-of-competence solvency Which asset valuations would you leave to a specialist?
+correlation-and-causation nutrition Could income influence diet while health also influences income?
+creative-destruction specialize Which older skills might lose value after automation?
+crowding-out-of-motivation incentive Would paying people to conserve change voluntary efforts?
+decision-trees diversify Sketch the costs of two suppliers under closure and normal operation.
+deductive-reasoning ceiling If planned buying exceeds planned sales, what follows about the gap?
+deliberate-practice capital How would a trainee choose one production skill to practise with feedback?
+dunning-kruger-effect trust Compare confidence in evaluating a water report with actual comprehension.
+emergence run How could individual withdrawals produce a system-wide shortage?
+explore-exploit-trade-off diversify How much business should a buyer place with an untested supplier?
+exponential-growth compound Sketch the path of a balance earning a fixed percentage.
+feynman-technique deposit Explain a bank’s new loan to someone who has never seen a balance sheet.
+fundamental-attribution-error attention Which constraints could explain a missed benefits deadline?
+gamblers-fallacy pool Does a quiet month make an independent claim more likely tomorrow?
+halo-effect agent Does a supplier’s famous brand establish factory safety?
+hanlons-razor accountability How could you distinguish administrative error from deliberate concealment?
+hindsight-bias buffer Which disruption risks were visible before the shipment was delayed?
+inductive-reasoning monitor How many sites and seasons would support a claim about the entire river?
+interleaving real Alternate price changes and quantity changes to practise distinguishing the two.
+inversion redundancy Look for the single failure that would disable every backup.
+jevons-paradox commons Could efficient irrigation encourage a larger irrigated area?
+law-of-large-numbers pool Why do independent risks pool differently from shared shocks?
+logistic-growth coverage What could slow enrolment as most eligible households join?
+minimax-regret diversify Which sourcing plan limits the largest missed gain across disruptions?
+nash-equilibrium collective Would either user change water withdrawals alone under the current rules?
+natural-selection nutrition What evidence of inherited variation and differential reproduction would a selection claim require?
+network-effects settlement How might additional participating shops change the usefulness of a payment network?
+occams-razor real Could a price change alone account for the rise in sales revenue?
+pareto-principle distribution Check whether a small share of sites accounts for most exposure.
+planning-fallacy infrastructure How do actual completion times compare with initial transport forecasts?
+red-queen-effect specialize Must suppliers improve merely to keep their share of orders?
+regression-to-the-mean prevention Would unusually high readings fall on repeat testing without a policy change?
+retrieval-practice capital Recall the three examples of skill investment you can think of without notes.
+reverse-causality trap Does poor health reduce earnings, or do low earnings limit healthcare access?
+reversible-decisions default Can a worker easily undo an automatic enrolment?
+satisficing costs When is a sufficiently reliable carrier preferable to a longer search?
+signaling selection What information might a volunteer for extra cover have about personal risk?
+socratic-questioning entitlement What must be true for a full grain store to imply access for every family?
+spaced-repetition capital How could trainees revisit a skill after increasingly long gaps?
+steelmanning tariff Present the strongest case for the tariff before listing its costs.
+sunk-cost-fallacy infrastructure Which past construction costs should be excluded from a decision to continue?
+survivorship-bias mobility How could interviewing only successful migrants distort expected earnings?
+thought-experiments boundary Imagine a river flowing in the opposite direction. Whose costs change?
+tipping-points run At what point might a queue itself trigger more withdrawals?
+tit-for-tat collective How could an irrigation agreement respond to last season’s cooperation?
+#Body
+Muscular rehabilitation msk How would limited therapy hours affect a return to work after loss of movement?
+Skeletal rehabilitation msk Which everyday task would you track when assessing recovery after an injury?
+Nervous rehabilitation rehab How would you measure the value of restored function beyond a hospital bill?
+Sensory coverage hearing What might a hearing assessment cost once travel and follow-up are included?
+Cardiovascular prevention mus How could a clinic measure access to cardiovascular prevention?
+Respiratory spillover air Which breathing-related health costs might a fuel price omit?
+Urinary prevention kidney What resource constraints affect access to kidney care?
+Digestive food digestion How does the ability to use nutrients differ from the ability to buy food?
+Endocrine coverage care How would you measure access to follow-up for an endocrine condition?
+Lymphatic purchase immunity What does an immunization budget measure about services, and what does it miss about immune function?
+Reproductive coverage care How could distance and fees affect access to reproductive health services?
+Integumentary prevention heat Which costs of heat exposure fall on workers and which fall on employers?
+#Link
+canal constraint Compare vessel arrivals with the canal’s processing rate.
+flow constraint Compare throughput limits across the two examples.
+delta boundary Who lies downstream of a withdrawal decision?
+balance stock Which quantity accumulates when inputs exceed outputs?
+evaporation prevention How could heat protection affect the time available for work?
+cooling prevention Which workplace costs could a heat policy prevent?
+water-conservation balancing Compare a response to water loss with a utility conservation rule.
+himalayas costs Which terrain constraints raise the cost of delivering goods?
+altitude infrastructure What extra planning does access to remote high-altitude settlements require?
+pressure boundary Which environmental condition should a high-altitude transport plan include?
+fraction boundary Which variable would a model miss if it tracked oxygen percentage alone?
+oxygen coverage How could distance affect access to services at high altitude?
+alveoli spillover Which health effects are missing from fuel prices?
+epo delay Why might a response to a changed environment take time?
+red-cells stock What determines the number of cells present at a particular time?
+homeostasis balancing How does feedback counter a disturbance?
+gradient exchange How do a physical gradient and a price difference differ as explanations for flows?
+route infrastructure Can a shorter journey widen access to work?
+representation boundary Which features of a transport network disappear from a simplified map?

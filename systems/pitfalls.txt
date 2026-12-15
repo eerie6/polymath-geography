@@ -1,0 +1,100 @@
+scarcity|A zero price does not create more hours in a day.
+tradeoff|Count the best forgone option once.
+margin|An average describes earlier units and may poorly predict the next one.
+demand|A price change alone moves the buyer along the same demand curve.
+supply|A smaller harvest can raise prices even if buyers’ preferences stay fixed.
+clearing|Market demand reflects ability to pay as well as need.
+elasticity|A sales change can reflect income or substitution as well as price.
+incidence|The party sending the tax payment may pass some of the cost along.
+ceiling|A price ceiling above the clearing price need not constrain trade.
+scale|A low average cost says little about the cost of the next unit.
+gdp|An intermediate input already appears in the final value.
+real|Higher revenue alone cannot establish growth in production.
+basket|An average basket can misrepresent a particular household.
+inflation|Slower price growth still raises the price level.
+purchasing|Money wages can rise even as the amount they buy falls.
+jobs|A falling unemployment rate can accompany departures from the workforce.
+participation|Unpaid care takes time even when labour statistics exclude it.
+fiscal|Moving money between projects changes both sides of a budget.
+deficit|Reducing a deficit still leaves a financing gap.
+monetary|Borrowers and savers can experience a rate change differently.
+institutions|A formal right may be costly to exercise.
+power|An agreement alone reveals little about the alternatives on offer.
+capture|Contact with regulators alone does not demonstrate capture.
+accountability|Disclosure alone cannot guarantee corrective action.
+agent|An audit can inherit the very incentives it should check.
+public|Government provision does not by itself make a good non-rival.
+collective|A shared benefit can coexist with incentives to hold back.
+colonial|Treating an empire as one household hides conflicts over resources.
+entitlement|Food in a warehouse need not be affordable to a worker.
+earmark|Designated revenue can replace other budget support.
+stock|Stable inventory can coexist with rapid turnover.
+reinforcement|Reinforcing loops can accelerate decline too.
+balancing|Delayed corrections can overshoot the target.
+delay|A delayed effect may resemble no effect at first.
+buffer|A reserve buys time and can still run out.
+constraint|Increasing capacity elsewhere can lengthen the queue.
+redundancy|A backup that shares a failure point offers limited protection.
+boundary|Omitted costs still affect people outside the model.
+leverage|The most visible intervention may have little influence.
+goal|A rising score can coincide with worsening service.
+specialize|Gains from practice can coexist with vulnerability to interruptions.
+comparative|Absolute speed and opportunity cost answer different questions.
+chain|Gross exports include imported inputs.
+tariff|Domestic buyers can bear some of the cost.
+quota|A fixed quota can become more restrictive as demand rises.
+costs|A low quoted price can hide expensive delays.
+inventory|Extra stock can spoil or become obsolete.
+diversify|Different suppliers can depend on the same infrastructure.
+exchange|Always check which currency is in the denominator.
+remit|A small advertised fee can obscure an unfavourable exchange rate.
+coverage|An insurance card cannot guarantee a service is available.
+pool|A larger pool still faces correlated losses.
+prepay|Timing payments differently does not eliminate the cost of care.
+hardship|People who skip necessary treatment can report zero spending.
+purchase|Higher service volume need not improve outcomes.
+prevention|Improving health can be worthwhile even when spending increases.
+selection|Selection concerns who joins. Incentives after enrolment are a separate question.
+copay|A lower visit count alone cannot distinguish unmet need from avoided waste.
+rehabilitation|Visits count activity. Functional outcomes require their own measures.
+nutrition|A feedback loop alone cannot establish an inherited trait.
+spillover|Someone outside a transaction can bear costs.
+social|Average damage can differ from damage caused by the next unit.
+polluter|A charge creates an incentive even if some emissions remain.
+permit|An aggregate limit does not guarantee equal local exposure.
+standard|A written limit is only as informative as the monitoring behind it.
+commons|Shared access does not make a finite resource inexhaustible.
+abatement|Removing the final unit can be much more expensive than the first.
+incentive|Some recipients might already have planned to conserve.
+distribution|A cleaner average can mask persistent local hazards.
+monitor|Identifying a problem and correcting it are separate events.
+default|Staying enrolled need not reveal a strong preference.
+frame|Different wording can describe exactly the same probability.
+salience|Prominence does not measure financial importance.
+norm|Social comparisons can move different people in opposite directions.
+anchor|A discount depends on the starting price chosen.
+horizon|Choosing immediate cash can also reflect urgent needs.
+loss|The reference point can change the perceived gain or loss.
+attention|A missed deadline need not indicate lack of interest.
+belief|A useful simplification can conceal a decisive constraint.
+trust|Accurate information alone may not restore confidence immediately.
+threshold|A headcount gives equal weight to people at different depths of poverty.
+gap|A smaller gap does not require anyone to cross the line.
+gini|The index does not measure the absolute level of income.
+capital|Skills can be valuable even if wages fail to reflect them.
+food|National availability does not establish household access.
+infrastructure|Distance alone misses schedules, costs and reliability.
+mobility|Gross wages omit location-specific costs.
+trap|Persistent hardship alone does not prove a self-reinforcing threshold.
+demography|Working age is an imperfect proxy for employment.
+resilience|Recovering current consumption by selling tools can weaken future income.
+intermediation|Screening can reduce uncertainty but cannot remove it.
+deposit|Creating a deposit creates a matching obligation and does not give banks unlimited lending capacity.
+maturity|A performing loan may be unavailable to meet a withdrawal today.
+liquidity|Positive net worth cannot guarantee cash on demand.
+solvency|Borrowing adds both an asset and a liability at origination.
+run|Withdrawal pressure alone does not establish that assets have lost value.
+compound|Adding yearly percentages ignores interest on prior interest.
+realrate|Subtracting inflation from the nominal rate gives only an approximation.
+collateral|Appraised value can exceed the proceeds of a forced sale.
+settlement|Initiation, notification and final transfer can occur at different times.

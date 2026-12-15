@@ -5,8 +5,9 @@ window.createKnowledgeGraph = (catalog,source) => {
   const hubs={
     geo:{x:-393,y:-25,r:245,label:'Geography',color:'#48e879'},
     body:{x:343,y:-6,r:311,label:'Anatomy',color:'#ff5252'},
-    mind:{x:-82,y:187,r:172,label:'Reasoning',color:'#ffdc38'},
-    link:{x:-65,y:-162,r:121,label:'Connections',color:'#ffffff'}
+    mind:{x:-72,y:242,r:172,label:'Reasoning',color:'#ffdc38'},
+    systems:{x:-46,y:-264,r:178,label:'Systems',color:'#55a6ff'},
+    link:{x:-50,y:-10,r:126,label:'Connections',color:'#ffffff'}
   };
   const topics=new Map(), edges=new Map(), clusters=new Map();
   function topic(id,name,category,region){
@@ -30,6 +31,11 @@ window.createKnowledgeGraph = (catalog,source) => {
     const edge=edges.get(key);
     if(edge.kind===kind)edge.labels.add(label);
   };
+  for(const [from,to,label] of source.relations){
+    const a=topics.get(from),b=topics.get(to);
+    a.out.add(to);
+    join(a,b,'bridge',label);
+  }
   for(const [from,to,paths] of links){
     const a=topics.get(from),b=topics.get(to);
     a.out.add(to);
@@ -134,5 +140,13 @@ window.createKnowledgeGraph = (catalog,source) => {
     join(topics.get(id),topics.get(card.study),'profile','Study profile');
   for(const [id,t] of topics)for(const other of source.equivalents(id))
     if(other!==id)join(t,topics.get(other),'profile','Paired structures');
+  // Contextual exercises are navigable on focus without drawing hundreds of
+  // extra spokes in the overview. Keep the original relationship if one exists.
+  for(const [id,item] of Object.entries(source.exercises)){
+    const a=topics.get(id),b=topics.get(item.target);
+    if(a.adj.has(b.id))continue;
+    const edge={a,b,kind:'exercise',labels:new Set(['Practice question'])};
+    a.adj.set(b.id,edge);b.adj.set(a.id,edge);
+  }
   return {topics,points,edges:[...edges.values(),...stems],hubs};
 };

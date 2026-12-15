@@ -32,7 +32,7 @@
   }
   function earn(id, kind='study') {
     const data=read(), previous=data.facts[id];
-    if (!/^(geo:[A-Z]{3}|(body|mind|link):[a-z0-9-]+)$/.test(id) || !kinds.includes(kind)) return;
+    if (!/^(geo:[A-Z]{3}|(body|mind|link|systems):[a-z0-9-]+)$/.test(id) || !kinds.includes(kind)) return;
     const best=previous && kinds.indexOf(previous.kind)>kinds.indexOf(kind) ? previous.kind : kind;
     data.facts[id]={kind:best, at:Date.now()};
     data.focus=id;

@@ -6,9 +6,9 @@ Polymath is a free, interactive educational platform designed to cultivate well-
 
 **Learn broadly. Think critically. Connect everything.**
 
-Geography, Anatomy and the Philosophy and Reasoning mental models library are available now. [Systems and Economics](docs/systems.html) is in development. This fourth module will cover economics and systems thinking, starting with a planned case study of food access during the Bengal famine of 1943.
+Geography, Anatomy and the Philosophy and Reasoning mental models library are available now. [Systems and Economics](docs/systems.html) has 100 lessons in the tree. The standalone module is in development.
 
-The [knowledge tree](docs/connections/tree.html) connects the three subjects in one searchable network. Open a topic, read its profile in the relevant module or a Connections reading inside the tree, and mark it studied. Save & transfer offers optional device storage and a portable JSON file. Personal cloud backups use the student's own synced folder and require a manual export and import.
+The [knowledge tree](docs/connections/tree.html) connects all four subjects in one searchable network. Open a topic, read its profile in the relevant module or a Connections reading inside the tree, and mark it studied. Save & transfer offers optional device storage and a portable JSON file. Personal cloud backups use the student's own synced folder and require a manual export and import.
 
 Build with `python3 build_site.py` and serve with `python3 -m http.server 3000 --directory docs`. The build refreshes `catalog.js` from the subject data and `paths.js` from the [pathway files](pathways/README.md). Run `python3 -m unittest test_learning_graph`. With Playwright installed, the server running and CHROMIUM_PATH set to Chromium, run `node check_knowledge_tree.cjs` and `node check_mental_models.cjs`. The standalone Geography and Anatomy downloads remain separate.
 
@@ -69,3 +69,7 @@ Reference for Europe–Asia convention: https://thefactbook.org/fields/geographi
 Geography and Anatomy share a hosted-only endorsement counter. Studying and offline downloads require no account. The service is disabled until configured. An endorsement verifies access to an address only. Academic domains do not imply institutional support.
 
 See the [architecture, API, threat model, staging instructions and recovery plan](endorsements/README.md), [privacy policy](PRIVACY.md), [security policy](SECURITY.md) and [contribution guide](CONTRIBUTING.md).
+
+## Systems and Economics content
+
+See the [content guide](systems/README.md) for the lesson and evidence format. The published tree includes 100 Systems lessons, 17 new interdisciplinary cases and practice links for all 700 earlier nodes.
