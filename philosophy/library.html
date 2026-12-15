@@ -1,0 +1,93 @@
+<main class="library">
+  <div class="heading">
+    <div><div class="kicker">Philosophy &amp; Reasoning</div><h1>Mental models</h1>
+    <p id="summary"></p></div>
+    <svg width="180" height="100" viewBox="0 0 180 100" aria-hidden="true" fill="none" stroke="var(--accent)" stroke-width="1.5">
+      <path d="M12 50H45L85 14H123L166 50 123 86H85L45 50H166M85 14L123 86M85 86L123 14"/>
+      <g fill="var(--bg)"><circle cx="12" cy="50" r="5"/><circle cx="45" cy="50" r="7"/><circle cx="85" cy="14" r="6"/><circle cx="85" cy="86" r="6"/><circle cx="123" cy="14" r="6"/><circle cx="123" cy="86" r="6"/></g>
+      <circle cx="104" cy="50" r="9" fill="var(--accent)"/><circle cx="166" cy="50" r="7" fill="var(--accent)"/>
+    </svg>
+  </div>
+  <div class="shelf">
+    <section aria-label="Browse mental models">
+      <input id="search" type="search" aria-label="Search mental models" placeholder="Search models and examples">
+      <select id="category" aria-label="Filter by topic"><option value="">All topics</option></select>
+      <div class="line"><small id="count" role="status"></small><button id="clear">Clear filters</button></div>
+      <select id="models" size="11" aria-label="Choose a mental model"></select>
+    </section>
+    <article>
+      <div class="line"><span class="kicker" id="topic"></span><small id="position"></small></div>
+      <div aria-live="polite"><h2 id="name"></h2><p id="definition"></p></div>
+      <h3>Example</h3><p id="example"></p>
+      <aside><h3>Ask yourself</h3><div id="question"></div></aside>
+      <div class="controls"><button id="previous">← Previous</button><button id="random">Random</button><button id="next">Next →</button></div>
+    </article>
+    <p id="empty" hidden>No matching models. Try a shorter search or clear the filters.</p>
+  </div>
+  <details><summary>About this collection &amp; further reading</summary>
+    <p>A mental model simplifies a situation to help you think it through. This selection includes formal models, practical rules of thumb and common errors in judgment. The examples are illustrative. The questions invite discussion and can have several good answers.</p>
+    <ul>
+      <li>Incentives and trade-offs · <a href="https://openstax.org/details/books/principles-economics-3e">OpenStax, Principles of Economics 3e</a></li>
+      <li>Systems · Donella Meadows, <a href="https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/">Leverage Points</a></li>
+      <li>Strategy · <a href="https://plato.stanford.edu/entries/game-theory/">Stanford Encyclopedia of Philosophy, Game Theory</a></li>
+      <li>Inference · <a href="https://plato.stanford.edu/entries/abduction/">Stanford Encyclopedia of Philosophy, Abduction</a></li>
+      <li>Biases · Tversky and Kahneman, <a href="https://doi.org/10.1126/science.185.4157.1124">Judgment under Uncertainty</a></li>
+      <li>Learning · Dunlosky et al., <a href="https://doi.org/10.1177/1529100612453266">Improving Students’ Learning With Effective Learning Techniques</a></li>
+    </ul>
+  </details>
+</main>
+<script>
+(() => {
+  const data = /* MODELS */;
+  const get = id => document.getElementById(id);
+  const search = get('search'), category = get('category'), models = get('models');
+  const normalize = text => text.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+  const topics = new Set(data.map(row => row[0]));
+  for (const topic of topics) category.add(new Option(topic,topic));
+  get('summary').textContent = data.length+' models across '+topics.size+' topics';
+  const index = data.map(row => normalize(row.join(' ')));
+  const slugs = data.map(row => normalize(row[1]).replaceAll(' ','-'));
+  const compact = matchMedia('(max-width: 760px)');
+  function resize(){models.size = compact.matches ? 1 : 11}
+  compact.addEventListener('change',resize);
+  resize();
+
+  function show(i){
+    models.selectedIndex = i;
+    const id = Number(models.value);
+    const row = data[id];
+    ['topic','name','definition','example','question'].forEach((key,j) => get(key).textContent = row[j]);
+    window.PolymathTree?.profile('mind:'+slugs[id], document.querySelector('.library article'));
+    get('position').textContent = (i+1)+' / '+models.length;
+    if (location.hash !== '#'+slugs[id]) history.replaceState(null,'','#'+slugs[id]);
+  }
+  function filter(){
+    const words = normalize(search.value).split(' ');
+    const selected = slugs.indexOf(location.hash.slice(1));
+    models.replaceChildren();
+    data.forEach(([topic,name],id) => {
+      if ((!category.value || topic === category.value) && words.every(word => index[id].includes(word)))
+        models.add(new Option(name,String(id)));
+    });
+    const n = models.length;
+    get('count').textContent = n+(n===1?' model':' models');
+    models.hidden = !n;
+    document.querySelector('.library article').hidden = !n;
+    get('empty').hidden = !!n;
+    for (const button of document.querySelectorAll('.controls button')) button.disabled = n < 2;
+    if (n){
+      models.value = String(selected);
+      show(Math.max(0,models.selectedIndex));
+    }
+  }
+  function move(offset){show((models.selectedIndex+offset+models.length)%models.length)}
+  get('next').onclick = () => move(1);
+  get('previous').onclick = () => move(-1);
+  get('random').onclick = () => move(1+Math.floor(Math.random()*(models.length-1)));
+  models.onchange = () => show(models.selectedIndex);
+  search.oninput = category.onchange = filter;
+  get('clear').onclick = () => {search.value = category.value = ''; filter(); search.focus()};
+  window.addEventListener('hashchange', () => {search.value = category.value = '';filter()});
+  filter();
+})();
+</script>

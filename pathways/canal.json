@@ -1,0 +1,46 @@
+{
+  "id": "canal",
+  "title": "Why queues form",
+  "links": {
+    "geo:PAN": [
+      "link:canal"
+    ],
+    "link:canal": [
+      "body:heart"
+    ],
+    "body:heart": [
+      "body:aorta"
+    ],
+    "body:aorta": [
+      "mind:bottlenecks"
+    ],
+    "mind:bottlenecks": [
+      "link:flow"
+    ]
+  },
+  "concepts": {
+    "link:canal": {
+      "name": "Canal locks",
+      "study": "geo:PAN",
+      "requires": [
+        "geo:PAN"
+      ],
+      "text": "Locks move ships between water levels in the Panama Canal. Each cycle takes time, limiting the number of ships that can pass."
+    },
+    "link:flow": {
+      "name": "Flow limits",
+      "study": "mind:bottlenecks",
+      "requires": [
+        "link:canal",
+        "body:aorta",
+        "mind:bottlenecks"
+      ],
+      "text": "A narrow passage can limit flow. Blood vessels, unlike canal locks, deform and respond to pressure. The comparison has limits."
+    }
+  },
+  "notes": {
+    "geo:PAN": "Where does a limit on flow matter most?",
+    "body:heart": "Compare a waterway with a pumping system. What drives blood through the body?",
+    "body:aorta": "Follow blood out of the heart. Which vessel receives it from the left ventricle?"
+  }
+}

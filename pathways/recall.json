@@ -1,0 +1,12 @@
+{
+  "id": "recall",
+  "title": "Remembering a route",
+  "links": {
+    "link:route": ["mind:retrieval-practice"],
+    "mind:retrieval-practice": ["mind:spaced-repetition"]
+  },
+  "notes": {
+    "mind:retrieval-practice": "After looking at a rail diagram, put it away and name the stops where you would change trains. Check your answer against the diagram.",
+    "mind:spaced-repetition": "Try recalling the same route tomorrow and again several days later. Revisit missed transfers sooner."
+  }
+}

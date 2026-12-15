@@ -1,0 +1,16 @@
+{
+  "id": "swallowing",
+  "title": "Where a mouthful of food goes",
+  "links": {
+    "body:masseter": ["body:mandible"],
+    "body:mandible": ["body:tongue"],
+    "body:tongue": ["body:pharynx"],
+    "body:pharynx": ["body:esophagus", "body:larynx", "body:palatine-tonsils"],
+    "body:esophagus": ["body:stomach"]
+  },
+  "notes": {
+    "body:masseter": "Place your fingers on your cheek in front of the ear. The muscle that firms up when you gently close your jaw lifts your lower jaw for chewing.",
+    "body:pharynx": "Air and food share part of the throat. During swallowing the airway is protected while food passes toward the esophagus. The palatine tonsils sit on either side of this shared passage.",
+    "body:larynx": "The larynx helps protect your airway when you swallow. Air passes through it on the way to the trachea."
+  }
+}

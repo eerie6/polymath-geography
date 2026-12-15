@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en" data-theme="dark"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Polymath Philosophy and Reasoning · Work in progress</title>
+<title>Polymath Philosophy and Reasoning · Mental models</title>
 <link rel="stylesheet" href="project/style.css"><script src="project/theme.js"></script>
 <style>
 main{text-align:center;padding:clamp(18px,6vw,72px) 0}
@@ -10,19 +10,841 @@ label{display:flex;flex-direction:column;max-width:100%;gap:6px;font-size:15px;m
 .symbol{font:72px Georgia,serif;color:var(--accent)}
 .status{color:var(--accent);letter-spacing:.12em;font-size:14px;text-transform:uppercase;margin:12px 0}
 footer nav{margin:0}
-</style></head>
+.library{max-width:1020px;text-align:left;padding:0;margin:24px auto 56px}
+.heading,.line,.controls{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.heading{margin-bottom:26px}
+.heading p{color:var(--muted);margin:0}
+.library h1{margin:4px 0}
+.kicker,.library h3{color:var(--accent);font:700 12px/1.5 system-ui;letter-spacing:.13em;text-transform:uppercase}
+.shelf{display:grid;grid-template-columns:minmax(260px,32%) 1fr;gap:26px}
+.library select,.library input{width:100%;background:var(--panel);color:inherit;border:1px solid var(--rule);border-radius:7px;padding:12px;font:16px/1.3 system-ui}
+#search{margin-bottom:10px}
+#clear{background:none;border:0;padding:10px 2px;color:var(--accent)}
+#models{padding:3px}
+#models option{padding:9px 8px;white-space:normal;border-radius:4px}
+#models option:checked{background:var(--accent) linear-gradient(var(--accent),var(--accent));color:var(--bg)}
+.library article{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:clamp(18px,3vw,36px)}
+.library article:not([hidden]){display:flex;flex-direction:column}
+#position{white-space:nowrap}
+.library h2{font-size:clamp(26px,3vw,38px);margin:12px 0 16px}
+.library h3{margin:0 0 6px}
+.library aside{background:var(--bg);border-left:3px solid var(--accent);padding:14px 18px;margin-bottom:22px}
+.controls{margin-top:auto;flex-wrap:wrap}
+.controls button{flex:1;padding:10px 4px;white-space:nowrap}
+.controls button:disabled{opacity:.45;cursor:default}
+#next{background:var(--accent);color:var(--bg);border-color:transparent}
+.library details{margin-top:25px;color:var(--muted);font-size:15px}
+.library summary{color:var(--accent);cursor:pointer;margin-bottom:12px}
+@media(max-width:760px){
+ .shelf{grid-template-columns:100%;gap:16px}
+ .heading svg{display:none}
+ .library{margin-top:6px}
+ .heading{margin-bottom:14px}
+ .controls{gap:5px}
+ .controls button{font-size:13px}
+}
+</style><link rel="stylesheet" href="connections/subjects.css">
+<script src="connections/progress.js"></script><script src="connections/paths.js"></script><script src="connections/shared.js"></script><script src="connections/subjects.js"></script></head>
 <body><header><div class="wrap"><div class="brand">Polymath Philosophy and Reasoning by eerie6</div>
 <small>made by Rubaiyat Chowdhury</small></div></header>
 <div class="wrap top"><button type="button" id="theme">Light mode</button>
 <label>Polymath topic<select id="polymath-topic">
 <option value="geography">Polymath Geography</option><option value="anatomy">Polymath Anatomy</option>
-<option value="astronomy">Polymath Astronomy · Work in progress</option><option value="history">Polymath History · Work in progress</option><option value="philosophy-and-reasoning" selected>Polymath Philosophy and Reasoning </option></select></label></div>
-<main><div class="symbol" aria-hidden="true">∴</div>
-<p class="status">Work in progress</p><h1>Polymath Philosophy and Reasoning</h1>
-<p><strong>Understand how to think.</strong></p>
-<p>Polymath is a free, interactive educational platform designed to cultivate well-rounded individuals through interdisciplinary learning, active recall, scientific literacy and critical reasoning.</p><p><em>Learn broadly. Think critically. Connect everything.</em></p>
-<p>You can study Geography and Anatomy now.</p>
-<a class="download" href="index.html">Open Geography</a> <a class="download" href="anatomy.html">Open Anatomy</a></main>
+<option value="astronomy">Polymath Astronomy · Work in progress</option><option value="history">Polymath History · Work in progress</option><option value="philosophy-and-reasoning" selected>Polymath Philosophy and Reasoning</option></select></label></div>
+<main class="library">
+  <div class="heading">
+    <div><div class="kicker">Philosophy &amp; Reasoning</div><h1>Mental models</h1>
+    <p id="summary"></p></div>
+    <svg width="180" height="100" viewBox="0 0 180 100" aria-hidden="true" fill="none" stroke="var(--accent)" stroke-width="1.5">
+      <path d="M12 50H45L85 14H123L166 50 123 86H85L45 50H166M85 14L123 86M85 86L123 14"/>
+      <g fill="var(--bg)"><circle cx="12" cy="50" r="5"/><circle cx="45" cy="50" r="7"/><circle cx="85" cy="14" r="6"/><circle cx="85" cy="86" r="6"/><circle cx="123" cy="14" r="6"/><circle cx="123" cy="86" r="6"/></g>
+      <circle cx="104" cy="50" r="9" fill="var(--accent)"/><circle cx="166" cy="50" r="7" fill="var(--accent)"/>
+    </svg>
+  </div>
+  <div class="shelf">
+    <section aria-label="Browse mental models">
+      <input id="search" type="search" aria-label="Search mental models" placeholder="Search models and examples">
+      <select id="category" aria-label="Filter by topic"><option value="">All topics</option></select>
+      <div class="line"><small id="count" role="status"></small><button id="clear">Clear filters</button></div>
+      <select id="models" size="11" aria-label="Choose a mental model"></select>
+    </section>
+    <article>
+      <div class="line"><span class="kicker" id="topic"></span><small id="position"></small></div>
+      <div aria-live="polite"><h2 id="name"></h2><p id="definition"></p></div>
+      <h3>Example</h3><p id="example"></p>
+      <aside><h3>Ask yourself</h3><div id="question"></div></aside>
+      <div class="controls"><button id="previous">← Previous</button><button id="random">Random</button><button id="next">Next →</button></div>
+    </article>
+    <p id="empty" hidden>No matching models. Try a shorter search or clear the filters.</p>
+  </div>
+  <details><summary>About this collection &amp; further reading</summary>
+    <p>A mental model simplifies a situation to help you think it through. This selection includes formal models, practical rules of thumb and common errors in judgment. The examples are illustrative. The questions invite discussion and can have several good answers.</p>
+    <ul>
+      <li>Incentives and trade-offs · <a href="https://openstax.org/details/books/principles-economics-3e">OpenStax, Principles of Economics 3e</a></li>
+      <li>Systems · Donella Meadows, <a href="https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/">Leverage Points</a></li>
+      <li>Strategy · <a href="https://plato.stanford.edu/entries/game-theory/">Stanford Encyclopedia of Philosophy, Game Theory</a></li>
+      <li>Inference · <a href="https://plato.stanford.edu/entries/abduction/">Stanford Encyclopedia of Philosophy, Abduction</a></li>
+      <li>Biases · Tversky and Kahneman, <a href="https://doi.org/10.1126/science.185.4157.1124">Judgment under Uncertainty</a></li>
+      <li>Learning · Dunlosky et al., <a href="https://doi.org/10.1177/1529100612453266">Improving Students’ Learning With Effective Learning Techniques</a></li>
+    </ul>
+  </details>
+</main>
+<script>
+(() => {
+  const data = [
+  [
+    "Incentives & consequences",
+    "Cobra Effect",
+    "A reward can make the very problem it targets worse. This is a form of perverse incentive.",
+    "A school pays students for every bag of litter they collect. Some start emptying classroom bins onto the grounds so they can collect more bags.",
+    "How could someone earn the reward while making the problem worse?"
+  ],
+  [
+    "Incentives & consequences",
+    "Goodhart’s Law",
+    "When people optimize a measure, it can lose its value as an indicator of the original goal.",
+    "A help desk rewards short calls. Staff end calls before problems are solved, so customers have to call back.",
+    "What independent measure would tell us whether customers actually got help?"
+  ],
+  [
+    "Incentives & consequences",
+    "Campbell’s Law",
+    "Heavy reliance on a number for high-stakes decisions puts pressure on people to distort the number and the process it measures.",
+    "Schools facing closure over exam results discourage weaker pupils from taking the test.",
+    "Who might disappear from the data once the stakes rise?"
+  ],
+  [
+    "Incentives & consequences",
+    "Unintended Consequences",
+    "An action can produce side effects beyond its intended outcome, helpful or harmful.",
+    "A new pedestrian zone reduces traffic downtown and brings more customers to nearby cafés.",
+    "Who else will change their behavior because of this decision?"
+  ],
+  [
+    "Incentives & consequences",
+    "Second-Order Thinking",
+    "Follow the first result through the responses it sets in motion.",
+    "Free parking attracts more drivers. Spaces fill up earlier, so shoppers spend longer looking for one.",
+    "What happens after everyone adjusts?"
+  ],
+  [
+    "Incentives & consequences",
+    "Principal–Agent Problem",
+    "A person acting on someone else’s behalf may have different interests and more information.",
+    "A travel agent earns a bigger commission on a hotel farther from your destination.",
+    "How is the person giving advice paid?"
+  ],
+  [
+    "Incentives & consequences",
+    "Moral Hazard",
+    "Protection from some of the costs of a risk can change behavior after an agreement.",
+    "Once a rental includes full damage coverage, a customer takes less care parking.",
+    "Who bears the cost of extra risk?"
+  ],
+  [
+    "Incentives & consequences",
+    "Adverse Selection",
+    "Hidden information before a deal can change who chooses to participate.",
+    "Buyers offer an average price for used bikes. Owners of excellent bikes withdraw, leaving a worse selection.",
+    "Which participants will walk away at this price?"
+  ],
+  [
+    "Incentives & consequences",
+    "Externalities",
+    "A transaction can impose costs or benefits on people outside it.",
+    "A late-night concert benefits the venue and fans while neighbors lose sleep.",
+    "Whose costs or benefits are missing from the price?"
+  ],
+  [
+    "Incentives & consequences",
+    "Crowding Out of Motivation",
+    "An external reward can sometimes weaken an existing internal reason to act.",
+    "A child who used to read for fun starts asking how much each book pays after a prize program ends.",
+    "What motivation will remain when the reward stops?"
+  ],
+  [
+    "Economics & trade-offs",
+    "Opportunity Cost",
+    "Choosing one option means giving up the value of the best available alternative.",
+    "The concert ticket is free, but attending means missing a paid shift.",
+    "What is the best thing I would give up?"
+  ],
+  [
+    "Economics & trade-offs",
+    "Sunk Cost Fallacy",
+    "Past costs that cannot be recovered can tempt us to continue a poor choice.",
+    "You sit through a film you dislike because you already paid for the ticket.",
+    "If the rest of the film were offered free right now, would I stay?"
+  ],
+  [
+    "Economics & trade-offs",
+    "Marginal Thinking",
+    "Compare the extra benefit and extra cost of one more unit.",
+    "A nearly empty train can carry another passenger for much less than the average cost per seat.",
+    "What changes if I add just one?"
+  ],
+  [
+    "Economics & trade-offs",
+    "Diminishing Marginal Returns",
+    "With other inputs fixed, each extra unit of an input may eventually add less output.",
+    "A second cook helps in a small kitchen. A fifth spends much of the shift waiting for the stove.",
+    "Which fixed resource limits the next gain?"
+  ],
+  [
+    "Economics & trade-offs",
+    "Comparative Advantage",
+    "Specializing according to lower opportunity cost can benefit both parties even when one is faster at everything.",
+    "In an hour A can edit four pages or make two charts. B can edit three pages or make one chart. A sacrifices fewer pages per chart.",
+    "Who gives up less to make each chart?"
+  ],
+  [
+    "Economics & trade-offs",
+    "Supply and Demand",
+    "Prices reflect how much buyers want and sellers offer at different prices.",
+    "A frost destroys part of the orange crop. At yesterday’s price, buyers now want more oranges than shops have.",
+    "Which side of the market changed first?"
+  ],
+  [
+    "Economics & trade-offs",
+    "Price Elasticity",
+    "Measure how strongly quantity responds to a percentage change in price.",
+    "A 10% fare increase coincides with a 2% drop in rides. With other factors stable, estimated demand elasticity is about −0.2.",
+    "How easily can people switch to an alternative?"
+  ],
+  [
+    "Economics & trade-offs",
+    "Economies of Scale",
+    "Average cost can fall as production grows, for example when fixed costs are spread across more units.",
+    "A printer charges $100 for setup. That adds $10 each to ten posters and $1 each to a hundred.",
+    "What costs stay the same as volume rises?"
+  ],
+  [
+    "Economics & trade-offs",
+    "Pareto Principle",
+    "A small share of causes may account for a large share of results. The 80/20 split is a rule of thumb.",
+    "Three of thirty software bugs generate most support requests.",
+    "Which few changes would address the largest share of complaints?"
+  ],
+  [
+    "Economics & trade-offs",
+    "Creative Destruction",
+    "Innovation creates new ways to produce value while displacing older industries.",
+    "Digital cameras opened new markets and reduced demand for film processing.",
+    "Which skills or businesses lose value when this innovation spreads?"
+  ],
+  [
+    "Systems & change",
+    "Feedback Loops",
+    "Reinforcing feedback amplifies change. Balancing feedback pushes a system back toward a target.",
+    "A popular post gets recommended more often and gains views. A thermostat cuts heating as the room warms.",
+    "Does the response amplify or counteract the original change?"
+  ],
+  [
+    "Systems & change",
+    "Stocks and Flows",
+    "A stock is an accumulated amount. Its rate of change depends on inflows minus outflows.",
+    "A library backlog grows by ten books a day if fifty arrive and forty are processed.",
+    "Which rate must change to shrink the backlog?"
+  ],
+  [
+    "Systems & change",
+    "Bottlenecks",
+    "The slowest necessary stage limits the throughput of a process.",
+    "A bakery shapes 100 rolls per hour but can bake only 60. Faster shaping just grows the queue.",
+    "Where does unfinished work pile up?"
+  ],
+  [
+    "Systems & change",
+    "Leverage Points",
+    "Changing a rule or information flow can have a large effect across a system.",
+    "Showing live waiting times lets patients choose between clinics and shifts demand away from crowded ones.",
+    "Which small change would alter many decisions?"
+  ],
+  [
+    "Systems & change",
+    "Time Delays",
+    "A lag between action and result can cause overcorrection.",
+    "You keep turning up a slow shower tap and the water eventually gets too hot.",
+    "How long should I wait before adjusting again?"
+  ],
+  [
+    "Systems & change",
+    "Path Dependence",
+    "Earlier choices constrain later options through accumulated investments or habits.",
+    "A team keeps an awkward file format because years of records and tools depend on it.",
+    "What would we choose if we were starting today?"
+  ],
+  [
+    "Systems & change",
+    "Emergence",
+    "Local interactions can produce group patterns that no individual planned.",
+    "Small braking reactions ripple backward into a traffic jam on an unobstructed road.",
+    "What simple local rules could produce this pattern?"
+  ],
+  [
+    "Systems & change",
+    "Tipping Points",
+    "Near a threshold, a small change can shift a system into a different state.",
+    "A pond absorbs nutrients for years before a small additional load helps trigger persistent algae blooms.",
+    "What evidence suggests we are near a threshold?"
+  ],
+  [
+    "Systems & change",
+    "Jevons Paradox",
+    "An efficiency gain can lower the cost of use enough that total resource consumption rises.",
+    "A more efficient pump halves energy use per liter. A farm triples irrigation, raising total energy use by half.",
+    "Will increased use outweigh the savings per use?"
+  ],
+  [
+    "Systems & change",
+    "Bullwhip Effect",
+    "Small shifts in customer demand can become larger order swings upstream.",
+    "A shop sells a few more umbrellas and orders extra stock. Its supplier interprets the larger order as a lasting surge.",
+    "Can the supplier see actual sales?"
+  ],
+  [
+    "Strategy & cooperation",
+    "Prisoner’s Dilemma",
+    "Each player individually benefits from defecting regardless of the other’s move, yet both would do better by cooperating than by both defecting.",
+    "Two firms each earn 5 if both hold prices and 2 if both cut. A lone discounter earns 7 while its rival gets 1.",
+    "What payoff would make cooperation individually attractive?"
+  ],
+  [
+    "Strategy & cooperation",
+    "Nash Equilibrium",
+    "No player can improve their outcome by changing strategy alone while others stay put.",
+    "Everyone drives on the same side. Switching sides alone would make any driver worse off.",
+    "Can anyone benefit by moving alone?"
+  ],
+  [
+    "Strategy & cooperation",
+    "Tragedy of the Commons",
+    "Individuals can gain from overusing a shared, limited resource while spreading the cost across everyone.",
+    "Each fishing boat earns more by taking extra fish until the shared stock declines.",
+    "What shared rules could keep the resource productive?"
+  ],
+  [
+    "Strategy & cooperation",
+    "Free-Rider Problem",
+    "People may enjoy a shared benefit while leaving others to pay for it.",
+    "Everyone can listen to public radio even if few listeners donate.",
+    "How can contributors be supported when access is open?"
+  ],
+  [
+    "Strategy & cooperation",
+    "Network Effects",
+    "A service’s value to each user changes as more people use it.",
+    "A messaging app becomes more useful as more classmates join.",
+    "Does another user make the service more valuable to existing users?"
+  ],
+  [
+    "Strategy & cooperation",
+    "Signaling",
+    "An observable action can convey hidden information, especially when it is harder for others to imitate.",
+    "A long warranty is cheaper for a maker whose products rarely break.",
+    "Could a low-quality provider afford the same promise?"
+  ],
+  [
+    "Strategy & cooperation",
+    "Coordination Games",
+    "The best choice depends on matching or complementing what others choose.",
+    "Two friends lose phone service at a festival. Meeting at either gate works if both pick the same one.",
+    "Which landmark would both people independently expect?"
+  ],
+  [
+    "Strategy & cooperation",
+    "Tit for Tat",
+    "In a repeated two-player dilemma, begin by cooperating and then copy the other player’s last move.",
+    "Two teams share notes until one stops. The other withholds notes for one round and resumes after cooperation returns.",
+    "Could a misunderstanding trigger repeated retaliation?"
+  ],
+  [
+    "Strategy & cooperation",
+    "Red Queen Effect",
+    "Competition can require continuous improvement just to maintain a relative position.",
+    "Every runner in a league trains harder. Times improve while rankings stay the same.",
+    "Is progress being measured against a moving benchmark?"
+  ],
+  [
+    "Strategy & cooperation",
+    "Zero-Sum and Positive-Sum Games",
+    "In a zero-sum game one player’s gain exactly offsets another’s loss. Cooperation can also create gains for both.",
+    "Splitting a fixed cash prize redistributes money. Sharing study notes can improve both students’ scores.",
+    "Can we increase the total benefit before dividing it?"
+  ],
+  [
+    "Probability & statistics",
+    "Bayesian Updating",
+    "Revise an initial probability using how likely the evidence is under competing explanations.",
+    "A rare coin and a common coin look alike. A mark found more often on rare coins raises the odds of rarity, but the starting odds still matter.",
+    "How much more likely is this evidence if my theory is true?"
+  ],
+  [
+    "Probability & statistics",
+    "Base Rates",
+    "Start with how often something occurs in a relevant group before weighing individual clues.",
+    "Only 1 in 100 parcels is damaged. A scanner that catches that parcel but flags 9 intact ones produces mostly false alarms.",
+    "What fraction of flagged parcels are actually damaged?"
+  ],
+  [
+    "Probability & statistics",
+    "Expected Value",
+    "Multiply each outcome by its probability and add the results to estimate the average payoff.",
+    "A fair coin pays $6 for heads and $0 for tails. The average payout is $3 before the entry fee.",
+    "Can I afford the possible loss even if the average is favorable?"
+  ],
+  [
+    "Probability & statistics",
+    "Regression to the Mean",
+    "When measurements include random variation, extreme observations tend to be followed by less extreme ones.",
+    "After a personal record aided by a tailwind, a runner returns closer to their usual time.",
+    "Would some improvement or decline happen without intervention?"
+  ],
+  [
+    "Probability & statistics",
+    "Law of Large Numbers",
+    "Under suitable conditions, a sample average tends toward the expected value as observations accumulate.",
+    "Seven heads in ten fair tosses is unremarkable. A heads rate of 70% in ten thousand tosses would be surprising.",
+    "How much evidence supports this average?"
+  ],
+  [
+    "Probability & statistics",
+    "Survivorship Bias",
+    "Studying only the cases that made it through a selection process hides important failures.",
+    "You copy the habits of successful founders without checking how many failed founders had the same habits.",
+    "Which missing cases would change the story?"
+  ],
+  [
+    "Probability & statistics",
+    "Simpson’s Paradox",
+    "A trend within each subgroup can reverse when groups with different proportions are combined.",
+    "A tutor has higher pass rates at both levels but teaches mostly advanced learners facing a harder test, lowering the combined rate.",
+    "Do the groups have comparable mixes of cases?"
+  ],
+  [
+    "Probability & statistics",
+    "Gambler’s Fallacy",
+    "A run of independent outcomes does not make the opposite result due.",
+    "After six heads, a fair independent coin toss still has a 50% chance of tails.",
+    "Does the previous outcome physically change the next one?"
+  ],
+  [
+    "Probability & statistics",
+    "Fat Tails",
+    "Some distributions give extreme outcomes much higher probabilities than a normal curve would suggest.",
+    "A handful of unusually long delays dominate a shipping company’s compensation costs.",
+    "How much of the total comes from extreme cases?"
+  ],
+  [
+    "Probability & statistics",
+    "Selection Bias",
+    "The process that determines who enters a sample can distort conclusions about the wider population.",
+    "A survey at a bicycle rack overestimates how many students cycle to school.",
+    "Who had little chance of being included?"
+  ],
+  [
+    "Evidence & causality",
+    "Correlation and Causation",
+    "Two things moving together does not establish that one causes the other.",
+    "Ice cream sales and sunburns both increase in summer. Sunny weather can increase both.",
+    "What common cause could explain the association?"
+  ],
+  [
+    "Evidence & causality",
+    "Counterfactual Thinking",
+    "Evaluate a cause by considering what would have happened without it.",
+    "A shop earns more after an ad campaign, but a similar shop without ads sees the same holiday surge.",
+    "What comparison best approximates the alternative history?"
+  ],
+  [
+    "Evidence & causality",
+    "Reverse Causality",
+    "The direction of influence may run opposite to the one assumed.",
+    "Students who receive tutoring have lower marks because low marks prompt families to seek tutoring.",
+    "Which event happened first?"
+  ],
+  [
+    "Evidence & causality",
+    "Randomized Experiments",
+    "Random assignment helps make comparison groups similar on average, including on factors we cannot measure.",
+    "A teacher randomly assigns students to two practice methods and gives everyone the same final test.",
+    "Could different dropout rates distort the comparison?"
+  ],
+  [
+    "Evidence & causality",
+    "Falsifiability",
+    "An empirical hypothesis should specify observations that could count against it.",
+    "A claim that every swan is white can be challenged by a single verified black swan.",
+    "What observation would make me revise the claim?"
+  ],
+  [
+    "Evidence & causality",
+    "Occam’s Razor",
+    "When explanations fit the evidence equally well, prefer the one requiring fewer unsupported assumptions.",
+    "Three lamps go dark at once. A shared power cut is a simpler first explanation than three independent bulb failures.",
+    "Does the extra assumption explain any new evidence?"
+  ],
+  [
+    "Evidence & causality",
+    "Hanlon’s Razor",
+    "Consider mistakes or misunderstandings before attributing deliberate harm. Check the evidence either way.",
+    "A classmate leaves you off an invitation. They may have used an outdated contact list.",
+    "What ordinary error could explain this?"
+  ],
+  [
+    "Evidence & causality",
+    "Absence of Evidence",
+    "A missing observation weighs against a claim to the extent that we would expect to detect it if true.",
+    "No footprints in fresh snow tell you more about recent visitors than no footprints on pavement.",
+    "Would the evidence normally be visible?"
+  ],
+  [
+    "Evidence & causality",
+    "Burden of Proof",
+    "The person advancing a claim generally owes reasons for accepting it.",
+    "A seller says a bracelet improves memory and asks skeptics to prove it cannot work.",
+    "What evidence has the seller provided?"
+  ],
+  [
+    "Evidence & causality",
+    "Triangulation",
+    "Compare independent methods or sources with different weaknesses to test a conclusion.",
+    "To estimate traffic, compare roadside counts, transit records and household travel diaries.",
+    "Do these sources secretly rely on the same data?"
+  ],
+  [
+    "Reasoning tools",
+    "First Principles Thinking",
+    "Break a problem down to basic constraints and rebuild a solution from them.",
+    "A class needs everyone to see a demonstration. Instead of buying a larger room, it uses a camera and existing screens.",
+    "Which requirements are essential and which are habits?"
+  ],
+  [
+    "Reasoning tools",
+    "Inversion",
+    "Work backward from an unwanted outcome to identify what to prevent.",
+    "To plan a reliable event, list ways it could fail, then reserve backup equipment and confirm speakers.",
+    "What would almost guarantee failure?"
+  ],
+  [
+    "Reasoning tools",
+    "Map and Territory",
+    "A representation simplifies reality and can omit details important to a decision.",
+    "A transit map shows two stations side by side even though a river separates their entrances.",
+    "Which detail did this model leave out?"
+  ],
+  [
+    "Reasoning tools",
+    "Circle of Competence",
+    "Distinguish what you understand well from areas where you cannot reliably judge quality.",
+    "A skilled programmer asks an accountant to review a tax decision.",
+    "Where does my ability to check the answer end?"
+  ],
+  [
+    "Reasoning tools",
+    "Deductive Reasoning",
+    "A valid deduction guarantees the conclusion if its premises are true.",
+    "Every book on this shelf is a dictionary. This book is on the shelf. It follows that this book is a dictionary.",
+    "Could the premises be true and the conclusion false?"
+  ],
+  [
+    "Reasoning tools",
+    "Inductive Reasoning",
+    "Use observations to support a broader conclusion with some uncertainty.",
+    "A bus arrived late on eight of ten weekdays. You expect it may be late tomorrow.",
+    "How representative were those ten days?"
+  ],
+  [
+    "Reasoning tools",
+    "Abductive Reasoning",
+    "Compare candidate explanations and infer which best accounts for the evidence.",
+    "The lawn is wet but the road is dry. A sprinkler fits the pattern better than widespread rain.",
+    "What clue would distinguish the two explanations?"
+  ],
+  [
+    "Reasoning tools",
+    "Socratic Questioning",
+    "Use focused questions to uncover definitions, assumptions and implications.",
+    "Someone claims equal treatment is always fair. You ask whether every patient should receive the same medicine.",
+    "What does the key word mean in this case?"
+  ],
+  [
+    "Reasoning tools",
+    "Steelmanning",
+    "State the strongest fair version of an opposing argument before responding.",
+    "Before defending later school hours, you explain the strongest concerns about childcare and bus schedules.",
+    "Would a thoughtful opponent recognize their argument?"
+  ],
+  [
+    "Reasoning tools",
+    "Thought Experiments",
+    "Imagine a controlled scenario to test a principle or reveal a hidden assumption.",
+    "In the Ship of Theseus, each plank is replaced over time. Is the resulting ship the same one?",
+    "Which change would alter your judgment of identity?"
+  ],
+  [
+    "Cognitive biases",
+    "Confirmation Bias",
+    "We may seek or interpret evidence in ways that favor existing beliefs.",
+    "You read glowing reviews of the laptop you chose and dismiss every critical review as unfair.",
+    "What would I look for if I believed the opposite?"
+  ],
+  [
+    "Cognitive biases",
+    "Anchoring Effect",
+    "An initial number can pull later estimates toward it even when it is irrelevant.",
+    "A jacket marked down from $300 to $120 feels cheap before you compare similar jackets.",
+    "What would I estimate without seeing the first number?"
+  ],
+  [
+    "Cognitive biases",
+    "Availability Heuristic",
+    "We may estimate frequency by how easily examples come to mind.",
+    "After watching several news stories about lost luggage, you overestimate the chance of losing your bag.",
+    "What do the actual rates show?"
+  ],
+  [
+    "Cognitive biases",
+    "Loss Aversion",
+    "In many settings a loss feels more consequential than an equal gain relative to a reference point.",
+    "Losing a $20 voucher hurts more than finding one pleased you.",
+    "What reference point makes this feel like a loss?"
+  ],
+  [
+    "Cognitive biases",
+    "Framing Effect",
+    "Different descriptions of equivalent information can change a choice.",
+    "A 90% survival rate sounds more reassuring than a 10% mortality rate for the same group and period.",
+    "Would I choose differently if the wording were reversed?"
+  ],
+  [
+    "Cognitive biases",
+    "Halo Effect",
+    "A favorable impression in one area can spill into unrelated judgments.",
+    "A charismatic speaker receives high ratings for accuracy before anyone checks the claims.",
+    "How would I judge an anonymous transcript?"
+  ],
+  [
+    "Cognitive biases",
+    "Fundamental Attribution Error",
+    "We may overemphasize personal traits and underweight circumstances when explaining other people’s behavior.",
+    "You assume a late classmate is careless before learning their bus broke down.",
+    "What pressures might I be overlooking?"
+  ],
+  [
+    "Cognitive biases",
+    "Hindsight Bias",
+    "Knowing an outcome can make it seem more predictable than it appeared beforehand.",
+    "After an upset victory, fans say the warning signs were obvious despite predicting the opposite.",
+    "What did I write down before the result?"
+  ],
+  [
+    "Cognitive biases",
+    "Dunning–Kruger Effect",
+    "In some tasks, low performers overestimate their relative skill. Poor self-assessment and statistical effects can both contribute.",
+    "A novice puzzle solver ranks themselves near the top before seeing the answer key and class scores.",
+    "How well do my predictions match independent feedback?"
+  ],
+  [
+    "Cognitive biases",
+    "Status Quo Bias",
+    "The current arrangement can attract preference simply because it is already in place.",
+    "You keep a costly subscription plan even when switching is free and the cheaper plan meets your needs.",
+    "Which plan would I choose as a new customer?"
+  ],
+  [
+    "Decisions & risk",
+    "Margin of Safety",
+    "Leave a buffer between what you expect to need and what you can afford.",
+    "You budget 45 minutes for a journey that usually takes 30.",
+    "How much error can my plan absorb?"
+  ],
+  [
+    "Decisions & risk",
+    "Premortem",
+    "Imagine a plan has already failed and ask each participant to explain why.",
+    "Before a group presentation, students imagine a disastrous launch and realize nobody has checked the projector connection.",
+    "What failure are we reluctant to mention today?"
+  ],
+  [
+    "Decisions & risk",
+    "Reversible Decisions",
+    "Match the effort spent deciding to how difficult the choice is to undo.",
+    "Trying a new timetable for a week needs less evidence than signing a five-year lease.",
+    "How costly would reversal be?"
+  ],
+  [
+    "Decisions & risk",
+    "Decision Trees",
+    "Map choices, uncertain events and outcomes in sequence to compare possible paths.",
+    "An organizer compares renting a tent now with paying a higher price later if rain is forecast.",
+    "Which decision can wait for new information?"
+  ],
+  [
+    "Decisions & risk",
+    "Value of Information",
+    "Additional evidence is valuable when it can improve a decision enough to justify its cost.",
+    "A mechanic charges $40 for an inspection that could save you from buying a damaged bicycle.",
+    "Would any possible result change what I do?"
+  ],
+  [
+    "Decisions & risk",
+    "Minimax Regret",
+    "Choose the option whose worst missed opportunity across possible scenarios is smallest.",
+    "A shop compares how much profit it would miss with small, medium or large orders under low and high demand.",
+    "How far behind the best choice could each option finish?"
+  ],
+  [
+    "Decisions & risk",
+    "Satisficing",
+    "Set acceptable criteria and stop searching once an option meets them when further search is costly.",
+    "You book the first room within budget and walking distance that has good safety reviews.",
+    "What would make an option good enough?"
+  ],
+  [
+    "Decisions & risk",
+    "Explore–Exploit Trade-Off",
+    "Balance learning about unfamiliar options with benefiting from the best one you already know.",
+    "Early in term you try several study spaces. During exams you return to the quietest one.",
+    "How many future decisions could benefit from exploring now?"
+  ],
+  [
+    "Decisions & risk",
+    "Black Swan",
+    "An extreme event outside ordinary expectations can have a huge impact and seem explainable afterward.",
+    "A shop depends on one platform that unexpectedly closes overnight. A separate customer list helps it recover.",
+    "Which single assumption could put everything at risk?"
+  ],
+  [
+    "Decisions & risk",
+    "Planning Fallacy",
+    "We often underestimate time or costs by focusing on the ideal plan and overlooking comparable past results.",
+    "A student expects to finish an essay in two hours despite the last four essays taking five.",
+    "How long did similar projects actually take?"
+  ],
+  [
+    "Growth & learning",
+    "Compounding",
+    "Gains accumulate on earlier gains when they are reinvested.",
+    "At 10% annual growth, $100 becomes $110 and then $121 after two years.",
+    "Does each gain increase the base for the next one?"
+  ],
+  [
+    "Growth & learning",
+    "Exponential Growth",
+    "A quantity growing by a constant positive percentage adds larger absolute amounts over equal intervals.",
+    "A newsletter that doubles weekly grows from 100 to 200 to 400 subscribers.",
+    "What limits could eventually slow this rate?"
+  ],
+  [
+    "Growth & learning",
+    "Logistic Growth",
+    "Growth can start slowly, accelerate and then slow as a population approaches a limit.",
+    "An app spreads rapidly through a school until almost everyone has joined.",
+    "How much room for growth remains?"
+  ],
+  [
+    "Growth & learning",
+    "Natural Selection",
+    "Heritable differences that affect reproductive success can change the frequency of traits across generations.",
+    "Beetles that blend into tree bark are less often eaten and leave more offspring on average.",
+    "Which inherited trait affects reproductive success here?"
+  ],
+  [
+    "Growth & learning",
+    "Spaced Repetition",
+    "Revisit material across separated sessions to strengthen long-term retention.",
+    "You review capitals after one day, three days and a week, adjusting intervals after mistakes.",
+    "When should I revisit the hardest items?"
+  ],
+  [
+    "Growth & learning",
+    "Retrieval Practice",
+    "Trying to recall information from memory and checking the answer can improve later recall.",
+    "You close an atlas, name countries on a blank map and check missed answers.",
+    "What can I reconstruct without looking?"
+  ],
+  [
+    "Growth & learning",
+    "Interleaving",
+    "Mix related problem types so you practice choosing the right approach.",
+    "A geometry set alternates area, perimeter and volume questions without naming the formula.",
+    "Which clue tells me what method applies?"
+  ],
+  [
+    "Growth & learning",
+    "Deliberate Practice",
+    "Target a specific weakness with focused repetition and informative feedback.",
+    "A pianist isolates two difficult bars, plays them slowly and checks the rhythm against a metronome.",
+    "What precise mistake will I work on next?"
+  ],
+  [
+    "Growth & learning",
+    "Feynman Technique",
+    "Explain an idea in simple language, identify gaps, study them and try again.",
+    "While explaining tides to a child, you realize you cannot explain why many coasts see two high tides a day.",
+    "Where did I hide a gap behind jargon?"
+  ],
+  [
+    "Growth & learning",
+    "Chunking",
+    "Group individual items into meaningful units to reduce the number of things held in working memory.",
+    "A chess player recognizes a familiar opening pattern instead of memorizing every piece separately.",
+    "Which items form a meaningful group?"
+  ]
+];
+  const get = id => document.getElementById(id);
+  const search = get('search'), category = get('category'), models = get('models');
+  const normalize = text => text.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+  const topics = new Set(data.map(row => row[0]));
+  for (const topic of topics) category.add(new Option(topic,topic));
+  get('summary').textContent = data.length+' models across '+topics.size+' topics';
+  const index = data.map(row => normalize(row.join(' ')));
+  const slugs = data.map(row => normalize(row[1]).replaceAll(' ','-'));
+  const compact = matchMedia('(max-width: 760px)');
+  function resize(){models.size = compact.matches ? 1 : 11}
+  compact.addEventListener('change',resize);
+  resize();
+
+  function show(i){
+    models.selectedIndex = i;
+    const id = Number(models.value);
+    const row = data[id];
+    ['topic','name','definition','example','question'].forEach((key,j) => get(key).textContent = row[j]);
+    window.PolymathTree?.profile('mind:'+slugs[id], document.querySelector('.library article'));
+    get('position').textContent = (i+1)+' / '+models.length;
+    if (location.hash !== '#'+slugs[id]) history.replaceState(null,'','#'+slugs[id]);
+  }
+  function filter(){
+    const words = normalize(search.value).split(' ');
+    const selected = slugs.indexOf(location.hash.slice(1));
+    models.replaceChildren();
+    data.forEach(([topic,name],id) => {
+      if ((!category.value || topic === category.value) && words.every(word => index[id].includes(word)))
+        models.add(new Option(name,String(id)));
+    });
+    const n = models.length;
+    get('count').textContent = n+(n===1?' model':' models');
+    models.hidden = !n;
+    document.querySelector('.library article').hidden = !n;
+    get('empty').hidden = !!n;
+    for (const button of document.querySelectorAll('.controls button')) button.disabled = n < 2;
+    if (n){
+      models.value = String(selected);
+      show(Math.max(0,models.selectedIndex));
+    }
+  }
+  function move(offset){show((models.selectedIndex+offset+models.length)%models.length)}
+  get('next').onclick = () => move(1);
+  get('previous').onclick = () => move(-1);
+  get('random').onclick = () => move(1+Math.floor(Math.random()*(models.length-1)));
+  models.onchange = () => show(models.selectedIndex);
+  search.oninput = category.onchange = filter;
+  get('clear').onclick = () => {search.value = category.value = ''; filter(); search.focus()};
+  window.addEventListener('hashchange', () => {search.value = category.value = '';filter()});
+  filter();
+})();
+</script>
 <footer><div class="wrap"><nav aria-label="Project information" class="project-links"><a href="project/about.html">About</a> <a href="project/methodology.html">Methodology</a> <a href="project/validation.html">Validation report</a> <a href="project/sources.html">Sources &amp; licences</a> <a href="project/privacy.html">Privacy</a> <a href="project/cite.html">Cite Polymath</a> <a href="https://github.com/eerie6/polymath-geography">GitHub</a></nav></div></footer>
 <script>
 document.getElementById('polymath-topic').onchange=function(){

@@ -1,0 +1,17 @@
+{
+  "id": "breathing",
+  "title": "How a breath moves the chest",
+  "links": {
+    "body:left-lung": ["body:diaphragm"],
+    "body:right-lung": ["body:diaphragm"],
+    "body:diaphragm": ["body:group-intercostals", "body:spinal-cord"],
+    "body:group-intercostals": ["body:group-ribs"],
+    "body:group-ribs": ["body:group-spine-thoracic"]
+  },
+  "notes": {
+    "body:diaphragm": "When you breathe in, the diaphragm contracts and moves down. The chest expands, pressure inside the lungs falls below the pressure outside, and air flows in.",
+    "body:spinal-cord": "Signals to the diaphragm travel through nerves that arise from the neck region of the spinal cord.",
+    "body:group-intercostals": "The external intercostal muscles help lift the ribs as you inhale.",
+    "body:group-ribs": "Run your fingers along a rib toward your back. Its rear end meets the thoracic spine."
+  }
+}

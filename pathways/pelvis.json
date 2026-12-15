@@ -1,0 +1,10 @@
+{
+  "id": "pelvis",
+  "title": "Bones of the pelvis",
+  "links": {
+    "body:group-pelvis": ["body:left-hip-bone", "body:right-hip-bone", "body:sacrum", "body:coccyx"]
+  },
+  "notes": {
+    "body:group-pelvis": "The two hip bones meet at the front and join the sacrum at the back. The coccyx sits below the sacrum."
+  }
+}

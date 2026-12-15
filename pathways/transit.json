@@ -1,0 +1,50 @@
+{
+  "id": "transit",
+  "title": "Finding your way",
+  "links": {
+    "geo:JPN": [
+      "link:route"
+    ],
+    "link:route": [
+      "body:eyes"
+    ],
+    "body:eyes": [
+      "body:optic-nerves"
+    ],
+    "body:optic-nerves": [
+      "body:brain"
+    ],
+    "body:brain": [
+      "mind:map-and-territory"
+    ],
+    "mind:map-and-territory": [
+      "link:representation"
+    ]
+  },
+  "concepts": {
+    "link:route": {
+      "name": "Reading a map",
+      "study": "geo:JPN",
+      "requires": [
+        "geo:JPN"
+      ],
+      "text": "A schematic map of Tokyo’s rail lines helps riders find transfers. Its spacing can distort the actual distance between stations."
+    },
+    "link:representation": {
+      "name": "Representation",
+      "study": "mind:map-and-territory",
+      "requires": [
+        "link:route",
+        "body:brain",
+        "mind:map-and-territory"
+      ],
+      "text": "Visual signals travel through the optic nerves to the brain. When we read a transit diagram, we use a simplified representation and can mistake its layout for physical distance."
+    }
+  },
+  "notes": {
+    "geo:JPN": "What can a diagram of Tokyo’s rail lines tell you?",
+    "body:eyes": "How does the shape of a station marker become a signal?",
+    "body:optic-nerves": "Follow visual signals from the retina toward the brain.",
+    "body:brain": "Where do we interpret the symbols we see?"
+  }
+}

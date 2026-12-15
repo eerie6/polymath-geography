@@ -1,0 +1,17 @@
+{
+  "id": "incentives",
+  "title": "Sharing a fishery",
+  "links": {
+    "geo:ISL": ["mind:tragedy-of-the-commons"],
+    "mind:tragedy-of-the-commons": ["mind:externalities", "mind:unintended-consequences"],
+    "mind:unintended-consequences": ["mind:cobra-effect", "mind:second-order-thinking"],
+    "mind:second-order-thinking": ["mind:stocks-and-flows"]
+  },
+  "notes": {
+    "geo:ISL": "Fishing is a major industry in Iceland. Imagine what could happen in a fishery if every boat could take as much as it wanted.",
+    "mind:tragedy-of-the-commons": "Each boat keeps the income from its extra catch. All boats share the future cost of fewer fish. Rules about access and catch can change that incentive.",
+    "mind:unintended-consequences": "A hypothetical rule caps the number of days at sea. Crews might invest in larger boats and catch more each day. What happens to total catch?",
+    "mind:cobra-effect": "A rule can reward behavior that makes the original problem worse. In the fishing example, that would happen if larger boats raised total catch above its previous level.",
+    "mind:second-order-thinking": "Consider how crews might respond to a rule. The size of the fish population depends on births, deaths, movement and the total catch."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "grasp",
+  "title": "Picking up a pencil",
+  "links": {
+    "body:brain": ["body:spinal-cord"],
+    "body:spinal-cord": ["body:median-nerves"],
+    "body:median-nerves": ["body:opponens-pollicis"],
+    "body:opponens-pollicis": ["body:group-hand"],
+    "body:group-hand": ["body:group-forearm", "body:flexor-digitorum-profundus"]
+  },
+  "notes": {
+    "body:median-nerves": "A motor command travels from the brain through the spinal cord. A branch of the median nerve carries the final signal to a muscle that turns the thumb toward the fingers.",
+    "body:opponens-pollicis": "Touch your thumb to a fingertip. The thumb turns across the palm, making a precision grip possible.",
+    "body:group-hand": "Some of the muscles moving your fingers are in your forearm. Their long tendons cross the wrist."
+  }
+}

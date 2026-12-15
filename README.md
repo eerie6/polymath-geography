@@ -6,7 +6,11 @@ Polymath is a free, interactive educational platform designed to cultivate well-
 
 **Learn broadly. Think critically. Connect everything.**
 
-Geography and Anatomy are available now. Astronomy, History, and Philosophy and Reasoning are in development.
+Geography, Anatomy and the Philosophy and Reasoning mental models library are available now. Astronomy and History are in development.
+
+The [knowledge tree](docs/connections/tree.html) connects the three subjects in one searchable network. Open a topic, read its profile or a short text in the relevant subject, and mark it studied. Save & transfer offers optional device storage and a portable JSON file. Personal cloud backups use the student's own synced folder and require a manual export and import.
+
+Build with `python3 build_site.py` and serve with `python3 -m http.server 3000 --directory docs`. The build refreshes `catalog.js` from the subject data and `paths.js` from the [pathway files](pathways/README.md). Run `python3 -m unittest test_learning_graph`. With Playwright installed, the server running and CHROMIUM_PATH set to Chromium, run `node check_knowledge_tree.cjs` and `node check_mental_models.cjs`. The standalone Geography and Anatomy downloads remain separate.
 
 [Geography](https://eerie6.github.io/polymath-geography/) · [Anatomy](https://eerie6.github.io/polymath-geography/anatomy.html) · [Methods and contributions](METHODOLOGY.md) · [Validation report](VALIDATION.md) · [Citation](CITATION.cff)
 

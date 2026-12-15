@@ -1,0 +1,42 @@
+{
+  "id": "heat",
+  "title": "Cooling down",
+  "links": {
+    "geo:EGY": [
+      "body:skin"
+    ],
+    "body:skin": [
+      "link:evaporation"
+    ],
+    "link:evaporation": [
+      "mind:feedback-loops"
+    ],
+    "mind:feedback-loops": [
+      "link:cooling"
+    ]
+  },
+  "concepts": {
+    "link:evaporation": {
+      "name": "Evaporation",
+      "study": "body:skin",
+      "requires": [
+        "body:skin"
+      ],
+      "text": "When sweat evaporates, it takes heat away from skin. In very humid air, less sweat can evaporate under otherwise equal conditions."
+    },
+    "link:cooling": {
+      "name": "Temperature control",
+      "study": "mind:feedback-loops",
+      "requires": [
+        "link:evaporation",
+        "mind:feedback-loops",
+        "geo:EGY"
+      ],
+      "text": "On a hot day, rising body temperature can trigger sweating. Cooling reduces the need for further sweating. This is negative feedback."
+    }
+  },
+  "notes": {
+    "geo:EGY": "How does your body respond to a hot afternoon?",
+    "body:skin": "Think of hot, dry conditions in the Egyptian desert. What can happen to sweat on exposed skin?"
+  }
+}

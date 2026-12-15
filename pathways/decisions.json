@@ -1,0 +1,15 @@
+{
+  "id": "decisions",
+  "title": "Choosing a train",
+  "links": {
+    "mind:map-and-territory": ["mind:value-of-information"],
+    "mind:value-of-information": ["mind:opportunity-cost", "mind:base-rates"],
+    "mind:base-rates": ["mind:availability-heuristic"]
+  },
+  "notes": {
+    "mind:map-and-territory": "Two train routes look equally short on a diagram. One has a long transfer. A timetable can change which route you choose.",
+    "mind:value-of-information": "Checking for delays takes two minutes. Would you change trains if your usual service was running late? If the answer is yes, the information could save you time.",
+    "mind:opportunity-cost": "An express ticket costs more. Compare what you could do with the time saved against what else you could buy with that money.",
+    "mind:base-rates": "A memorable breakdown can make a route feel unreliable. Check the fraction of scheduled trains that actually arrived late."
+  }
+}

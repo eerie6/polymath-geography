@@ -1,0 +1,32 @@
+{
+  "id": "test",
+  "title": "Testing an explanation",
+  "links": {
+    "geo:NPL": [
+      "body:left-lung"
+    ],
+    "body:left-lung": [
+      "link:alveoli"
+    ],
+    "link:alveoli": [
+      "link:gradient"
+    ],
+    "link:gradient": [
+      "mind:counterfactual-thinking"
+    ]
+  },
+  "concepts": {
+    "link:gradient": {
+      "name": "Pressure difference",
+      "study": "body:left-lung",
+      "requires": [
+        "link:alveoli"
+      ],
+      "text": "Oxygen normally diffuses from the higher oxygen partial pressure in the alveoli to the lower one in arriving blood."
+    }
+  },
+  "notes": {
+    "geo:NPL": "Would the same changes happen in a pressurized room?",
+    "mind:counterfactual-thinking": "Imagine a sealed room in the mountains with sea-level air pressure and the same oxygen fraction. The air inside has sea-level oxygen pressure even at high elevation. This comparison isolates the effect of pressure."
+  }
+}

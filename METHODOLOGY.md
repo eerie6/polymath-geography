@@ -36,7 +36,15 @@ The female reference uses [open-anatomy-3d](https://github.com/MervinR07/open-an
 
 ## Philosophy and Reasoning
 
-*Work in progress*
+The mental models library groups reasoning tools, biases and effects by topic. Each entry pairs a definition with an illustrative scenario and a question for discussion. The collection is curated and open to expansion. Rules of thumb depend on context. The examples are teaching scenarios and do not establish historical or experimental claims.
+
+## Interdisciplinary learning
+
+The [knowledge tree](docs/connections/tree.html) brings countries, anatomy profiles, reasoning models and short readings together. Students can search the full network or just their unlocked topics. For example, Japan leads to a reading about a Tokyo rail map. From there, the route goes through the eyes, optic nerves and brain to the distinction between a map and the territory it represents.
+
+Learning links are hand-written. A link can express a sequence, comparison or prerequisite. For example, the link between a canal and an artery is an analogy. Related topics also use land borders and groupings such as continents, body systems and reasoning categories. Distance on the map has no quantitative meaning. Suggestions use recent study, the direction of the links and any missing prerequisites.
+
+Profiles are available in any order. Some readings require earlier topics. Either lung or kidney can satisfy the corresponding prerequisite, and each side keeps its own study record. Readings appear alongside the relevant profile and have their own Mark studied button. Explicit study and correct recall count toward the tree. Viewing a page or revealing an answer alone earns no credit. Each topic keeps its strongest evidence and most recent activity date.
 
 ## Evidence and interpretation
 

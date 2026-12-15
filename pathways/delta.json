@@ -1,0 +1,50 @@
+{
+  "id": "delta",
+  "title": "Water in, water out",
+  "links": {
+    "geo:BGD": [
+      "link:delta"
+    ],
+    "link:delta": [
+      "body:left-kidney"
+    ],
+    "body:left-kidney": [
+      "body:ureters"
+    ],
+    "body:ureters": [
+      "body:urinary-bladder"
+    ],
+    "body:urinary-bladder": [
+      "mind:stocks-and-flows"
+    ],
+    "mind:stocks-and-flows": [
+      "link:balance"
+    ]
+  },
+  "concepts": {
+    "link:delta": {
+      "name": "River delta",
+      "study": "geo:BGD",
+      "requires": [
+        "geo:BGD"
+      ],
+      "text": "Large parts of Bangladesh lie on a low delta. Inflow, drainage and the amount of water already present all affect flooding."
+    },
+    "link:balance": {
+      "name": "Water balance",
+      "study": "mind:stocks-and-flows",
+      "requires": [
+        "body:urinary-bladder",
+        "mind:stocks-and-flows",
+        "link:delta"
+      ],
+      "text": "A floodplain and a bladder both store water-based fluid. The analogy is about accounting for flows. The bladder has muscular and neural controls a floodplain lacks."
+    }
+  },
+  "notes": {
+    "geo:BGD": "Compare water storage on a floodplain and in the urinary system.",
+    "body:left-kidney": "Switch from a landscape to the body. The kidneys make urine and help regulate water balance.",
+    "body:ureters": "Trace the route of urine from the kidneys to the bladder.",
+    "body:urinary-bladder": "What is stored here, and what controls when it leaves?"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "hormones",
+  "title": "Hormones as messengers",
+  "links": {
+    "link:water-conservation": ["body:pituitary-gland"],
+    "body:pituitary-gland": ["body:ovaries", "body:testes", "body:thyroid-gland"]
+  },
+  "notes": {
+    "body:pituitary-gland": "The back of the pituitary releases vasopressin made in the brain. The front makes other hormones that act on glands such as the thyroid, ovaries and testes."
+  }
+}

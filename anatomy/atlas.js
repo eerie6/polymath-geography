@@ -82,9 +82,10 @@ function profile(r){
  <a href="${r.scene==='female'?'https://github.com/MervinR07/open-anatomy-3d':r.scene==='body'?'https://github.com/authorOd/3d-anatomy-atlas/tree/main/packages/data/releases/1.2.0':'https://humanatlas.io/3d-reference-library'}" target="_blank" rel="noopener">Model source</a>
  <img src="<!--FOOTER_CAT-->" width="112" height="112" alt=""></div></div>`;
  const marked=()=>{$('mark').textContent=learned.has(r.id)?'✓ Studied':'Mark studied';stats()};
- marked();$('mark').onclick=()=>{if(learned.has(r.id))learned.delete(r.id);else learned.add(r.id);save('learned',[...learned]);marked()};
+ marked();$('mark').onclick=()=>{if(learned.has(r.id))learned.delete(r.id);else learned.add(r.id);save('learned',[...learned]);if(learned.has(r.id))window.PolymathTree?.earn('body:'+r.id);marked()};
  $('card').querySelectorAll('[data-peer]').forEach(b=>b.onclick=()=>go(all[b.dataset.peer]));
  $('practice').onclick=()=>{$('mode').value='label';selectSystem(r.system)};
+ window.PolymathTree?.profile('body:'+r.id,$('card').querySelector('.section-head'),true);
  mount(r,'profile');
 }
 // Project the requested structure alone, then remove only layers hiding it.
@@ -397,7 +398,7 @@ function round(){
   session.answered=true;clearTimeout(pending);
   const ok=!reveal&&sameAnswer(r,value,answer);
   if(reveal)resetAnswerTimer();else scoreQuizAnswer(ok);
-  if(ok)session.correct++;
+  if(ok){session.correct++;window.PolymathTree?.earn('body:'+r.id,'recall')}
   if($('wait'))$('wait').hidden=true;
   if($('entry'))$('entry').hidden=true;
   if($('choices')){
@@ -445,6 +446,7 @@ function blankRound(){
  function complete(reveal){
   if(finished)return;
   pause();finished=true;clearInterval(clock);
+  if(!reveal)window.PolymathTree?.earn('body:'+r.id,'recall');
   s.history.push({id:r.id,name:r.name,ms:s.times[r.id],reveal});save('sequence',s.history);
   $('entry').hidden=$('reveal').hidden=true;$('skip').textContent='Next →';
   $('feedback').innerHTML='<strong>'+(reveal?'Revealed':'Correct!')+' · '+esc(r.name)+'</strong><p>'+esc(r.role)+'</p>';

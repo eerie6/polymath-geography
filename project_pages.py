@@ -48,7 +48,8 @@ TOPICS = {
     'astronomy': 'Astronomy', 'history': 'History',
     'philosophy-and-reasoning': 'Philosophy and Reasoning',
 }
-UPCOMING = list(TOPICS)[2:]
+EXTRA_TOPICS = list(TOPICS)[2:]
+UPCOMING = ('astronomy', 'history')
 MISSION = 'Polymath is a free, interactive educational platform designed to cultivate well-rounded individuals through interdisciplinary learning, active recall, scientific literacy and critical reasoning.'
 MOTTO = 'Learn broadly. Think critically. Connect everything.'
 PILLARS = {
@@ -73,13 +74,69 @@ def upcoming_links():
     return ' '.join(f'<a href="../{slug}.html">{TOPICS[slug]}</a>' for slug in UPCOMING)
 
 
-def upcoming_options(current=None):
-    return ''.join(f'<option value="{slug}"{" selected" if current == slug else ""}>Polymath {TOPICS[slug]}{" " if current == slug else " · Work in progress"}</option>' for slug in UPCOMING)
+def topic_options(current=None):
+    options = []
+    for slug in EXTRA_TOPICS:
+        selected = ' selected' if current == slug else ''
+        suffix = ' · Work in progress' if not selected and slug in UPCOMING else ''
+        options.append(f'<option value="{slug}"{selected}>Polymath {TOPICS[slug]}{suffix}</option>')
+    return ''.join(options)
+
+
+LEARNING_ASSETS = """<link rel="stylesheet" href="connections/subjects.css">
+<script src="connections/progress.js"></script><script src="connections/paths.js"></script><script src="connections/shared.js"></script><script src="connections/subjects.js"></script>"""
+
+
+def tree_catalog(models):
+    # Keep search terms and short previews separate from full subject pages.
+    countries = json.loads(read('Geography Study Kit/countries.json'))
+    names = {r['name']: r['iso'] for r in countries}
+    catalog = {'geo:'+r['iso']: [r['name'], r['continent'],
+               ['geo:'+names[n] for n in r['neighbors'] if n in names],
+               r['capital'], ' '.join([r['language'], r['currency'], r['why_matters'], *r['anchors']])]
+               for r in countries}
+    anatomy = json.loads(read('anatomy/profiles.json'))
+    profiles = {r['id']: r for r in anatomy}
+    for r in anatomy:
+        if r['system'] == 'Support':
+            break
+        catalog['body:'+r['id']] = [r['name'], r['system'], r['region'], r['role'], r['tip']]
+    for part in json.loads(read('anatomy/adult-female.json')):
+        r = {**profiles.get(part['id'], {}), **part}
+        catalog.setdefault('body:'+r['id'], [r['name'], r['system'], r['region'], r['role'], r['tip']])
+    for topic, name, definition, example, question in models:
+        slug = re.sub('[^a-z0-9]+', '-', name.lower().replace('’','').replace("'",'')).strip('-')
+        assert 'mind:'+slug not in catalog
+        catalog['mind:'+slug] = [name, topic, '', definition, example+' '+question]
+    dest = OUT.parent/'connections'
+    dest.mkdir(exist_ok=True)
+    from learning_graph import write_graph
+    write_graph(catalog, ROOT, dest)
+    data = json.dumps(catalog,ensure_ascii=False,sort_keys=True,separators=(',\n',':'))
+    (dest/'catalog.js').write_text('window.treeCatalog = '+data+';\n', encoding='utf8')
+
+
+def mental_models():
+    rows = []
+    topic = None
+    names = set()
+    for line in read('philosophy/models.txt').splitlines():
+        if line.startswith('# '):
+            topic = line[2:]
+        elif line.strip():
+            name, definition, example, question = line.split('|')
+            if not all((topic, name, definition, example, question)) or name in names:
+                raise ValueError(f'Invalid mental model: {name}')
+            names.add(name)
+            rows.append([topic, name, definition, example, question])
+    tree_catalog(rows)
+    data = json.dumps(rows, ensure_ascii=False, indent=2).replace('<', r'\u003c')
+    return read('philosophy/library.html').replace('/* MODELS */', data)
 
 
 def build_topics():
     icons = {'astronomy': '✧', 'history': '⌛︎', 'philosophy-and-reasoning': '∴'}
-    for slug in UPCOMING:
+    for slug in EXTRA_TOPICS:
         title = 'Polymath ' + TOPICS[slug]
         page = f"""<!doctype html>
 <html lang="en" data-theme="dark"><head>
@@ -99,13 +156,13 @@ footer nav{{margin:0}}
 <div class="wrap top"><button type="button" id="theme">Light mode</button>
 <label>Polymath topic<select id="polymath-topic">
 <option value="geography">Polymath Geography</option><option value="anatomy">Polymath Anatomy</option>
-{upcoming_options(slug)}</select></label></div>
+{topic_options(slug)}</select></label></div>
 <main><div class="symbol" aria-hidden="true">{icons[slug]}</div>
 <p class="status">Work in progress</p><h1>{title}</h1>
 <p><strong>{PILLARS[slug]}</strong></p>
 <p>{MISSION}</p><p><em>{MOTTO}</em></p>
-<p>You can study Geography and Anatomy now.</p>
-<a class="download" href="index.html">Open Geography</a> <a class="download" href="anatomy.html">Open Anatomy</a></main>
+<p>You can study Geography, Anatomy and Philosophy and Reasoning now.</p>
+<a class="download" href="index.html">Open Geography</a> <a class="download" href="anatomy.html">Open Anatomy</a> <a class="download" href="philosophy-and-reasoning.html">Mental models</a></main>
 <footer><div class="wrap">{nav()}</div></footer>
 <script>
 document.getElementById('polymath-topic').onchange=function(){{
@@ -115,13 +172,18 @@ document.getElementById('polymath-topic').onchange=function(){{
 }};
 </script></body></html>
 """
+        if slug == 'philosophy-and-reasoning':
+            page = page.replace('</head>', LEARNING_ASSETS+'</head>')
+            page = page.replace(' · Work in progress</title>', ' · Mental models</title>')
+            page = page.replace('</style>', read('philosophy/library.css') + '</style>')
+            page = page[:page.index('<main>')] + mental_models() + page[page.index('<footer>'):]
         (OUT.parent/(slug+'.html')).write_text(page,encoding='utf8',newline='\n')
 
 
 def add_links(page):
     marker = 'id="polymath-topic"'
     end = page.index('</select>',page.index(marker))
-    page = page[:end]+upcoming_options()+page[end:]
+    page = page[:end]+topic_options()+page[end:]
     handler = "document.getElementById('polymath-topic').onchange=function(){"
     assert handler in page
     page = page.replace(handler,handler+"""
@@ -141,7 +203,7 @@ header .project-links a{color:inherit;text-decoration:underline;text-underline-o
 header .project-links a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 </style>"""
     intro = f'<div class="mission"><strong>{MOTTO}</strong>{MISSION}</div>'
-    return page.replace('</head>', style+'</head>', 1).replace('</header>',intro+nav()+'</header>',1)
+    return page.replace('</head>', style+LEARNING_ASSETS+'</head>', 1).replace('</header>',intro+nav()+'</header>',1)
 
 
 def inline(text):
@@ -149,7 +211,10 @@ def inline(text):
         label, url = match.groups()
         if not url.startswith('https://'):
             assert (ROOT / url).is_file(), url
-            url = 'CITATION.cff' if url == 'CITATION.cff' else REPO+'/blob/main/'+url
+            if url.startswith('docs/connections/'):
+                url = '../' + url.removeprefix('docs/')
+            elif url != 'CITATION.cff':
+                url = REPO+'/blob/main/'+url
         return f'<a href="{url}">{label}</a>'
     text = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', link, escape(text))
     return re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', text)
@@ -201,12 +266,13 @@ def build():
 {pillars()}
 <h2>Connecting the subjects</h2>
 <p>How did sailors find their way before satellite navigation? Geography helps explain the routes, astronomy explains how stars guided navigation, and history shows how those techniques developed. Anatomy helps explain how the eyes adapt to darkness. Reasoning helps us judge how much confidence to place in a single observation.</p>
-<p>The long-term goal is to connect these subjects through interdisciplinary quizzes and a combined Polymath Gauntlet.</p>
+<p>Search the <a href="../connections/tree.html">knowledge tree</a> to follow connections across subjects. Start with <a href="../connections/tree.html#geo:NPL">Nepal</a> to explore altitude, breathing and feedback loops.</p>
 <h2>Five ways to explore</h2>
 <ul>
 <li><a href="../index.html">Geography</a> — Explore countries, maps, languages and cultures.</li>
 <li><a href="../anatomy.html">Anatomy</a> — Explore the human body through interactive 3D models.</li>
 {''.join(f'<li><a href="../{slug}.html">{TOPICS[slug]}</a> — <em class="topic-status">Work in progress</em></li>' for slug in UPCOMING)}
+<li><a href="../philosophy-and-reasoning.html">Philosophy and Reasoning</a> — Explore mental models.</li>
 </ul>"""
         + '<p>Read the <a href="validation.html">validation report</a> for the checks performed and their limits.</p>',
         'methodology': article(methods)+'<a class="download" href="METHODOLOGY.md" download>Download methodology (Markdown)</a>',
@@ -228,6 +294,8 @@ def build():
 <p><strong>Additional Svitylo credits.</strong> The atlas credits Anderson M. Winkler’s <a href="https://brainder.org/research/brain-for-blender/">Brain for Blender</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), Destrieux and colleagues and FreeSurfer. It credits D. M. Sieber, S. A. W. Andersen, M. S. Sørensen and P. T. Mikkelsen for <a href="https://doi.org/10.5281/zenodo.4362584">OpenEar Delta</a> (CC BY 4.0). Cranial nerves may incorporate the University of Dundee CAHID’s <em>Cranial Nerves and Foramina</em> (CC BY 4.0).</p>
 <p><strong>Terminology and reading.</strong> I used Z-Anatomy’s structure names, <a href="https://fipat.library.dal.ca/">FIPAT’s Terminologia Anatomica</a> and <a href="https://openstax.org/details/books/anatomy-and-physiology-2e">OpenStax Anatomy and Physiology 2e</a> as references. I did not reproduce OpenStax illustrations.</p>
 <p>See <a href="../anatomy.html">Anatomy</a>, the <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/ATTRIBUTION.md">original model credits and modifications</a>, <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/sources.json">versioned files</a> and <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/LICENSES.md">licence inventory</a>. Some upstream licence reviews remain pending.</p>
+<h2>Connections and reasoning</h2>
+<p>Read about <a href="https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html">altitude</a> from the CDC, <a href="https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html">atmospheric pressure</a> from NASA and <a href="https://www.nhlbi.nih.gov/health/lungs/breathing-benefits">gas exchange</a> from the NHLBI. Additional reading for the tree includes the NIDDK on <a href="https://www.niddk.nih.gov/health-information/kidney-disease/anemia">kidneys and erythropoietin</a> and the <a href="https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works">urinary tract</a>, the NHLBI on <a href="https://www.nhlbi.nih.gov/health/heart/blood-flow">blood flow</a> and the National Eye Institute on <a href="https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work">vision</a>. Further reading on reasoning is listed in the <a href="../philosophy-and-reasoning.html">mental models library</a>.</p>
 <h2>Topics in development</h2>
 <p class="topic-status"><em>Work in progress</em></p>
 <nav aria-label="Topics in development">""" + upcoming_links() + """</nav>
@@ -253,7 +321,7 @@ def build():
 <button type="button" id="theme">Light mode</button></div>{nav(slug)}</div></header>
 <main><h1>{escape(title)}</h1>{pages[slug]}</main>
 <footer><div class="wrap"><nav aria-label="Available topics">Study now <a href="../index.html">Geography</a>
-<a href="../anatomy.html">Anatomy</a></nav>
+<a href="../anatomy.html">Anatomy</a> <a href="../philosophy-and-reasoning.html">Philosophy and Reasoning</a> <a href="../connections/tree.html">Knowledge tree</a></nav>
 <nav aria-label="Upcoming topics"><em>Work in progress</em> {upcoming_links()}</nav></div></footer></body></html>
 """
         (OUT/(slug+'.html')).write_text(page,encoding='utf8',newline='\n')

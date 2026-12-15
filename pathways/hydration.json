@@ -1,0 +1,16 @@
+{
+  "id": "hydration",
+  "title": "Conserving water",
+  "links": {
+    "mind:feedback-loops": ["link:water-conservation"],
+    "link:water-conservation": ["body:left-kidney"]
+  },
+  "concepts": {
+    "link:water-conservation": {
+      "name": "Water conservation",
+      "study": "body:left-kidney",
+      "requires": ["body:left-kidney"],
+      "text": "After sweating, the fluid in your blood can become more concentrated. The brain responds by increasing thirst and the release of vasopressin. This hormone helps the kidneys return more water to the blood, so you produce less urine. As the concentration returns toward normal, the signal weakens. This is negative feedback."
+    }
+  }
+}

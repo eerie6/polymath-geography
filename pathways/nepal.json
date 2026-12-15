@@ -1,0 +1,128 @@
+{
+  "id": "nepal",
+  "title": "Breathing at altitude",
+  "links": {
+    "geo:NPL": [
+      "link:himalayas"
+    ],
+    "link:himalayas": [
+      "link:altitude"
+    ],
+    "link:altitude": [
+      "link:pressure",
+      "link:fraction"
+    ],
+    "link:pressure": [
+      "link:oxygen"
+    ],
+    "link:fraction": [
+      "link:oxygen"
+    ],
+    "link:oxygen": [
+      "body:left-lung",
+      "body:left-kidney"
+    ],
+    "body:left-lung": [
+      "link:alveoli"
+    ],
+    "body:left-kidney": [
+      "link:epo"
+    ],
+    "link:alveoli": [
+      "link:red-cells"
+    ],
+    "link:epo": [
+      "link:red-cells"
+    ],
+    "link:red-cells": [
+      "mind:feedback-loops"
+    ],
+    "mind:feedback-loops": [
+      "link:homeostasis"
+    ]
+  },
+  "concepts": {
+    "link:himalayas": {
+      "name": "Himalayas",
+      "study": "geo:NPL",
+      "requires": [
+        "geo:NPL"
+      ],
+      "text": "The Himalayas run through northern Nepal. The southern Terai is a low plain, so two people in Nepal can live at very different elevations."
+    },
+    "link:altitude": {
+      "name": "High altitude",
+      "study": "geo:NPL",
+      "requires": [
+        "link:himalayas"
+      ],
+      "text": "Elevation is height above sea level. Climbing a mountain leaves less atmosphere overhead."
+    },
+    "link:pressure": {
+      "name": "Air pressure",
+      "study": "geo:NPL",
+      "requires": [
+        "link:altitude"
+      ],
+      "text": "Air has weight. Higher up, there is less air pressing down from above, so pressure generally falls."
+    },
+    "link:fraction": {
+      "name": "Oxygen fraction",
+      "study": "geo:NPL",
+      "requires": [
+        "link:altitude"
+      ],
+      "text": "At ordinary mountain elevations, oxygen is still about 21% of dry air. A fixed percentage can represent a smaller amount."
+    },
+    "link:oxygen": {
+      "name": "Lower oxygen pressure",
+      "study": "geo:NPL",
+      "requires": [
+        "link:pressure",
+        "link:fraction"
+      ],
+      "text": "Multiply the oxygen fraction by total air pressure to find oxygen’s partial pressure. Lower pressure at the same fraction means less oxygen pressure."
+    },
+    "link:alveoli": {
+      "name": "Alveoli",
+      "study": "body:left-lung",
+      "requires": [
+        "body:left-lung"
+      ],
+      "text": "The lungs contain tiny air sacs called alveoli. Oxygen crosses their thin walls to reach nearby blood capillaries."
+    },
+    "link:epo": {
+      "name": "Erythropoietin",
+      "study": "body:left-kidney",
+      "requires": [
+        "body:left-kidney"
+      ],
+      "text": "When oxygen supply to kidney tissue is low, the kidneys can release more erythropoietin (EPO). This hormone stimulates red cell production in bone marrow over time."
+    },
+    "link:red-cells": {
+      "name": "Red blood cells",
+      "study": "body:heart",
+      "requires": [
+        "link:alveoli",
+        "link:epo"
+      ],
+      "text": "Hemoglobin inside red blood cells binds oxygen at the lungs. More red cells can increase oxygen-carrying capacity. This adjustment takes time."
+    },
+    "link:homeostasis": {
+      "name": "Homeostasis",
+      "study": "mind:feedback-loops",
+      "requires": [
+        "link:red-cells",
+        "mind:feedback-loops",
+        "link:oxygen"
+      ],
+      "text": "When tissue oxygen supply recovers, the stimulus to make EPO falls. This balancing response helps maintain stable internal conditions. It cannot fully offset every altitude."
+    }
+  },
+  "notes": {
+    "geo:NPL": "Nepal spans the flat Terai and the high Himalayas. Follow what changes in the air as you climb, then trace how oxygen reaches the blood.",
+    "body:left-lung": "Follow one breath into either lung. Where does oxygen actually enter the blood?",
+    "body:left-kidney": "The kidneys help sense a shortfall in tissue oxygen. Explore either kidney to follow the slower response.",
+    "mind:feedback-loops": "Look for a balancing loop. As oxygen delivery improves, what happens to the signal for new red cells?"
+  }
+}
