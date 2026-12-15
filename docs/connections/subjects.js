@@ -2,39 +2,11 @@
   const tree=window.PolymathTree;
   if(!tree)return;
   const byId=id=>document.getElementById(id);
-  const route='connections/tree.html';
+  const route='connections/tree.html?v=modules4';
   const topic=new URLSearchParams(location.search).get('topic');
-  function reading(id,container){
-    const graph=window.treePaths;
-    const card=graph?.nodes[topic];
-    byId('tree-reading')?.remove();
-    if(!card||card.study!==id)return;
-    const section=document.createElement('section');
-    section.id='tree-reading';
-    const title=document.createElement('h3');
-    title.textContent=card.name;
-    const text=document.createElement('p');
-    text.textContent=card.text;
-    const credit=document.createElement('button');
-    credit.type='button';
-    credit.id='mark-reading';
-    const back=document.createElement('a');
-    back.href=route+'#'+topic;
-    back.textContent='View on tree →';
-    section.append(title,text,credit,back);
-    const target=byId('card')?.querySelector('.section-head,.top')||container.querySelector('aside');
-    if(target)target.after(section);
-    else container.append(section);
-    const available=()=>{
-      const facts=tree.read().facts;
-      const done=!!facts[topic];
-      const missing=graph.unmet(topic,facts).length>0;
-      credit.disabled=done||missing;
-      credit.textContent=done?'✓ Studied':missing?'Complete earlier topics first':'Mark studied';
-    };
-    credit.onclick=()=>{tree.earn(topic);available()};
-    section.refresh=available;
-    available();
+  if(topic?.startsWith('link:')){
+    location.replace(route+'#'+encodeURI(topic));
+    return;
   }
   function draw(id,container,anatomy=false){
     if(!container)return;
@@ -59,12 +31,10 @@
     container.append(area);
     refresh();
     area.refresh=refresh;
-    reading(id,container);
   }
   tree.profile=draw;
   const refresh=()=>{
     byId('study-credit')?.refresh();
-    byId('tree-reading')?.refresh();
     const badge=byId('tree-total');
     if(badge)badge.textContent=Object.keys(tree.read().facts).length;
   };
@@ -81,7 +51,6 @@
     refresh();
     const id=new URLSearchParams(location.search).get('study');
     if(!id){
-      if(byId('tree-reading'))byId('tree-reading').scrollIntoView({block:'center'});
       return;
     }
     if(byId('country') && [...byId('country').options].some(o=>o.value===id)){
@@ -96,6 +65,6 @@
       if(!item)return;
       go(item);
     }else return;
-    (byId('tree-reading')||byId('card')).scrollIntoView({block:byId('tree-reading')?'center':'start'});
+    byId('card').scrollIntoView({block:'start'});
   });
 })();

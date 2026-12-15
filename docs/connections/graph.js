@@ -6,7 +6,7 @@ window.createKnowledgeGraph = (catalog,source) => {
     geo:{x:-393,y:-25,r:245,label:'Geography',color:'#46e3bd'},
     body:{x:343,y:-6,r:311,label:'Anatomy',color:'#ff9775'},
     mind:{x:-82,y:187,r:172,label:'Reasoning',color:'#b6a1ff'},
-    link:{x:-65,y:-162,r:121,label:'Connections',color:'#ffd26e'}
+    link:{x:-65,y:-162,r:121,label:'Connections',color:'#ffffff'}
   };
   const topics=new Map(), edges=new Map(), clusters=new Map();
   function topic(id,name,category,region){

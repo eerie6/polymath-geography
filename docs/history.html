@@ -1,33 +1,3 @@
-<!doctype html>
-<html lang="en" data-theme="dark"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Polymath History · Work in progress</title>
-<link rel="stylesheet" href="project/style.css"><script src="project/theme.js"></script>
-<style>
-main{text-align:center;padding:clamp(18px,6vw,72px) 0}
-select{font:inherit;max-width:100%;color:inherit;background:var(--panel);border:1px solid var(--rule);padding:10px;border-radius:7px}
-label{display:flex;flex-direction:column;max-width:100%;gap:6px;font-size:15px;min-width:0}
-.symbol{font:72px Georgia,serif;color:var(--accent)}
-.status{color:var(--accent);letter-spacing:.12em;font-size:14px;text-transform:uppercase;margin:12px 0}
-footer nav{margin:0}
-</style></head>
-<body><header><div class="wrap"><div class="brand">Polymath History by eerie6</div>
-<small>made by Rubaiyat Chowdhury</small></div></header>
-<div class="wrap top"><button type="button" id="theme">Light mode</button>
-<label>Polymath topic<select id="polymath-topic">
-<option value="geography">Polymath Geography</option><option value="anatomy">Polymath Anatomy</option>
-<option value="systems">Polymath Systems · Work in progress</option><option value="history" selected>Polymath History</option><option value="philosophy-and-reasoning">Polymath Philosophy and Reasoning</option></select></label></div>
-<main><div class="symbol" aria-hidden="true">⌛︎</div>
-<p class="status">Work in progress</p><h1>Polymath History</h1>
-<p><strong>Understand civilization.</strong></p>
-<p>Polymath is a free, interactive educational platform designed to cultivate well-rounded individuals through interdisciplinary learning, active recall, scientific literacy and critical reasoning.</p><p><em>Learn broadly. Think critically. Connect everything.</em></p>
-<p>You can study Geography, Anatomy and Philosophy and Reasoning now.</p>
-<a class="download" href="index.html">Open Geography</a> <a class="download" href="anatomy.html">Open Anatomy</a> <a class="download" href="philosophy-and-reasoning.html">Mental models</a></main>
-<footer><div class="wrap"><nav aria-label="Project information" class="project-links"><a href="project/about.html">About</a> <a href="project/methodology.html">Methodology</a> <a href="project/validation.html">Validation report</a> <a href="project/sources.html">Sources &amp; licences</a> <a href="project/privacy.html">Privacy</a> <a href="project/cite.html">Cite Polymath</a> <a href="https://github.com/eerie6/polymath-geography">GitHub</a></nav></div></footer>
-<script>
-document.getElementById('polymath-topic').onchange=function(){
- const next=this.value;
- this.value='history';
- location.href=next==='geography'?'index.html':next+'.html';
-};
-</script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="0;url=project/about.html"><title>Polymath modules</title></head>
+<body><a href="project/about.html">Explore the four modules</a></body></html>

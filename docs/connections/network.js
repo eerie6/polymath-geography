@@ -27,12 +27,13 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
     geo:'<circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M3 16h26M6 8q10 4 20 0M6 24q10-4 20 0"/>',
     body:'<path d="M16 28C-8 12 7-3 16 8 25-3 40 12 16 28Z"/><path d="M2 16h9l3-6 4 12 3-6h9"/>',
     mind:'<path d="M16 7a4 4 0 0 0-8-1q-5 1-4 7-4 4 0 9 0 4 5 4a4 4 0 0 0 7 0V7a4 4 0 0 1 8-1q5 1 4 7 4 4 0 9 0 4-5 4a4 4 0 0 1-7 0M4 13q5-1 5 4m19-4q-5-1-5 4M8 6q-1 4 4 4m12-4q1 4-4 4M9 26q-1-4 3-5m11 5q1-4-3-5"/>',
-    link:'<circle cx="16" cy="16" r="4"/><circle cx="16" cy="4" r="3"/><circle cx="5" cy="23" r="3"/><circle cx="27" cy="23" r="3"/><path d="M16 7v5m4 6 5 3m-13-3-5 3M5 19q0-8 7-12m8 0q7 4 7 12M9 25q7 4 14 0"/>'
   };
   const limit=(min,x,max)=>Math.max(min,Math.min(x,max));
   let w,h,rotate,base=1,k=1,x=0,y=0,selected=null,lens=false,facts={},frame;
   const sx=t=>rotate?-t.y:t.x,sy=t=>rotate?t.x:t.y;
+  let activeHub=null;
   function fit(){
+    activeHub=null;
     const xs=points.map(sx),ys=points.map(sy);
     const mid=arr=>(Math.min(...arr)+Math.max(...arr))/2;
     const range=arr=>Math.max(...arr)-Math.min(...arr);
@@ -55,6 +56,7 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
     schedule();
   }
   function center(t){
+    activeHub=t;
     k=Math.max(2.5,base*2.8);
     x=w/2-sx(t)*k;y=h/2-sy(t)*k;
   }
@@ -90,7 +92,8 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
     for(const {a,b,kind} of edges){
       const path=kind==='path'||kind==='requirement', earned=facts[a.id]&&facts[b.id];
       const tint=earned?'ef':path?'70':kind==='border'?'26':kind==='profile'?'38':'48';
-      let color=(earned?a.color:grey)+tint;
+      const connection=a.group==='link'&&b.group==='link';
+      let color=connection?'#ffffff'+(earned?'ff':'99'):(earned?a.color:grey)+tint;
       if(earned&&a.color!==b.color){
         color=ctx.createLinearGradient(a.u,a.v,b.u,b.v);
         color.addColorStop(0,a.color+tint);color.addColorStop(1,b.color+tint);
@@ -102,7 +105,7 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
       const marked=!!facts[t.id], major=t.paths.size>0;
       const r=scale*(marked?5.7:major?4.1:1.65+Math.min(t.adj.size,10)*.23);
       if(marked)glow(t.u,t.v,5*r,t.color,'cc');
-      circle(t.u,t.v,r,marked?t.color:grey+(major?'ed':'ba'));
+      circle(t.u,t.v,r,marked||t.group==='link'?t.color:grey+(major?'ed':'ba'));
       if(marked)circle(t.u,t.v,r*.45,'#ffffffcb');
       if(major||marked)circle(t.u,t.v,r+3,marked?'white':grey+'91',marked?1.6:.85);
     }
@@ -115,12 +118,17 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
       for(const [group,t] of Object.entries(hubs)){
         if(!onscreen(t,50))continue;
         const {u,v}=t,lit=litGroups.has(group),color=lit?t.color:grey;
+        const btn=placed(layer,u,v,'hub '+group+(lit?' earned':''));
+        btn.onclick=()=>{center(t);schedule()};
+        if(group==='link'){
+          btn.setAttribute('aria-pressed',String(activeHub===t));
+          btn.innerHTML='<img src="connections-cat.png" alt=""><span>Connections</span>';
+          continue;
+        }
         if(lit)glow(u,v,65,color,'66');
         circle(u,v,34,color+'76',1);
         circle(u,v,28,'#0b1b27');circle(u,v,28,color,1.8);
-        const btn=placed(layer,u,v,'hub '+group+(lit?' earned':''));
         btn.innerHTML='<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">'+icons[group]+'</svg><span>'+t.label+'</span>';
-        btn.onclick=()=>{center(t);schedule()};
       }
     }
     labels.replaceChildren(layer);
@@ -178,7 +186,7 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
         const t=topics.get(id),edge=t.adj.get(selected.id);
         const path=edge.kind==='path'||edge.kind==='requirement';
         const lit=facts[selected.id]&&facts[id];
-        line(cx,cy,u,v,lit?t.color+'ed':grey+(path?'91':'66'),lit?2.4:path?1.6:1.2,side*direction*.17);
+        line(cx,cy,u,v,selected.group==='link'&&t.group==='link'?'#ffffffd9':lit?t.color+'ed':grey+(path?'91':'66'),lit?2.4:path?1.6:1.2,side*direction*.17);
         if(facts[id])glow(u,v,60,t.color,'44');
         label(layer,t,u,v,side?width:Math.min(245,w-32));
       });

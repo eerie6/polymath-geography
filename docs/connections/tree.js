@@ -35,12 +35,11 @@
   }
   const neighbors=id=>related(id).map(other=>[other,[...topics.get(id).adj.get(other).labels].join(' · ')]);
   function address(id){
-    const dest=nodes[id]?.study||id;
+    const dest=id;
     const subject=group(dest);
     const slug=encodeURIComponent(dest.split(':')[1]);
     const query=new URLSearchParams();
     if(subject!=='mind')query.set('study',slug);
-    if(dest!==id)query.set('topic',id);
     return routes[subject]+(query.size?'?'+query:'')+(subject==='mind'?'#'+slug:'');
   }
   // Follow authored links before offering a related topic. If an upcoming
@@ -71,14 +70,16 @@
     const description=Object.values(notes[id]||{});
     if(!description.length&&summary&&t.group!=='geo')description.push(summary);
     const caption=card?field(id):[t.category,t.region,t.group==='geo'?summary:''].filter(Boolean).join(' · ');
-    const label=card?'Read with '+name(dest):'Study in '+subjects[group(id)];
+    const label=card?'Explore '+name(dest):'Study in '+subjects[group(id)];
     $('detail').className=t.group;
     $('detail').innerHTML='<div class="row"><span class="eyebrow">'+subjects[t.group]+'</span><span class="badge">'+status(id)+'</span></div>'+
       '<div class="profile">'+(t.group==='geo'?'<img class="flag" alt="" src="../media/flag_'+id.slice(4).toLowerCase()+'.svg">':'')+
       '<div><h2>'+esc(t.name)+'</h2><small>'+esc(caption)+'</small></div></div>'+
       (gates.length?'<p>Study these topics first</p>'+gates.map(parent=>button(parent,esc(name(parent))+' →','gate')).join(''):
-        '<a class="action" href="'+esc(address(id))+'">'+esc(label)+' →</a>')+
+        (card?'<section id="tree-reading"><p>'+esc(card.text)+'</p><button id="mark-reading"'+(facts[id]?' disabled>✓ Studied':'>Mark studied')+'</button></section>':'')+
+        '<a class="action" href="'+esc(address(dest))+'">'+esc(label)+' →</a>')+
       description.map(note=>'<p>'+esc(note)+'</p>').join('');
+    if($('mark-reading'))$('mark-reading').onclick=()=>tree.earn(id);
     const groups=[[],[]];
     for(const [other,reason] of neighbors(id)){
       groups[pathEdge(t.adj.get(other))?0:1].push(entry(other,reason));

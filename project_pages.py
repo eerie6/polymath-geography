@@ -45,18 +45,17 @@ def nav(current=None):
 
 TOPICS = {
     'geography': 'Geography', 'anatomy': 'Anatomy',
-    'systems': 'Systems', 'history': 'History',
     'philosophy-and-reasoning': 'Philosophy and Reasoning',
+    'systems': 'Systems and Economics',
 }
 EXTRA_TOPICS = list(TOPICS)[2:]
-UPCOMING = ('systems', 'history')
+UPCOMING = ('systems',)
 MISSION = 'Polymath is a free, interactive educational platform designed to cultivate well-rounded individuals through interdisciplinary learning, active recall, scientific literacy and critical reasoning.'
 MOTTO = 'Learn broadly. Think critically. Connect everything.'
 PILLARS = {
     'geography': 'Understand the world.',
     'anatomy': 'Understand yourself.',
     'systems': 'Understand how economies and institutions shape everyday life.',
-    'history': 'Understand civilization.',
     'philosophy-and-reasoning': 'Understand how to think.',
 }
 
@@ -84,7 +83,7 @@ def topic_options(current=None):
 
 
 LEARNING_ASSETS = """<link rel="stylesheet" href="connections/subjects.css">
-<script src="connections/progress.js"></script><script src="connections/paths.js"></script><script src="connections/shared.js"></script><script src="connections/subjects.js"></script>"""
+<script src="connections/progress.js"></script><script src="connections/subjects.js?v=modules4"></script>"""
 
 
 def tree_catalog(models):
@@ -145,7 +144,7 @@ SYSTEMS_PREVIEW = """<p>Explore economics and systems thinking through the decis
 
 
 def build_topics():
-    icons = {'systems': '⇄', 'history': '⌛︎', 'philosophy-and-reasoning': '∴'}
+    icons = {'systems': '⇄', 'philosophy-and-reasoning': '∴'}
     for slug in EXTRA_TOPICS:
         title = 'Polymath ' + TOPICS[slug]
         page = f"""<!doctype html>
@@ -274,17 +273,17 @@ def build():
     privacy = read('docs/endorse/privacy.html').split('</h1>',1)[1].split('<p><a href="../index.html">',1)[0]
     pages = {
         'about': f"""<p>{MISSION}</p>
-<h2>The five pillars</h2>
+<h2>The four pillars</h2>
 {pillars()}
 <h2>Connecting the subjects</h2>
-<p>How can food become unaffordable even when markets still sell it? The planned <a href="../systems.html">Systems</a> case study on the 1943 Bengal famine brings together British colonial policy, wartime trade routes, rice prices and wages. Anatomy helps explain what prolonged hunger does to the body. Reasoning helps us weigh evidence about effects across generations.</p>
-<p>Search the <a href="../connections/tree.html">knowledge tree</a> to follow connections across subjects. Start with <a href="../connections/tree.html#geo:NPL">Nepal</a> to explore altitude, breathing and feedback loops.</p>
-<h2>Five ways to explore</h2>
+<p>How can food become unaffordable even when markets still sell it? The planned <a href="../systems.html">Systems and Economics</a> case study on the 1943 Bengal famine brings together British colonial policy, wartime trade routes, rice prices and wages. Anatomy helps explain what prolonged hunger does to the body. Reasoning helps us weigh evidence about effects across generations.</p>
+<p>The <a href="../connections/tree.html">Knowledge Tree</a> is the only place to find Connections, short readings that link ideas across modules. Start with <a href="../connections/tree.html#geo:NPL">Nepal</a> to explore altitude, breathing and feedback loops.</p>
+<h2>Four ways to explore</h2>
 <ul>
 <li><a href="../index.html">Geography</a> — Explore countries, maps, languages and cultures.</li>
 <li><a href="../anatomy.html">Anatomy</a> — Explore the human body through interactive 3D models.</li>
-{''.join(f'<li><a href="../{slug}.html">{TOPICS[slug]}</a> — <em class="topic-status">Work in progress</em></li>' for slug in UPCOMING)}
 <li><a href="../philosophy-and-reasoning.html">Philosophy and Reasoning</a> — Explore mental models.</li>
+{''.join(f'<li><a href="../{slug}.html">{TOPICS[slug]}</a> — <em class="topic-status">Work in progress</em></li>' for slug in UPCOMING)}
 </ul>"""
         + '<p>Read the <a href="validation.html">validation report</a> for the checks performed and their limits.</p>',
         'methodology': article(methods)+'<a class="download" href="METHODOLOGY.md" download>Download methodology (Markdown)</a>',
@@ -308,9 +307,9 @@ def build():
 <p>See <a href="../anatomy.html">Anatomy</a>, the <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/ATTRIBUTION.md">original model credits and modifications</a>, <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/sources.json">versioned files</a> and <a href="https://github.com/eerie6/polymath-geography/blob/main/anatomy/LICENSES.md">licence inventory</a>. Some upstream licence reviews remain pending.</p>
 <h2>Connections and reasoning</h2>
 <p>Read about <a href="https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html">altitude</a> from the CDC, <a href="https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html">atmospheric pressure</a> from NASA and <a href="https://www.nhlbi.nih.gov/health/lungs/breathing-benefits">gas exchange</a> from the NHLBI. Additional reading for the tree includes the NIDDK on <a href="https://www.niddk.nih.gov/health-information/kidney-disease/anemia">kidneys and erythropoietin</a> and the <a href="https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works">urinary tract</a>, the NHLBI on <a href="https://www.nhlbi.nih.gov/health/heart/blood-flow">blood flow</a> and the National Eye Institute on <a href="https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work">vision</a>. Further reading on reasoning is listed in the <a href="../philosophy-and-reasoning.html">mental models library</a>.</p>
-<h2>Topics in development</h2>
+<h2>Module in development</h2>
 <p class="topic-status"><em>Work in progress</em></p>
-<nav aria-label="Topics in development">""" + upcoming_links() + """</nav>
+<nav aria-label="Module in development">""" + upcoming_links() + """</nav>
 <h2>Artwork, typography and software</h2>
 <p>I used <a href="https://www.pixellab.ai/">PixelLab</a> for pixel art and animations. The typeface is <a href="https://github.com/googlefonts/literata">Literata</a>, © 2017 The Literata Project Authors, under the <a href="https://openfontlicense.org/">SIL Open Font License 1.1</a>.</p>
 <p>I thank the contributors to Python, Node.js, NumPy, Pillow, Matplotlib, Shapely, meshoptimizer, pyfqmr, genanki and Playwright for the tools I used to build and test Polymath. I host the project on GitHub Pages.</p>
@@ -334,7 +333,7 @@ def build():
 <main><h1>{escape(title)}</h1>{pages[slug]}</main>
 <footer><div class="wrap"><nav aria-label="Available topics">Study now <a href="../index.html">Geography</a>
 <a href="../anatomy.html">Anatomy</a> <a href="../philosophy-and-reasoning.html">Philosophy and Reasoning</a> <a href="../connections/tree.html">Knowledge tree</a></nav>
-<nav aria-label="Upcoming topics"><em>Work in progress</em> {upcoming_links()}</nav></div></footer></body></html>
+<nav aria-label="Upcoming module"><em>Work in progress</em> {upcoming_links()}</nav></div></footer></body></html>
 """
         (OUT/(slug+'.html')).write_text(page,encoding='utf8',newline='\n')
 

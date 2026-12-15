@@ -26,23 +26,19 @@ The [renderer](anatomy/renderer.js) projects triangles onto a two-dimensional ca
 
 The female reference uses [open-anatomy-3d](https://github.com/MervinR07/open-anatomy-3d). In response to visible fitting artifacts, the project adjusted the outer thighs, gluteal region and upper back using the model surface as a guide. These changes are illustrative. They have no independent anatomical validation. The viewer is unsuitable for clinical or forensic measurements. See [model credits](anatomy/ATTRIBUTION.md), [licensing notes](anatomy/LICENSES.md) and the in-app sources.
 
-## Systems
-
-*Work in progress*
-
-Systems will cover economics, institutions and feedback loops. A planned case study asks how British colonial policies, trade disruptions, prices and wages shaped access to food during the Bengal famine of 1943. It will distinguish documented events from hypotheses about long-term health.
-
-## History
-
-*Work in progress*
-
 ## Philosophy and Reasoning
 
 The mental models library groups reasoning tools, biases and effects by topic. Each entry pairs a definition with an illustrative scenario and a question for discussion. The collection is curated and open to expansion. Rules of thumb depend on context. The examples are teaching scenarios and do not establish historical or experimental claims.
 
+## Systems and Economics
+
+*Work in progress*
+
+This module will cover economics, institutions and feedback loops. A planned case study asks how British colonial policies, trade disruptions, prices and wages shaped access to food during the Bengal famine of 1943. It will distinguish documented events from hypotheses about long-term health.
+
 ## Interdisciplinary learning
 
-The [knowledge tree](docs/connections/tree.html) brings countries, anatomy profiles, reasoning models and short readings together. Students can search the full network or just their unlocked topics. For example, Japan leads to a reading about a Tokyo rail map. From there, the route goes through the eyes, optic nerves and brain to the distinction between a map and the territory it represents.
+The [knowledge tree](docs/connections/tree.html) brings countries, anatomy profiles, reasoning models and short readings together. Connections readings are available exclusively within the tree. Students can search the full network or just their unlocked topics. For example, Japan leads to a reading about a Tokyo rail map. From there, the route goes through the eyes, optic nerves and brain to the distinction between a map and the territory it represents.
 
 Learning links are hand-written. A link can express a sequence, comparison or prerequisite. For example, the link between a canal and an artery is an analogy. Related topics also use land borders and groupings such as continents, body systems and reasoning categories. Distance on the map has no quantitative meaning. Suggestions use recent study, the direction of the links and any missing prerequisites.
 

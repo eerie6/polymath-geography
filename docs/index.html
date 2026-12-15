@@ -231,7 +231,7 @@ font:14px/1.5 Literata,Georgia,serif;margin-top:13px;padding-top:10px;border-top
 header .project-links a{color:inherit;text-decoration:underline;text-underline-offset:4px;padding:5px 0}
 header .project-links a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 </style><link rel="stylesheet" href="connections/subjects.css">
-<script src="connections/progress.js"></script><script src="connections/paths.js"></script><script src="connections/shared.js"></script><script src="connections/subjects.js"></script><meta name="referrer" content="no-referrer">
+<script src="connections/progress.js"></script><script src="connections/subjects.js?v=modules4"></script><meta name="referrer" content="no-referrer">
 <script type="module">
 if (location.protocol === 'https:' || ['localhost','127.0.0.1'].includes(location.hostname)) {
  const link=document.createElement('link');
@@ -270,7 +270,7 @@ if (location.protocol === 'https:' || ['localhost','127.0.0.1'].includes(locatio
 <div class="topic-picker"><select id="polymath-topic" aria-labelledby="topic-label">
 <option value="geography" selected>Polymath Geography</option>
 <option value="anatomy">Polymath Anatomy</option>
-<option value="systems">Polymath Systems · Work in progress</option><option value="history">Polymath History · Work in progress</option><option value="philosophy-and-reasoning">Polymath Philosophy and Reasoning</option></select><span id="topic-label">Polymath topic</span></div></div><script>
+<option value="philosophy-and-reasoning">Polymath Philosophy and Reasoning</option><option value="systems">Polymath Systems and Economics · Work in progress</option></select><span id="topic-label">Polymath topic</span></div></div><script>
 document.getElementById('polymath-topic').onchange=function(){
  if(this.selectedIndex>=2){
   const next=this.value;

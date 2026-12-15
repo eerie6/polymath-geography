@@ -37,7 +37,12 @@ const route=path=>new URL(path,site).href;
   assert.equal(await colouredPixels(),0);
   assert.equal(await p.locator('.hub').count(),4);
   assert.equal(await p.locator('.hub.earned').count(),0);
-  assert.equal(new Set(await p.locator('.hub').evaluateAll(items=>items.map(el=>getComputedStyle(el).color))).size,1);
+  assert.equal(new Set(await p.locator('.hub:not(.link)').evaluateAll(items=>items.map(el=>getComputedStyle(el).color))).size,1);
+  await p.waitForFunction(()=>document.querySelector('.hub.link img')?.naturalWidth>0);
+  await p.click('.hub.link');
+  await p.waitForSelector('.hub.link[aria-pressed=true]');
+  await p.click('#fit');
+  await p.waitForSelector('.hub.link[aria-pressed=false]');
   const graph=await p.evaluate(()=>{
     const g=createKnowledgeGraph(treeCatalog,treePaths);
     // Every topic should be reachable using the actual study links and
@@ -105,13 +110,13 @@ const route=path=>new URL(path,site).href;
   await p.click('.gate');
   assert.equal(await p.textContent('#detail h2'),'Himalayas');
   const studyReading=async(page,id)=>{
-    await page.click('#detail a.action');
+    assert.ok(page.url().includes('connections/tree.html'));
     await page.waitForSelector('#mark-reading');
     assert.equal(await page.textContent('#tree-reading p'),await page.evaluate(id=>treePaths.nodes[id].text,id));
     assert.equal((await facts(page))[id],undefined);
     await page.click('#mark-reading');
     assert.equal((await facts(page))[id].kind,'study');
-    await page.click('#tree-reading a');
+    assert.ok(await page.isDisabled('#mark-reading'));
     await page.waitForSelector('.node.sel.earned');
     assert.equal(await page.getAttribute('.node.sel','data-node'),id);
   };
