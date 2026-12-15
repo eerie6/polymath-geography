@@ -4,6 +4,25 @@
 window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
   const $=id=>document.getElementById(id);
   const view=$('viewport'), canvas=$('network'), labels=$('labels'), tip=$('tip');
+  const recap=document.createElement('div');
+  recap.id='node-recap';
+  recap.setAttribute('role','status');
+  recap.hidden=true;
+  view.append(recap);
+  function refresher(t){
+    const card=window.treePaths.nodes[t.id];
+    if(card){
+      const needed=window.treePaths.unmet(t.id,facts);
+      if(needed.length&&!facts[t.id])return 'Study first · '+needed.map(id=>topics.get(id).name).join(', ');
+      if(card.text.length<=165)return card.text;
+      return card.text.match(/^.{1,165}[.!?](?=\s|$)/)?.[0]||card.text;
+    }
+    const [,category,neighbors,summary]=window.treeCatalog[t.id];
+    if(t.group!=='geo')return summary;
+    const borders=neighbors.map(id=>topics.get(id)?.name).filter(Boolean);
+    const neighborsText=borders.length>3?borders.length+' land neighbors':borders.join(', ')||'No land neighbors';
+    return category+' · Capital '+summary+' · '+(borders.length&&borders.length<=3?'Borders ':'')+neighborsText;
+  }
   const ctx=canvas.getContext('2d'),{points,topics,edges,hubs}=graph;
   const icons={
     geo:'<circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M3 16h26M6 8q10 4 20 0M6 24q10-4 20 0"/>',
@@ -87,6 +106,7 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
       if(k>base*1.3||marked)ordered.push(t);
     }
     const layer=document.createDocumentFragment();
+    recap.hidden=!lens;
     if(lens){
       ctx.fillStyle='#060f19cb';ctx.fillRect(0,0,w,h);
       branches(layer);
@@ -132,6 +152,7 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
     const b=placed(layer,u,v,'node '+t.group+(studied?' earned':'')+(active?' sel':''));
     b.style.maxWidth=width+'px';b.title=t.name;
     b.dataset.node=t.id;
+    if(active)b.setAttribute('aria-describedby',recap.id);
     b.innerHTML=studied?'✓':lock(t.id);
     const tag=document.createElement('span');
     tag.textContent=t.name;b.append(tag);
@@ -140,9 +161,14 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
   function branches(layer){
     // Use the available space for an uncluttered detail view. The side
     // panel always lists the full neighborhood, even on small phones.
-    const compact=w<580,cx=w/2,mid=(h-60)/2;
+    const compact=w<580,cx=w/2;
+    const text=refresher(selected);
+    if(recap.textContent!==text)recap.textContent=text;
+    recap.className=selected.group;
+    const gap=recap.offsetHeight+12;
+    const mid=Math.max(26,(h-60-gap)/2);
     const slots=Math.max(0,Math.floor((mid-30)/46));
-    const padding=compact?12:65;
+    const padding=compact?Math.min(54,w*.15):65;
     const width=Math.min(215,(w-2*padding-14)/2);
     const ids=sortedNeighbors(selected.id).slice(0,slots*4);
     let earlier=ids.filter(id=>!selected.out.has(id));
@@ -157,11 +183,11 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
     const dist=Math.min(w*.26,w/2-width/2-padding);
     function row(items,direction){
       const count=Math.ceil(items.length/2);
-      const room=(direction>0?2*mid-cy:cy)-30;
+      const room=(direction>0?2*mid-cy:cy)-23;
       const step=Math.min(count===1?155:112,room/count);
       items.forEach((id,i)=>{
         const side=i===items.length-1&&i%2===0?0:(i%2===0?-1:1);
-        const u=cx+side*dist, v=cy+direction*(1+Math.floor(i/2))*step;
+        const u=cx+side*dist, v=cy+direction*(1+Math.floor(i/2))*step+(direction>0?gap:0);
         const t=topics.get(id),edge=t.adj.get(selected.id);
         const path=edge.kind==='path'||edge.kind==='requirement';
         line(cx,cy,u,v,t.color+(path?'dc':'88'),path?2:1.2,side*direction*.17);
@@ -172,6 +198,7 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
     row(earlier,-1);row(later,1);
     glow(cx,cy,110,selected.color,'4d');
     label(layer,selected,cx,cy,Math.min(280,w-32),true);
+    recap.style.top=(cy+30)+'px';
   }
   function zoom(factor,u=w/2,v=h/2){
     lens=false;
