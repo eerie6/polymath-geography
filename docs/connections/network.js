@@ -1,6 +1,5 @@
 'use strict';
-// A single camera projects every topic. At close range HTML labels take
-// over from the canvas dots so titles are readable and keyboard accessible.
+// The overview uses one hover tooltip. Focused branches keep their named buttons.
 window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
   const $=id=>document.getElementById(id);
   const view=$('viewport'), canvas=$('network'), labels=$('labels'), tip=$('tip');
@@ -98,7 +97,6 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
       }
       line(a.u,a.v,b.u,b.v,color,scale*(earned?2:path?1.36:.91),path?.13:.055);
     }
-    const ordered=[];
     for(const t of points){
       if(!onscreen(t,30))continue;
       const marked=!!facts[t.id], major=t.paths.size>0;
@@ -107,7 +105,6 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
       circle(t.u,t.v,r,marked?t.color:grey+(major?'ed':'ba'));
       if(marked)circle(t.u,t.v,r*.45,'#ffffffcb');
       if(major||marked)circle(t.u,t.v,r+3,marked?'white':grey+'91',marked?1.6:.85);
-      if(k>base*1.3||marked)ordered.push(t);
     }
     const layer=document.createDocumentFragment();
     recap.hidden=!lens;
@@ -115,7 +112,6 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
       ctx.fillStyle='#060f19cb';ctx.fillRect(0,0,w,h);
       branches(layer);
     }else{
-      const boxes=[];
       for(const [group,t] of Object.entries(hubs)){
         if(!onscreen(t,50))continue;
         const {u,v}=t,lit=litGroups.has(group),color=lit?t.color:grey;
@@ -125,19 +121,6 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
         const btn=placed(layer,u,v,'hub '+group+(lit?' earned':''));
         btn.innerHTML='<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">'+icons[group]+'</svg><span>'+t.label+'</span>';
         btn.onclick=()=>{center(t);schedule()};
-        boxes.push([u-55,v-38,u+55,v+62]);
-      }
-      if(!$('title').hidden)boxes.push([0,0,285,102]);
-      boxes.push([w-71,h-205,w,h],[0,h-80,275,h]);
-      ordered.sort((a,b)=>Number(!!facts[b.id])-Number(!!facts[a.id])||b.paths.size-a.paths.size||b.adj.size-a.adj.size);
-      for(const t of ordered){
-        const {u,v}=t;
-        if(k<=base*1.3&&!facts[t.id])continue;
-        const width=Math.min((t.name.length*8+53)/2,w<520?65:90);
-        if(!onscreen(t,-18)||u<width||u>w-width||boxes.some(([l,top,r,btm])=>
-          u+width+5>l&&u-width-5<r&&v+22>top&&v-22<btm))continue;
-        boxes.push([u-width,v-17,u+width,v+17]);
-        label(layer,t,u,v,width*2);
       }
     }
     labels.replaceChildren(layer);
@@ -241,7 +224,7 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
       tip.hidden=!t;
       view.style.cursor=t?'pointer':'';
       if(t){
-        tip.textContent=t.name;
+        tip.textContent=(facts[t.id]?'\u2713 ':'')+t.name;
         tip.style.left=limit(0,p.u+12,w-tip.offsetWidth)+'px';
         tip.style.top=Math.max(0,p.v-tip.offsetHeight-8)+'px';
       }
