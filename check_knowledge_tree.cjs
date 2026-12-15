@@ -25,6 +25,16 @@ const route=path=>new URL(path,site).href;
     await page.waitForSelector('#detail h2');
   };
   await p.waitForSelector('.hub');
+  const colouredPixels=()=>p.locator('#network').evaluate(canvas=>{
+    const pixels=canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.height).data;
+    let count=0;
+    for(let i=0;i<pixels.length;i+=4){
+      const r=pixels[i],g=pixels[i+1],b=pixels[i+2];
+      if(pixels[i+3]>140&&Math.max(r,g,b)-Math.min(r,g,b)>45)count++;
+    }
+    return count;
+  });
+  assert.equal(await colouredPixels(),0);
   assert.equal(await p.locator('.hub').count(),4);
   assert.equal(await p.locator('.hub.earned').count(),0);
   assert.equal(new Set(await p.locator('.hub').evaluateAll(items=>items.map(el=>getComputedStyle(el).color))).size,1);
@@ -69,6 +79,7 @@ const route=path=>new URL(path,site).href;
   assert.equal((await facts(p))['geo:NPL'].kind,'study');
   await p.click('#back-map');
   await p.waitForSelector('.hub.geo.earned');
+  assert.ok(await colouredPixels()>0);
   assert.equal(await p.locator('.hub.earned').count(),1);
   assert.equal(await p.locator('.node.earned').count(),1);
   await search(p,'High altitude');
