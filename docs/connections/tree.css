@@ -157,3 +157,6 @@ footer{display:flex;justify-content:space-between;align-items:center;padding:4px
 @media(max-width:760px){#detail .profile{margin:10px 0}#detail .profile small{font-size:13px}}
 #node-recap{position:absolute;left:50%;transform:translateX(-50%);width:min(342px,calc(100% - 124px));border:1px solid color-mix(in srgb,var(--tone) 55%,#162531);border-radius:12px;background:#101e2a;color:#f1f5fa;padding:11px 15px;box-shadow:0 5px 18px #0005;text-align:center;font:14px/1.45 system-ui;text-wrap:pretty;pointer-events:none}
 @media(max-width:760px){#node-recap{width:min(342px,calc(100% - 108px));font-size:13px;padding:8px 10px;line-height:1.35}}
+#labels button:not(.earned),#node-recap:not(.earned){--tone:#b7bec5}
+#labels .node.sel:not(.earned){box-shadow:none}
+#labels .hub:not(.earned) span{color:var(--tone)}

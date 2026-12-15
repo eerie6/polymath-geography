@@ -24,7 +24,10 @@ const route=path=>new URL(path,site).href;
     await page.press('#find','Enter');
     await page.waitForSelector('#detail h2');
   };
+  await p.waitForSelector('.hub');
   assert.equal(await p.locator('.hub').count(),4);
+  assert.equal(await p.locator('.hub.earned').count(),0);
+  assert.equal(new Set(await p.locator('.hub').evaluateAll(items=>items.map(el=>getComputedStyle(el).color))).size,1);
   const graph=await p.evaluate(()=>{
     const g=createKnowledgeGraph(treeCatalog,treePaths);
     // Every topic should be reachable using the actual study links and
@@ -64,6 +67,10 @@ const route=path=>new URL(path,site).href;
   await p.click('#study-credit a');
   await p.waitForSelector('.node.earned');
   assert.equal((await facts(p))['geo:NPL'].kind,'study');
+  await p.click('#back-map');
+  await p.waitForSelector('.hub.geo.earned');
+  assert.equal(await p.locator('.hub.earned').count(),1);
+  assert.equal(await p.locator('.node.earned').count(),1);
   await search(p,'High altitude');
   await p.waitForSelector('#node-recap:text("Study first")');
   assert.equal(await p.locator('#detail a.action').count(),0);

@@ -76,19 +76,23 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
     ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();
   }
   const onscreen=(t,m)=>t.u>-m&&t.u<w+m&&t.v>-m&&t.v<h+m;
+  const litGroups=new Set();
+  const grey='#89929b';
   function draw(){
     frame=null;
     ctx.clearRect(0,0,w,h);
     for(const t of [...points,...Object.values(hubs)]){
       t.u=sx(t)*k+x;t.v=sy(t)*k+y;
     }
-    for(const t of Object.values(hubs))glow(t.u,t.v,t.r*k*1.4,t.color,'18');
+    for(const [group,t] of Object.entries(hubs)){
+      if(litGroups.has(group))glow(t.u,t.v,t.r*k*1.4,t.color,'18');
+    }
     const scale=limit(.57,Math.sqrt(k),1.65);
     for(const {a,b,kind} of edges){
       const path=kind==='path'||kind==='requirement', earned=facts[a.id]&&facts[b.id];
-      const tint=earned?'e0':path?'9a':kind==='border'?'30':kind==='profile'?'48':'70';
-      let color=a.color+tint;
-      if(a.color!==b.color){
+      const tint=earned?'ef':path?'70':kind==='border'?'26':kind==='profile'?'38':'48';
+      let color=(earned?a.color:grey)+tint;
+      if(earned&&a.color!==b.color){
         color=ctx.createLinearGradient(a.u,a.v,b.u,b.v);
         color.addColorStop(0,a.color+tint);color.addColorStop(1,b.color+tint);
       }
@@ -99,10 +103,10 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
       if(!onscreen(t,30))continue;
       const marked=!!facts[t.id], major=t.paths.size>0;
       const r=scale*(marked?5.7:major?4.1:1.65+Math.min(t.adj.size,10)*.23);
-      glow(t.u,t.v,4*r,t.color,marked?'aa':major?'75':'50');
-      circle(t.u,t.v,r,t.color+(major?'ff':'d7'));
-      circle(t.u,t.v,r*.45,'#ffffffcb');
-      if(major||marked)circle(t.u,t.v,r+3,marked?'white':t.color+'a8',marked?1.6:.85);
+      if(marked)glow(t.u,t.v,5*r,t.color,'cc');
+      circle(t.u,t.v,r,marked?t.color:grey+(major?'ed':'ba'));
+      if(marked)circle(t.u,t.v,r*.45,'#ffffffcb');
+      if(major||marked)circle(t.u,t.v,r+3,marked?'white':grey+'91',marked?1.6:.85);
       if(k>base*1.3||marked)ordered.push(t);
     }
     const layer=document.createDocumentFragment();
@@ -114,11 +118,11 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
       const boxes=[];
       for(const [group,t] of Object.entries(hubs)){
         if(!onscreen(t,50))continue;
-        const {u,v,color}=t;
-        glow(u,v,65,color,'66');
+        const {u,v}=t,lit=litGroups.has(group),color=lit?t.color:grey;
+        if(lit)glow(u,v,65,color,'66');
         circle(u,v,34,color+'76',1);
         circle(u,v,28,'#0b1b27');circle(u,v,28,color,1.8);
-        const btn=placed(layer,u,v,'hub '+group);
+        const btn=placed(layer,u,v,'hub '+group+(lit?' earned':''));
         btn.innerHTML='<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">'+icons[group]+'</svg><span>'+t.label+'</span>';
         btn.onclick=()=>{center(t);schedule()};
         boxes.push([u-55,v-38,u+55,v+62]);
@@ -164,7 +168,7 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
     const compact=w<580,cx=w/2;
     const text=refresher(selected);
     if(recap.textContent!==text)recap.textContent=text;
-    recap.className=selected.group;
+    recap.className=selected.group+(facts[selected.id]?' earned':'');
     const gap=recap.offsetHeight+12;
     const mid=Math.max(26,(h-60-gap)/2);
     const slots=Math.max(0,Math.floor((mid-30)/46));
@@ -190,13 +194,14 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
         const u=cx+side*dist, v=cy+direction*(1+Math.floor(i/2))*step+(direction>0?gap:0);
         const t=topics.get(id),edge=t.adj.get(selected.id);
         const path=edge.kind==='path'||edge.kind==='requirement';
-        line(cx,cy,u,v,t.color+(path?'dc':'88'),path?2:1.2,side*direction*.17);
-        glow(u,v,60,t.color,'33');
+        const lit=facts[selected.id]&&facts[id];
+        line(cx,cy,u,v,lit?t.color+'ed':grey+(path?'91':'66'),lit?2.4:path?1.6:1.2,side*direction*.17);
+        if(facts[id])glow(u,v,60,t.color,'44');
         label(layer,t,u,v,side?width:Math.min(245,w-32));
       });
     }
     row(earlier,-1);row(later,1);
-    glow(cx,cy,110,selected.color,'4d');
+    if(facts[selected.id])glow(cx,cy,110,selected.color,'4d');
     label(layer,selected,cx,cy,Math.min(280,w-32),true);
     recap.style.top=(cy+30)+'px';
   }
@@ -280,6 +285,8 @@ window.mountNetwork = (graph, select, sortedNeighbors, lock) => {
   resize();
   return (data,id,reset)=>{
     facts=data;
+    litGroups.clear();
+    for(const t of points)if(facts[t.id])litGroups.add(t.group);
     selected=topics.get(id);
     if(reset){
       lens=!!selected;

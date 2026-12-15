@@ -227,7 +227,7 @@
   $('help').onclick=()=>dialog('How the tree works',
     '<p>Search for a topic or choose a dot. Select a subject symbol to zoom in. Drag to move, pinch or scroll to zoom, and use the four corners to fit the network.</p>'+
     '<p>Learning links connect ideas across subjects. Fainter lines also group related topics, such as neighboring countries and structures in the same body system.</p>'+
-    '<p>Open a profile or a short reading and mark it studied there. A check shows your progress. Select a locked reading to see which topics to study first.</p>'+
+    '<p>Grey topics are ready to explore. Mark a profile or reading studied to light up its dot and subject symbol. A line lights up when you’ve studied both topics it connects. Select a locked reading to see its prerequisites.</p>'+
     '<p>My tree lists what you’ve learned. Save &amp; transfer lets you keep progress after closing this tab.</p>');
   function start(){
     const hash=location.hash.slice(1);
